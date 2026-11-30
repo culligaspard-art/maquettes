@@ -1,0 +1,76 @@
+{
+ "slug": "casa-mia-saverne",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 10,
+ "nom": "Casa Mia",
+ "activite": "Restaurant italien, pizzas, pâtes et pinsa",
+ "description": "Casa Mia, restaurant italien au 5 rue Poincaré à Saverne : pizzas, pâtes maison, risottos, pinsa, viandes et poissons, desserts italiens. Sur place, en terrasse, à emporter ou en livraison.",
+ "ville": "Saverne",
+ "adresse": "5 rue Poincaré",
+ "cp_ville": "67700 Saverne",
+ "maps_dest": "48.7412266,7.3615939",
+ "tel": "+33388025913",
+ "tel_affiche": "03 88 02 59 13",
+ "email": "restaurantitaliencasamia@outlook.com",
+ "resa_url": null,
+ "note": "4,2",
+ "avis": 197,
+ "couleurs": {
+  "principale": "#34402f",
+  "accent": "#b3262d"
+ },
+ "initiales": "CM",
+ "hero": "pizza-parme",
+ "hero_alt": "Une pizza au jambon de Parme, roquette, copeaux de parmesan et tomates cerises",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant italien, rue Poincaré à Saverne",
+ "titre_lignes": [
+  "Casa Mia"
+ ],
+ "slogan": "L'Italie dans votre assiette : des pizzas généreuses, des pâtes maison et des risottos, préparés par un chef qui a plus de dix ans d'expérience en Italie.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de la carte",
+ "offre_intro": "Antipasti, salades, pâtes et risottos, pinsa, pizzas, viandes et poissons, et une sélection de desserts italiens. Des options végétariennes aussi.",
+ "offre": [
+  {"titre": "Bruschetta à l'italienne", "texte": "Persillade, mozzarella, jambon de Parme, roquette, parmesan.", "prix": "14,50 €"},
+  {"titre": "Lasagne maison", "texte": "", "prix": "17,50 €"},
+  {"titre": "Penne à la Casa Mia", "texte": "Pesto rouge, champignons, courgettes, tomates, roquette, mozzarella.", "prix": "16,50 €"},
+  {"titre": "Linguini alla frutti di mare", "texte": "Moules décortiquées, crevettes, calamars.", "prix": "18,50 €"},
+  {"titre": "Linguini à l'astice", "texte": "Homard avec une sauce rosée.", "prix": "22,00 €"},
+  {"titre": "Risotto alla zafferano", "texte": "Safran, moules, crevettes, chorizo, champignons, sauce tomate.", "prix": "18,00 €"},
+  {"titre": "Pinsa burrata", "texte": "Sauce tomate, burrata, parmesan, roquette, tomates cerises.", "prix": "22,00 €"},
+  {"titre": "Pinsa Bianca", "texte": "Base crème, persillade, mozzarella, oignons, saumon, roquette.", "prix": "19,00 €"}
+ ],
+ "encart": {
+  "titre": "Sur place, en terrasse, à emporter ou livré",
+  "texte": "Une salle au calme et une terrasse, un accès pour les personnes à mobilité réduite, et vos événements privés. Vous pouvez aussi emporter vos plats ou vous faire livrer."
+ },
+ "photos": [
+  {"img": "rigatoni", "alt": "Des rigatoni à la sauce bolognaise et au persil dans une assiette creuse bleue"},
+  {"img": "risotto", "alt": "Un risotto au safran, crevettes, moules et champignons, avec du basilic frais"},
+  {"img": "pizza-saumon", "alt": "Une pizza blanche au saumon, oignons rouges, câpres et persillade"},
+  {"img": "tiramisu", "alt": "Le tiramisu servi en bocal, sur une assiette poudrée de cacao"},
+  {"img": "facade", "alt": "La façade de Casa Mia le soir, avec son enseigne lumineuse aux couleurs de l'Italie"}
+ ],
+ "bloc2": {
+  "titre": "Bienvenue chez Casa Mia",
+  "texte": "Une cuisine authentique, faite de produits traditionnels choisis pour leur qualité et leur origine, dans une salle aux murs vert sauge et aux grands miroirs, au cœur de Saverne.",
+  "img": "salle",
+  "alt": "La salle de Casa Mia, ses murs vert sauge, ses miroirs arrondis et ses chaises en velours"
+ },
+ "horaires": {
+  "lundi": ["11:30-14:00", "18:30-22:00"],
+  "mardi": [],
+  "mercredi": ["11:30-14:00", "18:30-22:00"],
+  "jeudi": ["11:30-14:00", "18:30-22:00"],
+  "vendredi": ["11:30-14:00", "18:30-23:00"],
+  "samedi": ["11:30-14:00", "18:30-23:00"],
+  "dimanche": ["11:30-14:00", "18:30-22:00"]
+ }
+}
