@@ -1,0 +1,45 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "shrikhand",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "barlow",
+   "weight": 400
+  },
+  {
+   "key": "texte5",
+   "family": "barlow",
+   "weight": 500
+  },
+  {
+   "key": "carte",
+   "family": "barlow-condensed",
+   "weight": 600
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "18:00-21:30"
+  ],
+  "mardi": [],
+  "mercredi": [
+   "18:00-21:30"
+  ],
+  "jeudi": [
+   "18:00-21:30"
+  ],
+  "vendredi": [
+   "18:00-22:00"
+  ],
+  "samedi": [
+   "18:00-22:00"
+  ],
+  "dimanche": [
+   "18:00-22:00"
+  ]
+ }
+}

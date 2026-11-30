@@ -1,0 +1,87 @@
+{
+ "slug": "les-pizzas-de-la-marne",
+ "famille": "emporter",
+ "polices": 0,
+ "nom": "Les Pizzas de la Marne",
+ "activite": "Pizzas à emporter et bièrothèque",
+ "description": "Les Pizzas de la Marne, 56 boulevard de la Marne à Strasbourg : pizzas artisanales à la pâte maison, produits frais et bièrothèque. À emporter ou en livraison.",
+ "ville": "Strasbourg",
+ "adresse": "56 boulevard de la Marne",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.5868,7.7769323",
+ "tel": "+33388658033",
+ "tel_affiche": "03 88 65 80 33",
+ "email": "sascarval@icloud.com",
+ "instagram": "https://www.instagram.com/lespizzasdelamarne/",
+ "facebook": "https://www.facebook.com/lespizzasdelamarne",
+ "note": "4,6",
+ "avis": 168,
+ "couleurs": {
+  "principale": "#1f3f9a",
+  "accent": "#ee5a2c"
+ },
+ "hero": "pizza-bianca",
+ "hero_alt": "Une pizza blanche à la roquette et au fromage frais, sur une assiette rayée bleu et blanc, posée sur un fond orange",
+ "hero_pos": "50% 60%",
+ "accroche": "Pizzas à emporter, 56 boulevard de la Marne à Strasbourg",
+ "titre_lignes": ["Les Pizzas", "de la Marne"],
+ "slogan": "Une pâte à pizza maison qui repose au frais 72 heures au minimum, des produits frais choisis avec soin, et un service rapide. À emporter ou en livraison.",
+ "offre_titre": "Nos pizzas",
+ "offre_intro": "Un extrait de notre carte. Les prix et la pizza du moment sont à demander au 03 88 65 80 33.",
+ "offre_groupes": [
+  {"titre": "Les classiques", "items": [
+   {"titre": "Bianca", "texte": "Pizza blanche, huile d'olive, origan.", "prix": ""},
+   {"titre": "Margherita", "texte": "Tomate, mozzarella, olives.", "prix": ""},
+   {"titre": "Reine", "texte": "Tomate, mozzarella, jambon, champignons frais, olives.", "prix": ""},
+   {"titre": "4 Fromages", "texte": "Tomate, mozzarella, chèvre, gorgonzola, munster.", "prix": ""},
+   {"titre": "Napoli", "texte": "Tomate, mozzarella, olives, câpres, filet d'anchois.", "prix": ""}
+  ]},
+  {"titre": "Les gourmandes", "items": [
+   {"titre": "L'Italienne", "texte": "Tomate, mozzarella, jambon cru italien, roquette, tomates cerises, olives, crème de balsamique, copeaux de parmesan.", "prix": ""},
+   {"titre": "Furieuse", "texte": "Tomate, mozzarella, merguez, chorizo, poivrons, œuf battu.", "prix": ""},
+   {"titre": "Campagnarde", "texte": "Tomate, mozzarella, lardons, champignons frais, œuf battu, crème.", "prix": ""},
+   {"titre": "Végétarienne", "texte": "Tomate, mozzarella, poivrons, oignons, olives, tomates cerises, artichauts et légume du jour frais.", "prix": ""},
+   {"titre": "Calzone", "texte": "Tomate, mozzarella, jambon, champignons frais, jaune d'œuf, olives.", "prix": ""}
+  ]},
+  {"titre": "Les douceurs", "items": [
+   {"titre": "Pizza Nutella", "texte": "", "prix": ""},
+   {"titre": "Tiramisu", "texte": "Café ou Nutella.", "prix": ""}
+  ]}
+ ],
+ "notes": [
+  {"k": "La pâte", "v": "maison, au repos au frais 72 heures au minimum"},
+  {"k": "Bièrothèque", "v": "des bières à emporter avec vos pizzas"}
+ ],
+ "moment": {
+  "titre": "Sorties du four",
+  "intro": "Quelques pizzas de la carte :",
+  "items": [
+   {"img": "italienne", "titre": "L'Italienne", "texte": "Jambon cru, roquette, copeaux de parmesan et crème de balsamique.", "alt": "La pizza L'Italienne vue du dessus, jambon cru, roquette, copeaux de parmesan et filets de balsamique"},
+   {"img": "furieuse", "titre": "La Furieuse", "texte": "Merguez, chorizo, poivrons et œuf battu.", "alt": "La pizza Furieuse vue du dessus, chorizo, merguez, poivrons verts et œuf"},
+   {"img": "vegetarienne", "titre": "La Végétarienne", "texte": "Champignons, artichauts, olives et tomates cerises.", "alt": "La pizza Végétarienne vue du dessus, champignons, artichauts, olives noires et tomates cerises"}
+  ]
+ },
+ "photos": [
+  {"img": "pizza-nutella", "alt": "Une pizza Nutella pliée, nappée de filets de chocolat, sur une assiette rayée bleu et blanc"},
+  {"img": "tiramisu", "alt": "Un tiramisu au café en pot, poudré de cacao, sur une assiette rayée bleu et blanc"},
+  {"img": "tiramisu-nutella", "alt": "Un tiramisu au Nutella en pot, sur une assiette rayée bleu et blanc"},
+  {"img": "vitrine", "alt": "La vitrine du 56 boulevard de la Marne, son ardoise de la pizza du moment et sa petite terrasse"},
+  {"img": "boutique", "alt": "La boutique, ses murs jaunes, ses éventails et son comptoir"},
+  {"img": "comptoir", "alt": "Le comptoir de préparation, ses suspensions et ses affiches basilico, mozzarella, pomodoro"}
+ ],
+ "commande_intro": "Par téléphone au 03 88 65 80 33 : vous passez la prendre au 56 boulevard de la Marne. Livraison aussi avec Deliveroo et Uber Eats.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Une pizza de la carte, ou la pizza du moment affichée sur l'ardoise."},
+  {"titre": "Appelez", "texte": "Au 03 88 65 80 33, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 56 boulevard de la Marne, ou faites-vous livrer."}
+ ],
+ "horaires": {
+  "lundi": ["18:00-21:30"],
+  "mardi": [],
+  "mercredi": ["18:00-21:30"],
+  "jeudi": ["18:00-21:30"],
+  "vendredi": ["18:00-22:00"],
+  "samedi": ["18:00-22:00"],
+  "dimanche": ["18:00-22:00"]
+ }
+}
