@@ -1,0 +1,97 @@
+{
+ "slug": "jack-burger-molsheim",
+ "famille": "emporter",
+ "polices": 4,
+ "nom": "Jack Burger",
+ "activite": "Burgers, à emporter et en livraison",
+ "description": "Jack Burger, 22 rue de Saverne, place du Marché à Molsheim : burgers au charolais ou au Black Angus, paninis, frites et desserts maison. Uniquement à emporter et en livraison.",
+ "ville": "Molsheim",
+ "adresse": "22 rue de Saverne, place du Marché",
+ "cp_ville": "67120 Molsheim",
+ "maps_dest": "48.5437298,7.4924256",
+ "tel": "+33951320207",
+ "tel_affiche": "09 51 32 02 07",
+ "email": "ursenbach.steve@live.fr",
+ "note": "4,6",
+ "avis": 100,
+ "couleurs": {
+  "principale": "#1d3a8a",
+  "accent": "#e0262f"
+ },
+ "hero": "burger-bacon",
+ "hero_alt": "Un burger au pain brioché et au sésame noir, steak, cheddar fondu, poitrine fumée, oignons frits et sauce barbecue",
+ "hero_pos": "50% 50%",
+ "accroche": "Burgers à emporter et en livraison, place du Marché à Molsheim",
+ "titre_lignes": [
+  "Jack Burger"
+ ],
+ "slogan": "Charolais, galette de pomme de terre, poulet pané ou Black Angus : des burgers préparés à la commande, à emporter ou livrés chez vous.",
+ "offre_titre": "La carte",
+ "offre_intro": "Les burgers se font au choix avec du charolais, une galette de pomme de terre ou du poulet pané (+1 €), ou en Black Angus (+2,40 €). Tout notre poulet est découpé et pané sur place.",
+ "offre_groupes": [
+  {
+   "titre": "Les classiques",
+   "items": [
+    {"titre": "L'OG", "texte": "Roquette et mâche, tomate, oignon rouge, cornichon, cheddar, sauce au choix.", "prix": "11,50 €"},
+    {"titre": "Le BCB", "texte": "Cheddar, poitrine de porc fumée, oignon caramélisé et frit, sauce barbecue.", "prix": "12 €"},
+    {"titre": "Le Pastrami", "texte": "Cheddar, pastrami de bœuf, oignon caramélisé, sauce moutarde au miel.", "prix": "12 €"},
+    {"titre": "Le Chèvre miel", "texte": "Fromage de chèvre, miel, oignon rouge, sauce moutarde au miel.", "prix": "12 €"},
+    {"titre": "Le Forestier", "texte": "Cheddar, poêlée de champignons, sauce au poivre.", "prix": "12 €"}
+   ]
+  },
+  {
+   "titre": "Nos signatures",
+   "items": [
+    {"titre": "Le Jack", "texte": "Black Angus flambé au Jack Daniel's, cheddar, onion rings, sauce moutarde au miel à l'ancienne.", "prix": "14,40 €"},
+    {"titre": "Le Montagnard", "texte": "Galette de pomme de terre, Black Angus, raclette, poitrine fumée, sauce tartare.", "prix": "14,40 €"},
+    {"titre": "Le Mexicain", "texte": "Guacamole, Black Angus, cheddar au piment, poêlée d'oignons et poivrons.", "prix": "14,40 €"},
+    {"titre": "Le Chèvre chaud", "texte": "Black Angus, chèvre, oignon caramélisé, poitrine fumée, sauce samouraï.", "prix": "14,40 €"},
+    {"titre": "Le Burger du chef", "texte": "La recette change avec les saisons.", "prix": "14,90 €"}
+   ]
+  },
+  {
+   "titre": "Petite faim et paninis",
+   "items": [
+    {"titre": "Frites, patate douce ou onion rings", "texte": "", "prix": "3,50 €"},
+    {"titre": "Frites sauce cheddar", "texte": "", "prix": "4,50 €"},
+    {"titre": "Chees', double ou triple", "texte": "Charolais, cheddar, oignons, cornichon.", "prix": "dès 6,50 €"},
+    {"titre": "Tenders, nuggets ou wings", "texte": "", "prix": "dès 4 €"},
+    {"titre": "Paninis", "texte": "Jambon fromage, tomate mozzarella, chèvre miel, burger, raclette, crispy chicken.", "prix": "dès 7,50 €"},
+    {"titre": "Menu kid", "texte": "Nuggets ou chees', frites et Capri-Sun.", "prix": "dès 8 €"}
+   ]
+  }
+ ],
+ "notes": [
+  {"k": "En menu", "v": "+4,50 € : accompagnement au choix et une boisson"},
+  {"k": "Viandes", "v": "halal, sauf le Black Angus et le pastrami"}
+ ],
+ "moment": {
+  "titre": "Sortis de la cuisine",
+  "intro": "Quelques burgers et desserts de Jack Burger :",
+  "items": [
+   {"img": "burger-bleu", "titre": "Au fromage bleu", "texte": "Roquette, chou rouge et sauce blanche.", "alt": "Un burger au fromage bleu, roquette, chou rouge et sauce blanche, devant le dessin d'une vache"},
+   {"img": "black-burger", "titre": "Le pain noir", "texte": "Effiloché, cheddar et pickles.", "alt": "Un burger au pain noir avec de la viande effilochée, du cheddar fondu et des pickles"},
+   {"img": "tiramisu-fraises", "titre": "Le tiramisu aux fraises", "texte": "Préparé en verrine.", "alt": "Deux verrines de tiramisu aux fraises devant un saladier de fraises coupées"}
+  ]
+ },
+ "photos": [
+  {"img": "burger-veggie", "alt": "Un burger avec deux galettes, du chou rouge mariné, de la sauce blanche aux herbes et de la roquette"},
+  {"img": "salade", "alt": "Une salade composée au poulet, œufs durs, tomates et pâtes dans sa boîte en carton"},
+  {"img": "desserts", "alt": "Cinq verrines de dessert nappées de caramel, garnies de chocolat et de bonbons"}
+ ],
+ "commande_intro": "Nos produits demandent un temps de préparation : nous vous conseillons de passer commande par téléphone.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Un burger, un panini, un menu : la carte est ci-dessus."},
+  {"titre": "Appelez", "texte": "Au 09 51 32 02 07, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Place du Marché à Molsheim, ou faites-vous livrer."}
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:30-13:30", "18:30-21:00"],
+  "mercredi": ["11:30-13:30", "18:30-21:00"],
+  "jeudi": ["11:30-13:30", "18:30-21:00"],
+  "vendredi": ["11:30-13:30", "18:30-21:00"],
+  "samedi": ["18:30-21:00"],
+  "dimanche": ["18:30-21:00"]
+ }
+}
