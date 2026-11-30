@@ -152,3 +152,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | La Crêperie de Molsheim (Molsheim) | Crêperie | Gloock / Manrope | brun et jaune d'or du logo et de la carte | hero galette aux Saint-Jacques, logo dans le sceau d'ouverture |
 | 2026-11-30 | Aux Amis du Pain (Erstein) | Boulangerie, pâtisserie | Yeseva One / Pinyon Script / Figtree | bordeaux de la façade, or | hero vitrine des pâtisseries, pains de leur carte avec prix |
 | 2026-11-30 | Casa Mia (Saverne) | Restaurant italien, pinsa | Libre Caslon Display / Public Sans | vert sauge de la salle, rouge de l'enseigne | hero pizza au jambon de Parme, carte avec prix |
+| 2026-11-30 | Le Marlex (Marlenheim) | Restaurant alsacien traditionnel | Grenze Gotisch / Schibsted Grotesk | vert des banquettes, rouge des nappes à carreaux | hero la salle, logo au sceau, carte alsacienne avec prix |

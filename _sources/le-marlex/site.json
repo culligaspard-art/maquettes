@@ -1,0 +1,40 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "grenze-gotisch",
+   "weight": 600
+  },
+  {
+   "key": "texte",
+   "family": "schibsted-grotesk",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": [
+   "12:00-14:00"
+  ]
+ }
+}

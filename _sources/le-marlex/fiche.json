@@ -1,0 +1,79 @@
+{
+ "slug": "le-marlex",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 3,
+ "nom": "Le Marlex",
+ "activite": "Restaurant, cuisine traditionnelle alsacienne",
+ "description": "Le Marlex, 2 route du Kronthal à Marlenheim : cuisine traditionnelle alsacienne faite maison, baeckeoffe, choucroutes, waedele, tartes flambées le soir et plat du jour le midi. Grande terrasse face au rocher du Kobus.",
+ "ville": "Marlenheim",
+ "adresse": "2 route du Kronthal",
+ "cp_ville": "67520 Marlenheim",
+ "maps_dest": "48.623881,7.4732012",
+ "tel": "+33636145519",
+ "tel_affiche": "06 36 14 55 19",
+ "email": "contact.lemarlex@gmail.com",
+ "resa_url": null,
+ "note": "4,6",
+ "avis": 1004,
+ "couleurs": {
+  "principale": "#28372e",
+  "accent": "#b8302a"
+ },
+ "initiales": "LM",
+ "logo": "logo",
+ "hero": "salle",
+ "hero_alt": "La salle du Marlex : tables en bois, banquettes vertes, verres à pied vert et suspensions en verre",
+ "hero_pos": "50% 55%",
+ "accroche": "Cuisine traditionnelle alsacienne, route du Kronthal à Marlenheim",
+ "titre_lignes": [
+  "Le Marlex"
+ ],
+ "slogan": "Une cuisine maison, de produits locaux et de saison, par Mario et Alexandra, frère et sœur. Le plat du jour le midi, les tartes flambées tous les soirs.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Nos spécialités alsaciennes",
+ "offre_intro": "Un plat du jour du mardi au vendredi midi, et les tartes flambées tous les soirs. Quelques plats de la carte :",
+ "offre": [
+  {"titre": "Baeckeoffe traditionnel de canard", "texte": "Salade verte.", "prix": "25,95 €"},
+  {"titre": "Joues de bœuf à l'ancienne", "texte": "Spaetzle.", "prix": "25,00 €"},
+  {"titre": "Choucroute garnie aux cinq viandes", "texte": "", "prix": "25,00 €"},
+  {"titre": "Choucroute royale", "texte": "Pour deux personnes.", "prix": "64,00 €"},
+  {"titre": "Waedele braisé à la bière", "texte": "Choucroute, pommes vapeur.", "prix": "24,95 €"},
+  {"titre": "Fleischkiechle", "texte": "Sauce crème champignons, spaetzle.", "prix": "19,95 €"},
+  {"titre": "Tarte flambée traditionnelle", "texte": "Crème, lardons, oignons. Le soir.", "prix": "10,00 €"},
+  {"titre": "Tarte flambée La Marlex", "texte": "Oignons, jambon Forêt-Noire, roquette, tomates séchées, parmesan. Le soir.", "prix": "15,95 €"},
+  {"titre": "Burger Le Marlex", "texte": "Pain brioché, fleischkiechle, jambon Forêt-Noire, sauce crémeuse au chèvre.", "prix": "21,95 €"}
+ ],
+ "encart": {
+  "titre": "Travellers' Choice 2025",
+  "texte": "Le Marlex a reçu le Travellers' Choice 2025 de Tripadvisor, grâce à vos avis. Le midi comme le soir, sur place ou à emporter."
+ },
+ "photos": [
+  {"img": "onglet", "alt": "Une pièce de bœuf saisie et tranchée, sa sauce, une purée de courge et des légumes, sur une ardoise"},
+  {"img": "flammekueche", "alt": "Une tarte flambée traditionnelle aux lardons et au gruyère, sur sa planche en bois"},
+  {"img": "magret", "alt": "Une viande grillée tranchée sur une purée orange, avec des carottes jaunes et violettes, sur une nappe à carreaux rouges"},
+  {"img": "volaille", "alt": "Des médaillons de volaille nappés de sauce aux champignons, avec une purée de carottes et des légumes verts"},
+  {"img": "tartare", "alt": "Un tartare garni de pousses et de fleurs comestibles, avec une salade et du pain grillé"},
+  {"img": "coupe", "alt": "Une coupe glacée aux fruits jaunes et à la chantilly, sur une assiette poudrée de sucre glace"}
+ ],
+ "bloc2": {
+  "titre": "Du potager à la terrasse",
+  "texte": "Certains de nos légumes et aromates viennent de notre potager, et le vin des vignobles alentour. Depuis notre grande terrasse, vous voyez le rocher du Kobus.",
+  "img": "potager",
+  "alt": "Le potager du restaurant : blettes, salades et pieds de tomates tuteurés"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:00", "19:00-22:00"],
+  "mercredi": ["12:00-14:00", "19:00-22:00"],
+  "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": ["12:00-14:00", "19:00-22:00"],
+  "dimanche": ["12:00-14:00"]
+ }
+}
