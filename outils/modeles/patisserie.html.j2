@@ -19,6 +19,12 @@
 .vitrine{background:var(--fond2)}
 .vitrine__head{display:grid;gap:1rem;margin-bottom:3rem}
 @media (min-width:900px){.vitrine__head{grid-template-columns:1fr 1fr;align-items:end}}
+.tarifs{list-style:none;margin:3.5rem 0 0;padding:0;display:grid;column-gap:4rem}
+@media (min-width:900px){.tarifs{grid-template-columns:1fr 1fr}}
+.tarifs li{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.1rem 0;border-top:1px solid rgba(0,0,0,.12);align-content:start}
+.tarifs h3{font-size:1.3rem;line-height:1.2}
+.tarifs p{grid-column:1;color:var(--doux);font-size:.95rem;line-height:1.5}
+.tarifs .prix{grid-column:2;grid-row:1;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .gateaux{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.5vw,2rem)}
 @media (min-width:900px){.gateaux{grid-template-columns:repeat(3,1fr)}}
 .gateaux figure{margin:0}
@@ -103,6 +109,7 @@
       <ul class="gateaux">
         [% for p in f.photos[:6] %]<li><figure><img src="[[ img(p.img) ]]" alt="[[ p.alt ]]"[% if p.pos %] style="object-position:[[ p.pos ]]"[% endif %]>[% if p.titre %]<figcaption><span>[[ p.titre ]]</span></figcaption>[% endif %]</figure></li>[% endfor %]
       </ul>
+      [% if f.offre %]<ul class="tarifs">[% for o in f.offre %]<li><h3>[[ o.titre ]]</h3>[% if o.prix %]<span class="prix">[[ o.prix ]]</span>[% endif %][% if o.texte %]<p>[[ o.texte ]]</p>[% endif %]</li>[% endfor %]</ul>[% endif %]
     </div>
   </section>
   [% if f.bloc2 %]

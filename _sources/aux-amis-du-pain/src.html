@@ -122,6 +122,12 @@ p{margin:0}
 .vitrine{background:var(--fond2)}
 .vitrine__head{display:grid;gap:1rem;margin-bottom:3rem}
 @media (min-width:900px){.vitrine__head{grid-template-columns:1fr 1fr;align-items:end}}
+.tarifs{list-style:none;margin:3.5rem 0 0;padding:0;display:grid;column-gap:4rem}
+@media (min-width:900px){.tarifs{grid-template-columns:1fr 1fr}}
+.tarifs li{display:grid;grid-template-columns:1fr auto;gap:.25rem 1.5rem;padding:1.1rem 0;border-top:1px solid rgba(0,0,0,.12);align-content:start}
+.tarifs h3{font-size:1.3rem;line-height:1.2}
+.tarifs p{grid-column:1;color:var(--doux);font-size:.95rem;line-height:1.5}
+.tarifs .prix{grid-column:2;grid-row:1;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
 .gateaux{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.5vw,2rem)}
 @media (min-width:900px){.gateaux{grid-template-columns:repeat(3,1fr)}}
 .gateaux figure{margin:0}
@@ -217,7 +223,7 @@ p{margin:0}
 <p class="lead">Chaque jour, nous préparons sur place pains, pâtisseries et viennoiseries. Quelques pains de notre fournée :</p>      </div>
       <ul class="gateaux">
 <li><figure><img src="{{img:entremets}}" alt="Un entremets carré à la framboise, citron vert, groseilles et physalis"></figure></li><li><figure><img src="{{img:choux}}" alt="Une couronne de choux à la crème, framboises et fleurs en sucre"></figure></li><li><figure><img src="{{img:pains}}" alt="Trois pains dorés et farinés sur le plan de travail en bois"></figure></li><li><figure><img src="{{img:petits-pains}}" alt="Des plateaux de petits pains garnis pour le traiteur"></figure></li><li><figure><img src="{{img:buches}}" alt="Des bûches de Noël aux fruits, au chocolat et à la mangue, avec leur plaquette Aux Amis du Pain"></figure></li>      </ul>
-    </div>
+<ul class="tarifs"><li><h3>Le complet</h3><span class="prix">2,20 €</span><p>Farine de froment complète, 300 g.</p></li><li><h3>Le seigle royal</h3><span class="prix">2,25 €</span><p>Farine de seigle, 300 g.</p></li><li><h3>Le viking</h3><span class="prix">2,55 €</span><p>Froment, seigle et orge, graines de tournesol, soja, sésame, lin, millet et avoine, 360 g.</p></li><li><h3>Le cœur de lin</h3><span class="prix">1,90 €</span><p>Froment et lin brun, 230 g.</p></li><li><h3>Le pain aux noix</h3><span class="prix">2,25 €</span><p>Froment, seigle et cerneaux de noix, 300 g.</p></li><li><h3>Le pain à la bière</h3><span class="prix">3,15 €</span><p>Froment et seigle, pétri à 100 % à la bière, 460 g.</p></li><li><h3>Et aussi</h3><p>Viennoiseries, pâtisseries, bretzels, sandwichs et snacking, et un service traiteur sur demande.</p></li></ul>    </div>
   </section>
   <section class="sec" id="maison">
     <div class="page maison__grid">
