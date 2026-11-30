@@ -1,0 +1,79 @@
+{
+ "slug": "trattoria-del-amore",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 0,
+ "nom": "Trattoria del Amore",
+ "activite": "Restaurant italien, pizzas et pâtes",
+ "description": "Trattoria del Amore, 7 rue du Commerce à Eschau : pizzas à la mozzarella fior di latte, linguine alle vongole, carbonara au guanciale, antipasti. Terrasse, traiteur, événements privés, à emporter.",
+ "ville": "Eschau",
+ "adresse": "7 rue du Commerce",
+ "cp_ville": "67114 Eschau",
+ "maps_dest": "48.4824218,7.7308935",
+ "tel": "+33666781606",
+ "tel_affiche": "06 66 78 16 06",
+ "email": "elisa.jojo@hotmail.fr",
+ "resa_url": null,
+ "note": "4,8",
+ "avis": 262,
+ "couleurs": {
+  "principale": "#16484d",
+  "accent": "#c8693f"
+ },
+ "initiales": "DA",
+ "hero": "pizza-mortadelle",
+ "hero_alt": "Une pizza à la mortadelle, au pesto et aux pistaches, avec une feuille de basilic, dans la salle aux chaises bleu canard",
+ "hero_pos": "50% 65%",
+ "accroche": "Restaurant italien, rue du Commerce à Eschau",
+ "titre_lignes": [
+  "Trattoria",
+  "del Amore"
+ ],
+ "slogan": "Des pizzas à la mozzarella fior di latte, des pâtes et des antipasti, le midi et le soir, du mardi au samedi.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de nos ardoises",
+ "offre_intro": "Toutes nos pizzas sont garnies de mozzarella fior di latte. Un extrait de la carte :",
+ "offre": [
+  {"titre": "Pizza Mortacchiosa", "texte": "Tomate, mortadelle, pistaches, pesto, basilic.", "prix": "18 €"},
+  {"titre": "Pizza Capo, la pizza du chef", "texte": "Tomate, bresaola, burrata, copeaux de parmesan, roquette.", "prix": "19 €"},
+  {"titre": "Pizza Tartufo", "texte": "Crème de truffe blanche, roquette, champignons, burrata.", "prix": "21 €"},
+  {"titre": "Margherita", "texte": "Tomate, basilic.", "prix": "15 €"},
+  {"titre": "Linguine alle vongole", "texte": "", "prix": "28 €"},
+  {"titre": "Carbonara", "texte": "Guanciale et pecorino.", "prix": "17 €"},
+  {"titre": "Linguine aux fruits de mer", "texte": "", "prix": "21 €"},
+  {"titre": "Onglet de bœuf", "texte": "Sauce gorgonzola.", "prix": "25 €"},
+  {"titre": "Lasagnes napolitaines", "texte": "Bœuf, porc, salami, salade verte.", "prix": "16 €"},
+  {"titre": "Menu Bambino", "texte": "Petite pizza Regina ou lasagnes, et une boule de glace.", "prix": "12 €"}
+ ],
+ "encart": {
+  "titre": "Terrasse, traiteur et événements",
+  "texte": "Une grande terrasse et un parking, un service traiteur, vos événements privés et vos mariages. Pour réserver, appelez-nous : toute réservation non confirmée n'est pas validée."
+ },
+ "photos": [
+  {"img": "four", "alt": "Deux pizzas à la sortie du four : une margherita à la burrata et une pizza au salami piquant"},
+  {"img": "jambon", "alt": "Une aumônière de jambon cru sur une salade de roquette, copeaux de parmesan et tuile croustillante"},
+  {"img": "salade", "alt": "Une salade de roquette, tomates, câpres et copeaux de parmesan, sur une table dressée"},
+  {"img": "cocktail", "alt": "Un cocktail à la passion, menthe et guimauve, dans un grand verre à pied"},
+  {"img": "bar", "alt": "Le bar de la trattoria, ses tireuses à bière et ses bouteilles de champagne"}
+ ],
+ "bloc2": {
+  "titre": "Rue du Commerce, à Eschau",
+  "texte": "Une salle aux chaises bleu canard, un bar, et une grande terrasse sous l'auvent, avec un olivier. Nous vous accueillons du mardi au samedi, le midi et le soir.",
+  "img": "facade",
+  "alt": "La façade de la Trattoria del Amore, son enseigne, sa terrasse couverte et son olivier en pot"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:00", "19:00-22:00"],
+  "mercredi": ["12:00-14:00", "19:00-22:00"],
+  "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": ["12:00-14:00", "19:00-22:00"],
+  "dimanche": []
+ }
+}
