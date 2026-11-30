@@ -1,0 +1,84 @@
+{
+ "slug": "la-broche-gambsheim",
+ "famille": "emporter",
+ "polices": 2,
+ "nom": "La Broche",
+ "activite": "Kebab, pizza, grill",
+ "description": "La Broche, 20 rue de la Mairie à Gambsheim : kebabs, grillades, pides, pizzas à la pâte maison et tartes flambées. Sur place, en terrasse ou à emporter.",
+ "ville": "Gambsheim",
+ "adresse": "20 rue de la Mairie",
+ "cp_ville": "67760 Gambsheim",
+ "maps_dest": "48.6897681,7.8846646",
+ "tel": "+33388515252",
+ "tel_affiche": "03 88 51 52 52",
+ "email": "sas.abroche@gmail.com",
+ "note": "4,5",
+ "avis": 183,
+ "couleurs": {
+  "principale": "#3b2418",
+  "accent": "#e8a33a"
+ },
+ "hero": "pizza",
+ "hero_alt": "Une pizza à la pâte maison, artichauts, champignons, jambon, mozzarella et tomate séchée, dans sa boîte",
+ "hero_pos": "50% 55%",
+ "accroche": "Kebab, pizza, grill, 20 rue de la Mairie à Gambsheim",
+ "titre_lignes": ["La Broche"],
+ "slogan": "Les grillades, les kebabs, les pides et les pizzas à la pâte maison : sur place, en terrasse ou à emporter.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Tous nos plats et grillades sont servis avec des frites ou du blé.",
+ "offre_groupes": [
+  {"titre": "Plats et grillades", "items": [
+   {"titre": "Döner", "texte": "Kebab poulet ou bœuf.", "prix": "13,00 €"},
+   {"titre": "Köfte maison", "texte": "", "prix": "14,00 €"},
+   {"titre": "Côtelettes d'agneau", "texte": "", "prix": "19,00 €"},
+   {"titre": "Escalope crème", "texte": "", "prix": "15,50 €"},
+   {"titre": "Grillade La Broche", "texte": "Côtelette d'agneau, köfte, kebab, champignons et poivrons grillés.", "prix": "21,00 €"},
+   {"titre": "Grillade mixte pour deux", "texte": "Merguez, côtelette d'agneau, köfte, kebab.", "prix": "40,00 €"}
+  ]},
+  {"titre": "Pizzas, pâte maison", "items": [
+   {"titre": "Margherita", "texte": "Sauce tomate, mozzarella.", "prix": "9,00 €"},
+   {"titre": "Kebab", "texte": "Sauce tomate, mozzarella, kebab poulet ou bœuf, oignons.", "prix": "13,00 €"},
+   {"titre": "Sucuk", "texte": "Sauce tomate, mozzarella, sucuk, champignons.", "prix": "13,00 €"},
+   {"titre": "Pizza La Broche", "texte": "Deux viandes et trois légumes au choix.", "prix": "14,00 €"}
+  ]},
+  {"titre": "Pides et sandwichs", "items": [
+   {"titre": "Pide kebab", "texte": "Kebab poulet ou bœuf, mozzarella.", "prix": "12,00 €"},
+   {"titre": "Pide épinards fromage", "texte": "", "prix": "12,00 €"},
+   {"titre": "Sandwich döner", "texte": "Poulet ou bœuf.", "prix": "8,00 €"},
+   {"titre": "Yufka döner", "texte": "Poulet ou bœuf.", "prix": "8,00 €"},
+   {"titre": "Tarte flambée traditionnelle", "texte": "Lardons fumés, oignons.", "prix": "8,00 €"}
+  ]}
+ ],
+ "notes": [
+  {"k": "Formule menu", "v": "+4 € : frites et une boisson 33 cl, avec les sandwichs, yufkas et tacos"},
+  {"k": "Sauces", "v": "deux au choix : blanche, rouge, andalouse, samouraï, algérienne, harissa…"}
+ ],
+ "moment": {
+  "titre": "Sortis du grill",
+  "intro": "Ce qui sort de la cuisine de La Broche :",
+  "items": [
+   {"img": "cotelettes", "titre": "Les côtelettes d'agneau", "texte": "Grillées, avec leurs frites et une salade.", "alt": "Des côtelettes d'agneau grillées, des frites dans leur panier et une salade de crudités"},
+   {"img": "escalope", "titre": "L'escalope crème", "texte": "Sauce aux champignons, frites et crudités.", "alt": "Une escalope de poulet nappée de sauce aux champignons, sur des frites, avec des crudités"},
+   {"img": "pide", "titre": "La pide", "texte": "Pâte dorée, kebab et sauce blanche.", "alt": "Une pide dorée garnie de viande de kebab et de sauce blanche, dans sa boîte"}
+  ]
+ },
+ "photos": [
+  {"img": "neon", "alt": "Le mur végétal de la salle et le néon jaune « La Broche »"},
+  {"img": "grillades", "alt": "Des plats de grillades : merguez, kebab, poivrons verts et tomates grillées, frites"}
+ ],
+ "commande_intro": "Par téléphone au 03 88 51 52 52 : vous passez la prendre au 20 rue de la Mairie.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Une grillade, une pizza, une pide, un kebab : la carte est ci-dessus."},
+  {"titre": "Appelez", "texte": "Au 03 88 51 52 52, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 20 rue de la Mairie, ou restez manger en salle ou en terrasse."}
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:30-14:00", "18:00-22:00"],
+  "mercredi": ["11:30-14:00", "18:00-22:00"],
+  "jeudi": ["11:30-14:00", "18:00-22:00"],
+  "vendredi": ["11:30-14:00", "18:00-22:00"],
+  "samedi": ["11:30-14:00", "18:00-22:00"],
+  "dimanche": ["18:00-22:00"]
+ }
+}
