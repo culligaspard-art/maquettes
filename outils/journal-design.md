@@ -150,3 +150,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | Impro'Vista (Obernai) | Restaurant, pizzas et tartes flambées | Young Serif / Karla | anthracite et rouge de la salle | hero pizza en terrasse, menu du jour et flambée à volonté |
 | 2026-11-30 | L'Ours Blanc (Bischheim) | Restaurant, cuisine moderne | Marcellus / Figtree | bleu ardoise de l'assiette et rouge du linge de table | hero pièce de viande, carte complète avec prix |
 | 2026-11-30 | La Crêperie de Molsheim (Molsheim) | Crêperie | Gloock / Manrope | brun et jaune d'or du logo et de la carte | hero galette aux Saint-Jacques, logo dans le sceau d'ouverture |
+| 2026-11-30 | Aux Amis du Pain (Erstein) | Boulangerie, pâtisserie | Yeseva One / Pinyon Script / Figtree | bordeaux de la façade, or | hero vitrine des pâtisseries, pains de leur carte avec prix |

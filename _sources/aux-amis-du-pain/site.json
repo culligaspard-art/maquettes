@@ -1,0 +1,44 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "yeseva-one",
+   "weight": 400
+  },
+  {
+   "key": "script",
+   "family": "pinyon-script",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "figtree",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "05:30-13:30"
+  ],
+  "mardi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "mercredi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "jeudi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "vendredi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "samedi": [
+   "06:30-15:00"
+  ],
+  "dimanche": []
+ }
+}

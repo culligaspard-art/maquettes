@@ -1,0 +1,123 @@
+{
+ "slug": "aux-amis-du-pain",
+ "famille": "patisserie",
+ "polices": 0,
+ "nom": "Aux Amis du Pain",
+ "nom_plaque": "Amis du Pain",
+ "activite": "Boulangerie, pâtisserie",
+ "description": "Aux Amis du Pain, boulangerie-pâtisserie au 1 rue des Sheds à Erstein : pains spéciaux, baguettes, viennoiseries et pâtisseries préparés chaque jour sur place, snacking, bretzels et traiteur sur demande.",
+ "ville": "Erstein",
+ "adresse": "1 rue des Sheds",
+ "cp_ville": "67150 Erstein",
+ "maps_dest": "48.419929,7.666257",
+ "tel": "+33388595676",
+ "tel_affiche": "03 88 59 56 76",
+ "email": "auxamisdupain@gmail.com",
+ "facebook": "https://www.facebook.com/auxamisdupain/",
+ "note": "4,4",
+ "avis": 308,
+ "couleurs": {
+  "principale": "#7c1d2a",
+  "accent": "#c9a24a"
+ },
+ "hero": "vitrine",
+ "hero_alt": "La vitrine des pâtisseries : entremets aux fruits rouges, dômes à la mangue, éclairs, tartelettes et choux",
+ "hero_pos": "50% 50%",
+ "accroche": "Boulangerie, pâtisserie à Erstein",
+ "titre_lignes": [
+  "Aux Amis",
+  "du Pain"
+ ],
+ "slogan": "Pains, pâtisseries et viennoiseries préparés chaque jour sur place, du café du matin à la pause de midi.",
+ "offre_titre": "La vitrine",
+ "offre_intro": "Chaque jour, nous préparons sur place pains, pâtisseries et viennoiseries. Quelques pains de notre fournée :",
+ "offre": [
+  {
+   "titre": "Le complet",
+   "texte": "Farine de froment complète, 300 g.",
+   "prix": "2,20 €"
+  },
+  {
+   "titre": "Le seigle royal",
+   "texte": "Farine de seigle, 300 g.",
+   "prix": "2,25 €"
+  },
+  {
+   "titre": "Le viking",
+   "texte": "Froment, seigle et orge, graines de tournesol, soja, sésame, lin, millet et avoine, 360 g.",
+   "prix": "2,55 €"
+  },
+  {
+   "titre": "Le cœur de lin",
+   "texte": "Froment et lin brun, 230 g.",
+   "prix": "1,90 €"
+  },
+  {
+   "titre": "Le pain aux noix",
+   "texte": "Froment, seigle et cerneaux de noix, 300 g.",
+   "prix": "2,25 €"
+  },
+  {
+   "titre": "Le pain à la bière",
+   "texte": "Froment et seigle, pétri à 100 % à la bière, 460 g.",
+   "prix": "3,15 €"
+  },
+  {
+   "titre": "Et aussi",
+   "texte": "Viennoiseries, pâtisseries, bretzels, sandwichs et snacking, et un service traiteur sur demande."
+  }
+ ],
+ "photos": [
+  {
+   "img": "entremets",
+   "alt": "Un entremets carré à la framboise, citron vert, groseilles et physalis"
+  },
+  {
+   "img": "choux",
+   "alt": "Une couronne de choux à la crème, framboises et fleurs en sucre"
+  },
+  {
+   "img": "pains",
+   "alt": "Trois pains dorés et farinés sur le plan de travail en bois"
+  },
+  {
+   "img": "petits-pains",
+   "alt": "Des plateaux de petits pains garnis pour le traiteur"
+  },
+  {
+   "img": "buches",
+   "alt": "Des bûches de Noël aux fruits, au chocolat et à la mangue, avec leur plaquette Aux Amis du Pain"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue des Sheds, à Erstein",
+  "texte": "Un espace climatisé pour le café et la pause de midi, des places de parking gratuites juste devant, et tous nos produits à emporter. Pour vos commandes et le traiteur, appelez-nous.",
+  "img": "facade",
+  "alt": "La façade bordeaux de la boulangerie-pâtisserie Aux Amis du Pain"
+ },
+ "horaires": {
+  "lundi": [
+   "05:30-13:30"
+  ],
+  "mardi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "mercredi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "jeudi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "vendredi": [
+   "05:30-13:30",
+   "15:00-18:30"
+  ],
+  "samedi": [
+   "06:30-15:00"
+  ],
+  "dimanche": []
+ }
+}
