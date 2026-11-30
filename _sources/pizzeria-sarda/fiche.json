@@ -1,0 +1,77 @@
+{
+ "slug": "pizzeria-sarda",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 1,
+ "nom": "Pizzéria Sarda",
+ "activite": "Pizzeria et restaurant italien",
+ "description": "Pizzéria Sarda, 94 rue Boecklin à Strasbourg : pizzas, pâtes, viandes et salades, sur place, en terrasse ou à emporter.",
+ "ville": "Strasbourg",
+ "adresse": "94 rue Boecklin",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.6030457,7.7828322",
+ "tel": "+33388314796",
+ "tel_affiche": "03 88 31 47 96",
+ "email": "Pizzeriasarda1983@gmail.com",
+ "resa_url": null,
+ "note": "4,3",
+ "avis": 528,
+ "couleurs": {
+  "principale": "#b3232c",
+  "accent": "#5a9a48"
+ },
+ "initiales": "S",
+ "hero": "pizza-pistache",
+ "hero_alt": "La pizza Pistache et Burrata : mortadelle, burrata, pesto de pistache, copeaux de Grana, tomates cerises et roquette",
+ "hero_pos": "50% 45%",
+ "accroche": "Pizzeria, rue Boecklin à Strasbourg",
+ "titre_lignes": [
+  "Pizzéria",
+  "Sarda"
+ ],
+ "slogan": "Pizzas, pâtes, viandes et salades. Sur place, en terrasse ou à emporter, du mardi au samedi, midi et soir.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de la carte",
+ "offre_intro": "Nos pizzas portent les noms de la Sardaigne : Cagliari, Sassari, Oristano, Alghero, Olbia, Nuoro. Voici quelques-uns de nos plats.",
+ "offre": [
+  {"titre": "Pizza Pistache et Burrata", "texte": "Pistache, mortadelle, burrata, mozzarella, copeaux de Grana, tomates cerises.", "prix": "17,50 €"},
+  {"titre": "Pizza Parme et Burrata", "texte": "Tomate, roquette, mozzarella, jambon de Parme, copeaux de Grana, burrata.", "prix": "17,00 €"},
+  {"titre": "Pizza Sarda", "texte": "Tomate, chèvre, jambon, artichauts, olives, fromage.", "prix": "11,00 €"},
+  {"titre": "Spaghetti Pistache et Burrata", "texte": "Pistache, burrata, roquette, tomates cerises, parme.", "prix": "18,00 €"},
+  {"titre": "Lasagne au four", "texte": "Mortadelle, œuf.", "prix": "12,00 €"},
+  {"titre": "Faux filet Sarda", "texte": "Tomate, sauce piquante. Avec spaghetti, penne, petits pois ou salade verte.", "prix": "23,50 €"},
+  {"titre": "Salade Sarde", "texte": "Salade, tomate, jambon de Parme, oignons, chèvre chaud. Petite ou grande.", "prix": "8,50 € / 13,50 €"}
+ ],
+ "encart": {
+  "titre": "Le menu Bambini",
+  "texte": "Pour les enfants : une demi-pizza au choix, ou des demi-penne ou spaghetti, bolognaise, napolitaine ou carbonara. 6,50 €."
+ },
+ "photos": [
+  {"img": "vongole", "alt": "Deux assiettes de spaghetti aux palourdes et tomates cerises"},
+  {"img": "pizza-saumon", "alt": "Une pizza au saumon, persil et citron"},
+  {"img": "spaghetti-crevettes", "alt": "Des spaghetti aux crevettes et courgettes, sauce crémée"},
+  {"img": "ravioli", "alt": "Des raviolis sauce crème et herbes, copeaux de fromage, roquette et tomates cerises"},
+  {"img": "fruits-de-mer", "alt": "Des pâtes aux fruits de mer, moules, crevettes et citron"},
+  {"img": "salle", "alt": "La salle, ses tables aux nappes prune, sa cave à vin et ses tableaux colorés"}
+ ],
+ "bloc2": {
+  "titre": "En terrasse, rue Boecklin",
+  "texte": "Notre terrasse aux chaises rouges, une salle climatisée accessible aux personnes à mobilité réduite, un parking en libre-service, et vos animaux sont les bienvenus. Tickets restaurant et chèques vacances acceptés.",
+  "img": "terrasse",
+  "alt": "La terrasse de la Pizzéria Sarda, ses chaises rouges devant la vitrine"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:45-13:45", "18:30-22:00"],
+  "mercredi": ["11:45-13:45", "18:30-22:00"],
+  "jeudi": ["11:45-13:45", "18:30-22:00"],
+  "vendredi": ["11:45-13:45", "18:30-22:00"],
+  "samedi": ["11:45-13:45", "18:30-22:00"],
+  "dimanche": []
+ }
+}
