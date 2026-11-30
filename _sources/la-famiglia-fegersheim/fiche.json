@@ -1,0 +1,139 @@
+{
+ "slug": "la-famiglia-fegersheim",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 2,
+ "nom": "La Famiglia",
+ "activite": "Restaurant italien, pizzas et pâtes",
+ "description": "La Famiglia, restaurant italien au 24 rue de Lyon à Fegersheim : pizzas à la mozzarella fior di latte, linguine aux fruits de mer, carbonara au guanciale, tagliata. Terrasse, salle climatisée, à emporter.",
+ "ville": "Fegersheim",
+ "adresse": "24 rue de Lyon",
+ "cp_ville": "67640 Fegersheim",
+ "maps_dest": "48.4900896,7.6762056",
+ "tel": "+33388761474",
+ "tel_affiche": "03 88 76 14 74",
+ "email": "la.familiglia.fegersheim@gmail.com",
+ "resa_url": null,
+ "note": "4,5",
+ "avis": 289,
+ "couleurs": {
+  "principale": "#3f2a20",
+  "accent": "#c0262d"
+ },
+ "initiales": "LF",
+ "hero": "pizza-ionica",
+ "hero_alt": "Une pizza aux fruits de mer : moules, encornets, crevettes, mozzarella et persillade",
+ "hero_pos": "50% 50%",
+ "accroche": "La cuisine italienne authentique, rue de Lyon à Fegersheim",
+ "titre_lignes": [
+  "La Famiglia"
+ ],
+ "slogan": "Le grand-père apporte la patience, la grand-mère la passion, le père le travail et la mère la créativité. Mélangez le tout et vous obtiendrez La Famiglia.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de la carte",
+ "offre_intro": "Nos pizzas sont garnies de sauce tomate et de mozzarella fior di latte. Ajoutez une burrata pour 4,00 €.",
+ "offre": [
+  {
+   "titre": "Linguine della Ionica",
+   "texte": "Saint-Jacques, moules, encornets, gambas.",
+   "prix": "22,50 €"
+  },
+  {
+   "titre": "Carbonara del Capo",
+   "texte": "Guanciale, œuf, pecorino.",
+   "prix": "15,50 €"
+  },
+  {
+   "titre": "Linguine Pesca",
+   "texte": "Pesto, filet de saumon frais.",
+   "prix": "21,00 €"
+  },
+  {
+   "titre": "Linguine Arrabiata",
+   "texte": "Sauce tomate, n'duja, piments.",
+   "prix": "14,90 €"
+  },
+  {
+   "titre": "Tagliata",
+   "texte": "Tranches de filet de bœuf déglacées au vinaigre balsamique.",
+   "prix": "26,90 €"
+  },
+  {
+   "titre": "Pizza Ionica",
+   "texte": "Gambas, moules, Saint-Jacques, encornets, huile citronnée.",
+   "prix": "18,50 €"
+  },
+  {
+   "titre": "Pizza Sorella",
+   "texte": "Jambon blanc, burrata, roquette.",
+   "prix": "16,90 €"
+  },
+  {
+   "titre": "Pizza Calabrese",
+   "texte": "Poivrons marinés, ventricina (salami piquant), n'duja.",
+   "prix": "15,90 €"
+  },
+  {
+   "titre": "Margherita",
+   "texte": "",
+   "prix": "11,00 €"
+  }
+ ],
+ "encart": {
+  "titre": "Sur place, en terrasse ou à emporter",
+  "texte": "Une salle climatisée, une terrasse, et vos événements privés. Tous nos plats sont aussi à emporter."
+ },
+ "photos": [
+  {
+   "img": "pain-fleur",
+   "alt": "Un pain doré en forme de fleur, avec une salade de roquette et de tomates cerises"
+  },
+  {
+   "img": "pizza-cochon",
+   "alt": "Une pizza en forme de petit cochon, au jambon et à la mozzarella, pour les enfants"
+  },
+  {
+   "img": "tiramisu",
+   "alt": "Un tiramisu poudré de cacao en forme de botte italienne"
+  },
+  {
+   "img": "biscotti",
+   "alt": "Des sachets de biscotti aux amandes, prêts à offrir"
+  }
+ ],
+ "bloc2": {
+  "titre": "Une histoire de famille",
+  "texte": "Rue de Lyon à Fegersheim, une cuisine italienne authentique, le midi et le soir. Pour réserver votre table, appelez-nous.",
+  "img": "vins",
+  "alt": "Des bouteilles de lambrusco, de moscato d'Asti et de vin rouge italien"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "mardi": [],
+  "mercredi": [],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "dimanche": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ]
+ }
+}

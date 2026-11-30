@@ -154,3 +154,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | Casa Mia (Saverne) | Restaurant italien, pinsa | Libre Caslon Display / Public Sans | vert sauge de la salle, rouge de l'enseigne | hero pizza au jambon de Parme, carte avec prix |
 | 2026-11-30 | Le Marlex (Marlenheim) | Restaurant alsacien traditionnel | Grenze Gotisch / Schibsted Grotesk | vert des banquettes, rouge des nappes à carreaux | hero la salle, logo au sceau, carte alsacienne avec prix |
 | 2026-11-30 | La Galette de Philou (Wasselonne) | Pâtisserie, gâteaux personnalisés, traiteur | Abril Fatface / Great Vibes / Nunito Sans | prune et or, logo | hero pièce montée en arche, carte de Noël avec prix |
+| 2026-11-30 | La Famiglia (Fegersheim) | Restaurant italien | DM Serif Display / DM Sans | brun du tronc et rouge de leur logo | hero pizza Ionica, phrase de famille en slogan, carte avec prix |
