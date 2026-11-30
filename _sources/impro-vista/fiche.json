@@ -1,0 +1,73 @@
+{
+ "slug": "impro-vista",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 1,
+ "nom": "Impro'Vista",
+ "activite": "Restaurant, pizzas et tartes flambées",
+ "description": "Impro'Vista, 5a rue de l'Énergie à Obernai : plat du jour maison à 9,90 €, pizzas, tartes flambées, salades, et les desserts d'un chef pâtissier de formation. Terrasse, parking, à emporter.",
+ "ville": "Obernai",
+ "adresse": "5a rue de l'Énergie",
+ "cp_ville": "67210 Obernai",
+ "maps_dest": "48.454085,7.4947822",
+ "tel": "+33388333939",
+ "tel_affiche": "03 88 33 39 39",
+ "email": "impro.vista@icloud.com",
+ "resa_url": null,
+ "note": "4,1",
+ "avis": 51,
+ "couleurs": {
+  "principale": "#3a3d42",
+  "accent": "#c8362d"
+ },
+ "initiales": "IV",
+ "hero": "pizza-terrasse",
+ "hero_alt": "Une pizza aux tomates, olives, feta et basilic sur la terrasse, devant les bacs d'herbes aromatiques",
+ "hero_pos": "50% 70%",
+ "accroche": "Restaurant, pizzas et tartes flambées, zone sud d'Obernai",
+ "titre_lignes": [
+  "Impro'Vista"
+ ],
+ "slogan": "Le plat du jour fait maison, les pizzas, les tartes flambées et les desserts d'un chef pâtissier : dans la salle rouge et anthracite ou sur la terrasse.",
+ "nav_labels": {
+  "carte": "Chaque jour",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir le menu du jour",
+ "offre_titre": "Chaque jour chez Impro'Vista",
+ "offre_intro": "Un plat du jour maison, cuisiné sur place avec des produits frais, et le soir les tartes flambées.",
+ "offre": [
+  {"titre": "Menu du jour", "texte": "Lundi grillade et frites maison, mercredi burger maison, vendredi pizzas ; mardi et jeudi, selon les courses du matin.", "prix": "9,90 €"},
+  {"titre": "Tartes flambées à volonté", "texte": "Tous les soirs, par personne.", "prix": "10,90 €"},
+  {"titre": "Pizzas et tartes flambées", "texte": "Une généreuse carte, sur place ou à emporter.", "prix": ""},
+  {"titre": "Les desserts du chef", "texte": "Tartes aux fruits, tartes meringuées et verrines, par un pâtissier de formation.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Sur place, en terrasse ou à emporter",
+  "texte": "Une terrasse aux beaux jours, un coin enfants, un parking juste devant, et un service traiteur pour vos événements privés."
+ },
+ "photos": [
+  {"img": "burger", "alt": "Le burger maison au fromage, avec ses frites et sa salade, au bar d'Impro'Vista"},
+  {"img": "tarte-myrtilles", "alt": "Une tarte aux myrtilles couverte de pétales de meringue dorée, vue du dessus"},
+  {"img": "tarte-quetsches", "alt": "Une tarte aux quetsches sur une planche, devant les tables hautes de la salle"},
+  {"img": "pizza", "alt": "Une pizza aux tomates, olives noires, feta et basilic"},
+  {"img": "verrine", "alt": "Une verrine de crème et de biscuit émietté, sur une serviette rouge"},
+  {"img": "salade-tomates", "alt": "Une salade de tomates aux herbes et à l'ail, avec de la laitue"}
+ ],
+ "bloc2": {
+  "titre": "Une adresse des pros du coin",
+  "texte": "Sur la zone industrielle sud d'Obernai, dans un décor rouge et anthracite avec ses tables hautes le long du bar. Christophe Touzé, pâtissier de formation, y fait une cuisine simple et efficace.",
+  "img": "salle",
+  "alt": "La salle d'Impro'Vista, ses tables noires et ses serviettes rouges, et le bar au fond"
+ },
+ "horaires": {
+  "lundi": ["11:30-14:00"],
+  "mardi": ["11:30-14:00"],
+  "mercredi": ["11:30-14:00", "18:30-22:00"],
+  "jeudi": ["11:30-14:00", "18:30-22:00"],
+  "vendredi": ["11:30-14:00", "18:30-22:00"],
+  "samedi": ["18:30-22:00"],
+  "dimanche": ["18:30-22:00"]
+ }
+}
