@@ -1,0 +1,126 @@
+{
+ "slug": "barbuto-strasbourg",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 4,
+ "nom": "Barbu'To",
+ "activite": "Restaurant italien, pizza napolitaine et pasta",
+ "description": "Barbu'To, 15 rue Sainte-Barbe à Strasbourg : une cuisine italienne traditionnelle faite par des Italiens, avec des produits italiens. Pizza napolitaine, pasta, antipasti, desserts et vins italiens.",
+ "ville": "Strasbourg",
+ "adresse": "15 rue Sainte-Barbe",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.5816694,7.7458288",
+ "tel": "+33367074153",
+ "tel_affiche": "03 67 07 41 53",
+ "email": "barbutostrasbourg@gmail.com",
+ "instagram": "https://www.instagram.com/barbutostrasbourg/",
+ "resa_url": null,
+ "note": "4,4",
+ "avis": 881,
+ "couleurs": {
+  "principale": "#7d1626",
+  "accent": "#2e7d5b"
+ },
+ "initiales": "BT",
+ "hero": "pizza-figues",
+ "hero_alt": "Une pizza napolitaine au jambon cru, à la burrata, aux figues et au basilic, la croûte légèrement brûlée",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant italien, rue Sainte-Barbe à Strasbourg",
+ "titre_lignes": [
+  "Barbu'To"
+ ],
+ "slogan": "Une cuisine traditionnelle faite par des Italiens, avec 100 % de produits italiens : pasta, pizza napolitaine, antipasti, desserts et vins italiens.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques exemples de nos plats",
+ "offre_intro": "Pasta, pizza napolitaine, antipasti, desserts, et une sélection de vins italiens pour accompagner le tout. Venez découvrir notre carte.",
+ "offre": [
+  {
+   "titre": "Notre pizza inspirée du champion du monde",
+   "texte": "Pizza napolitaine.",
+   "prix": ""
+  },
+  {
+   "titre": "Les fameuses vongole de Pasquale",
+   "texte": "Spaghetti aux palourdes, tomates cerises et persil.",
+   "prix": ""
+  },
+  {
+   "titre": "La vraie salade caprese",
+   "texte": "",
+   "prix": ""
+  },
+  {
+   "titre": "Le risotto aux crevettes",
+   "texte": "",
+   "prix": ""
+  },
+  {
+   "titre": "Les antipasti",
+   "texte": "Charcuterie italienne, copeaux de parmesan, huile d'olive.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Sur place, en terrasse ou à emporter",
+  "texte": "Une salle climatisée, une terrasse sur les pavés de la rue Sainte-Barbe, vos événements privés, et nos plats à emporter."
+ },
+ "photos": [
+  {
+   "img": "vongole",
+   "alt": "Des spaghetti aux palourdes, tomates cerises et persil, dans une assiette creuse"
+  },
+  {
+   "img": "pizza-olives",
+   "alt": "Une pizza napolitaine aux olives, champignons, ricotta et basilic, présentée par le pizzaiolo"
+  },
+  {
+   "img": "risotto",
+   "alt": "Un risotto aux crevettes, petits pois et courge, avec du persil"
+  },
+  {
+   "img": "bresaola",
+   "alt": "Une tranche de pain grillé, charcuterie italienne, copeaux de parmesan et huile d'olive, avec une salade"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux murs rouges, son grand miroir, ses banquettes et son carrelage vert"
+  },
+  {
+   "img": "terrasse",
+   "alt": "La terrasse sur la place pavée, sous les arbres, devant les façades à volets"
+  }
+ ],
+ "bloc2": {
+  "titre": "Au cœur de Strasbourg",
+  "texte": "Rue Sainte-Barbe, sous nos parasols rouges : votre restaurant italien dans le centre de Strasbourg. Pour réserver, appelez-nous.",
+  "img": "facade",
+  "alt": "La façade rouge du Barbu'To, ses parasols et sa terrasse sur les pavés"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "18:00-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "18:00-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "18:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-22:00"
+  ],
+  "samedi": [
+   "12:00-22:00"
+  ],
+  "dimanche": []
+ }
+}

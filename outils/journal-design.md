@@ -159,3 +159,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | Trattoria del Amore (Eschau) | Restaurant italien | Fraunces / Work Sans | bleu canard des chaises, terre cuite | hero pizza mortadelle-pistache, ardoises avec prix |
 | 2026-11-30 | La Broche (Gambsheim) | Kebab, pizza, grill | Rammetto One / DM Sans | brun bois de leur carte, jaune or | hero pizza pâte maison qui tourne, carte avec prix |
 | 2026-11-30 | L'Intemporel (Drusenheim) | Restaurant, poissons et foie gras | Rozha One / Hanken Grotesk | vert olive de leur salle, rouge de leur logo | hero daurade royale, carte avec prix |
+| 2026-11-30 | Barbu'To (Strasbourg) | Restaurant italien, pizza napolitaine | Bebas Neue / Barlow | rouge bordeaux de leur façade, vert | hero pizza figues-burrata, plats de la galerie sans prix |
