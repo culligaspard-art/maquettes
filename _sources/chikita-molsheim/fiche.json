@@ -1,0 +1,83 @@
+{
+ "slug": "chikita-molsheim",
+ "famille": "emporter",
+ "polices": 1,
+ "nom": "CHIKITA",
+ "activite": "Sushis et cuisine japonaise, à emporter",
+ "description": "CHIKITA, 20 route Ecospace à Molsheim : sushis, california, nigiri, plateaux, poke bowls et ramen, exclusivement à emporter. Menu midi à 9,90 €.",
+ "ville": "Molsheim",
+ "adresse": "20 route Ecospace",
+ "cp_ville": "67120 Molsheim",
+ "maps_dest": "48.5319969,7.5047291",
+ "tel": "+33388972788",
+ "tel_affiche": "03 88 97 27 88",
+ "email": "tranhoahao7390@gmail.com",
+ "note": "4,6",
+ "avis": 113,
+ "couleurs": {
+  "principale": "#6e1420",
+  "accent": "#c9a24a"
+ },
+ "hero": "sushi-caviar",
+ "hero_alt": "Un nigiri au saumon couvert d'avocat, de caviar noir et d'œufs de saumon, sur une planche ronde en bois",
+ "hero_pos": "50% 50%",
+ "accroche": "Sushis et cuisine japonaise à emporter, route Ecospace à Molsheim",
+ "titre_lignes": [
+  "Chikita"
+ ],
+ "slogan": "California, nigiri, sashimi, plateaux à partager, poke bowls et ramen : préparés chez nous, exclusivement à emporter.",
+ "offre_titre": "Nos plateaux",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Sauces et suppléments (wasabi, gingembre, sauces maison) de 0,30 € à 1 €.",
+ "offre_groupes": [
+  {
+   "titre": "Le midi",
+   "items": [
+    {"titre": "Menu midi C1", "texte": "Tartare de saumon, riz vinaigré, une sauce soja au choix et une boisson en canette.", "prix": "9,90 €"},
+    {"titre": "Menu midi C2", "texte": "8 california saumon avocat fromage, 4 california concombre avocat fromage, une sauce soja et une boisson.", "prix": "9,90 €"},
+    {"titre": "Menu midi C3", "texte": "8 california saumon avocat fromage en panure et une boisson en canette.", "prix": "9,90 €"}
+   ]
+  },
+  {
+   "titre": "Les plateaux",
+   "items": [
+    {"titre": "Plateau végétarien", "texte": "14 pièces : maki ciboulette fromage, california concombre avocat, tofu mariné.", "prix": "11,50 €"},
+    {"titre": "Plateau yakitori", "texte": "Brochettes de poulet caramélisé, de saumon caramélisé et de poulet pané, salade de chou, riz nature.", "prix": "14,90 €"},
+    {"titre": "Plateau tradition", "texte": "California, maki, sashimi et nigiri au saumon, au thon, à la dorade et à la crevette.", "prix": "15,50 €"},
+    {"titre": "Plateau Chikita", "texte": "40 pièces, dont spring rolls crevette panée et nigiri dorade tataki.", "prix": "42,50 €"},
+    {"titre": "Plateau Chikita Royal", "texte": "60 pièces, avec nigiri saumon tataki shichimi et sashimi.", "prix": "62,50 €"}
+   ]
+  }
+ ],
+ "notes": [
+  {"k": "À emporter", "v": "uniquement, préparé à la commande"},
+  {"k": "Paiement", "v": "espèces, carte, sans contact"}
+ ],
+ "moment": {
+  "titre": "Sortis de nos mains",
+  "intro": "Quelques créations de Chikita :",
+  "items": [
+   {"img": "aburi", "titre": "Le saumon flambé", "texte": "Les pièces au saumon passé au chalumeau, sur leur ardoise.", "alt": "Des pièces de riz couvertes de saumon flambé au chalumeau, garnies de ciboulette, sur une ardoise noire"},
+   {"img": "rolls-printemps", "titre": "Les rolls de printemps", "texte": "Saumon, dorade, avocat, concombre et carotte.", "alt": "Des rolls en feuille de riz au saumon, à la dorade, à l'avocat et au concombre, à côté d'une bouteille de saké"},
+   {"img": "crunchy", "titre": "Les rolls croustillants", "texte": "En panure, garnis de tartare de saumon.", "alt": "Des rolls panés garnis de tartare de saumon épicé et d'œufs de poisson, avec une feuille de menthe et du citron"}
+  ]
+ },
+ "photos": [
+  {"img": "poke-thon", "alt": "Deux poke bowls au thon, edamame, carottes, concombre et avocat, avec le couvercle au logo Chikita"},
+  {"img": "ramen-boeuf", "alt": "Un bol de ramen au bœuf, œufs marinés, edamame, champignons noirs et oignons frits"}
+ ],
+ "commande_intro": "Tout est préparé à la commande, exclusivement à emporter : appelez-nous et passez prendre votre commande route Ecospace.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Un menu midi, un plateau, un poke bowl : la carte est ci-dessus."},
+  {"titre": "Appelez", "texte": "Au 03 88 97 27 88, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 20 route Ecospace à Molsheim, avec un parking sur place."}
+ ],
+ "horaires": {
+  "lundi": ["11:30-13:30", "18:00-20:30"],
+  "mardi": ["11:30-13:30", "18:00-20:30"],
+  "mercredi": ["11:30-13:30", "18:00-20:30"],
+  "jeudi": ["11:30-13:30", "18:00-20:30"],
+  "vendredi": ["11:30-13:30", "18:00-20:30"],
+  "samedi": [],
+  "dimanche": []
+ }
+}
