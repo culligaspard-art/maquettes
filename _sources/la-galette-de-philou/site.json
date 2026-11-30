@@ -1,0 +1,48 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "abril-fatface",
+   "weight": 400
+  },
+  {
+   "key": "script",
+   "family": "great-vibes",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "nunito-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "mardi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "mercredi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "jeudi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "vendredi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "samedi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "dimanche": [
+   "09:00-12:00"
+  ]
+ }
+}

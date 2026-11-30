@@ -1,0 +1,131 @@
+{
+ "slug": "la-galette-de-philou",
+ "famille": "patisserie",
+ "polices": 1,
+ "nom": "La Galette de Philou",
+ "nom_plaque": "Galette de Philou",
+ "ruban": "Gâteaux personnalisés",
+ "activite": "Pâtisserie, gâteaux personnalisés, traiteur",
+ "description": "La Galette de Philou, atelier de production artisanale au 7 rue du 23 Novembre à Wasselonne : pâtisseries, gâteaux personnalisés, gâteaux de mariage, bûches de Noël et plateaux traiteur sur commande. À emporter ou en livraison.",
+ "ville": "Wasselonne",
+ "adresse": "7 rue du 23 Novembre",
+ "cp_ville": "67310 Wasselonne",
+ "maps_dest": "48.6367929,7.4434942",
+ "tel": "+33695409488",
+ "tel_affiche": "06 95 40 94 88",
+ "email": "lagalettedephilou@gmail.com",
+ "facebook": "https://www.facebook.com/lagalettedephilou",
+ "note": "4,9",
+ "avis": 94,
+ "couleurs": {
+  "principale": "#4a3358",
+  "accent": "#b8913a"
+ },
+ "logo": "logo",
+ "hero": "mariage-qb",
+ "hero_alt": "Un gâteau de mariage à deux étages, crème au beurre, monogramme doré, roses blanches et figurines des mariés",
+ "hero_pos": "50% 50%",
+ "accroche": "Pâtisserie, gâteaux personnalisés et traiteur à Wasselonne",
+ "titre_lignes": [
+  "La Galette",
+  "de Philou"
+ ],
+ "slogan": "Des gâteaux personnalisés pour vos mariages, vos anniversaires et vos fêtes, des pâtisseries et un traiteur sur commande.",
+ "offre_titre": "La carte de Noël",
+ "offre_intro": "Bûches, gâteaux de Noël et plateaux traiteur, à commander. Autres modèles sur devis.",
+ "offre": [
+  {
+   "titre": "Bûches de Noël",
+   "texte": "Maisonnette, Sensationnelle, Tentation des Îles ou Succulente. Pour 4 ou 8 personnes.",
+   "prix": "22 € / 40 €"
+  },
+  {
+   "titre": "Bûches traditionnelles",
+   "texte": "Biscuit viennois moelleux, crème vanille, chocolat ou café. Pour 4 ou 8 personnes.",
+   "prix": "20 € / 36 €"
+  },
+  {
+   "titre": "Bûche glacée Sucre d'Or",
+   "texte": "Caramel beurre salé, base dacquoise aux amandes. 6 à 8 parts.",
+   "prix": "36 €"
+  },
+  {
+   "titre": "Bûche glacée Le Choc'Pistache",
+   "texte": "Crème glacée pistache et chocolat. 6 à 8 parts.",
+   "prix": "36 €"
+  },
+  {
+   "titre": "Gâteau Bougie illuminée",
+   "texte": "Gâteau thème Noël, 6 à 8 parts.",
+   "prix": "69 €"
+  },
+  {
+   "titre": "Plateau festif",
+   "texte": "25 pièces : foie gras confit d'oignon, saumon, boudin aux noix, jambon cru, crevettes cocktail sur biscuit croquant.",
+   "prix": "45 €"
+  },
+  {
+   "titre": "Plateau gourmand",
+   "texte": "24 pièces : minis cheeseburgers, minis pizzas, minis croissants, verrines de taboulé, minis wraps.",
+   "prix": "40 €"
+  },
+  {
+   "titre": "Pain surprise",
+   "texte": "Charcuterie et fromage, pain de campagne, pour 6 personnes.",
+   "prix": "25 €"
+  },
+  {
+   "titre": "Toute l'année",
+   "texte": "Gâteaux personnalisés, number cakes, gâteaux de mariage et cupcakes, sur devis."
+  }
+ ],
+ "photos": [
+  {
+   "img": "drip-cake",
+   "alt": "Un drip cake bleu et rose surmonté de deux petites baskets en sucre, entouré de cupcakes bleus et roses"
+  },
+  {
+   "img": "mariage-roses",
+   "alt": "Un gâteau de mariage à trois étages, dentelle, monogramme doré, roses blanches et fleurs roses"
+  },
+  {
+   "img": "fraisier",
+   "alt": "Un grand fraisier carré, crème mousseline, fraises et chantilly, dans sa boîte"
+  }
+ ],
+ "bloc2": {
+  "titre": "Un atelier de production artisanale",
+  "texte": "Rue du 23 Novembre à Wasselonne, nous préparons vos pâtisseries, vos gâteaux personnalisés et le traiteur sur commande. À emporter ou en livraison : pour commander, appelez-nous.",
+  "img": "drip-cake",
+  "alt": "Un drip cake bleu et rose et ses cupcakes, avec la carte de La Galette de Philou"
+ },
+ "horaires": {
+  "lundi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "mardi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "mercredi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "jeudi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "vendredi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "samedi": [
+   "09:00-12:00",
+   "13:30-18:30"
+  ],
+  "dimanche": [
+   "09:00-12:00"
+  ]
+ }
+}
