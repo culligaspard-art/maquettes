@@ -149,3 +149,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | CHIKITA (Molsheim) | Sushis et cuisine japonaise à emporter | Chango / Work Sans | bordeaux et or de leur logo | Modèle emporter ; hero rond : leur nigiri saumon-avocat-caviar ; plateaux et menus midi avec prix (leur carte « Nos plateaux ») |
 | 2026-11-30 | Impro'Vista (Obernai) | Restaurant, pizzas et tartes flambées | Young Serif / Karla | anthracite et rouge de la salle | hero pizza en terrasse, menu du jour et flambée à volonté |
 | 2026-11-30 | L'Ours Blanc (Bischheim) | Restaurant, cuisine moderne | Marcellus / Figtree | bleu ardoise de l'assiette et rouge du linge de table | hero pièce de viande, carte complète avec prix |
+| 2026-11-30 | La Crêperie de Molsheim (Molsheim) | Crêperie | Gloock / Manrope | brun et jaune d'or du logo et de la carte | hero galette aux Saint-Jacques, logo dans le sceau d'ouverture |

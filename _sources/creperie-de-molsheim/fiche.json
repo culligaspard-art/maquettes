@@ -1,0 +1,78 @@
+{
+ "slug": "creperie-de-molsheim",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 9,
+ "nom": "La Crêperie de Molsheim",
+ "activite": "Crêperie, galettes et crêpes",
+ "description": "La Crêperie de Molsheim, 2 place de l'Hôtel de Ville : galettes de sarrasin et crêpes tournées à la main, à la demande, avec des produits frais. Terrasse sur la place, du mardi au samedi.",
+ "ville": "Molsheim",
+ "adresse": "2 place de l'Hôtel de Ville",
+ "cp_ville": "67120 Molsheim",
+ "maps_dest": "48.5418292,7.4926799",
+ "tel": "+33388382852",
+ "tel_affiche": "03 88 38 28 52",
+ "email": "la.creperie.de.molsheim@gmail.com",
+ "resa_url": null,
+ "note": "4,6",
+ "avis": 661,
+ "couleurs": {
+  "principale": "#4a2c17",
+  "accent": "#e8a30c"
+ },
+ "initiales": "C",
+ "logo": "logo",
+ "hero": "galette-saint-jacques",
+ "hero_alt": "Une galette de sarrasin dentelée, garnie de noix de Saint-Jacques snackées sur une fondue de poireaux, avec sa salade",
+ "hero_pos": "50% 45%",
+ "accroche": "Crêperie, place de l'Hôtel de Ville à Molsheim",
+ "titre_lignes": [
+  "La Crêperie",
+  "de Molsheim"
+ ],
+ "slogan": "Des galettes de sarrasin et des crêpes tournées à la main, à la demande, avec des produits frais et bruts. Le chef Thierry et son équipe vous accueillent en salle ou sur la terrasse.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques galettes et crêpes de la carte",
+ "offre_intro": "Les galettes de sarrasin sont servies avec de la salade, et sans gluten (traces possibles). Les suggestions changent au gré des saisons et de l'inspiration du chef.",
+ "offre": [
+  {"titre": "La Complète", "texte": "Œuf, emmental et jambon.", "prix": "14,20 €"},
+  {"titre": "La Forestière", "texte": "Œuf, emmental, jambon blanc et champignons à la crème.", "prix": "15,80 €"},
+  {"titre": "La Bergère", "texte": "Chèvre, épinards frais, noix, emmental, jambon Forêt-Noire et miel.", "prix": "16,20 €"},
+  {"titre": "La Paysanne", "texte": "Oignons confits, pommes de terre sautées, emmental, lardons et fromage blanc aux herbes.", "prix": "17,40 €"},
+  {"titre": "L'Alsacienne", "texte": "Munster d'Alsace, pommes de terre sautées, fromage blanc aux herbes, emmental, lardons et oignons confits.", "prix": "18,50 €"},
+  {"titre": "La Norvégienne", "texte": "Saumon fumé, emmental, câpres, citron et fromage blanc aux herbes.", "prix": "19,90 €"},
+  {"titre": "Crêpe caramel beurre salé maison", "texte": "", "prix": "6,50 €"},
+  {"titre": "Crêpe chocolat maison, amandes grillées et chantilly", "texte": "", "prix": "7,00 €"},
+  {"titre": "Menu enfant", "texte": "Jusqu'à 10 ans : un sirop, une galette salée et une crêpe sucrée au choix.", "prix": "11,50 €"}
+ ],
+ "encart": {
+  "titre": "Tournées à la demande",
+  "texte": "Chaque galette et chaque crêpe est tournée à la main au moment de la commande. Une fois par an, le chef participe au concours des Meilleurs Crêpiers de France, en Bretagne. Les glaces viennent d'un artisan glacier d'Ittenheim."
+ },
+ "photos": [
+  {"img": "galette-automnale", "alt": "La galette L'Automnale : girolles, marrons grillés, œufs, jambon fumé et chips de lard, au milieu des fougères et des potimarrons"},
+  {"img": "galette-burrata", "alt": "Une galette à la burrata, au jambon italien, aux olives noires et à la roquette, avec des traits de pesto rouge et vert"},
+  {"img": "gaspacho", "alt": "Un bol de gaspacho maison aux tomates et à la ciboule, avec la carte de la crêperie"},
+  {"img": "galette-saint-jacques", "alt": "Une galette aux noix de Saint-Jacques et à la fondue de poireaux"}
+ ],
+ "bloc2": {
+  "titre": "Sur la place de l'Hôtel de Ville",
+  "texte": "Au cœur du centre-ville, face aux façades à colombages : une salle pour l'hiver et une terrasse sous les auvents dès les beaux jours. Pour réserver votre table, appelez-nous.",
+  "img": "terrasse",
+  "alt": "La terrasse de la crêperie sous ses auvents jaunes, sur la place de l'Hôtel de Ville et ses maisons à colombages"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:45-14:00", "18:45-22:00"],
+  "mercredi": ["11:45-14:00", "18:45-22:00"],
+  "jeudi": ["11:45-14:00", "18:45-22:00"],
+  "vendredi": ["11:45-14:00", "18:45-22:00"],
+  "samedi": ["11:45-14:00", "18:45-22:00"],
+  "dimanche": []
+ }
+}
