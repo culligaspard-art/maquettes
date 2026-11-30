@@ -1,0 +1,84 @@
+{
+ "slug": "le-comptoir-truchtersheim",
+ "famille": "emporter",
+ "polices": 5,
+ "nom": "Le Comptoir",
+ "activite": "Bistro et snack, kebab, burgers et grillades",
+ "description": "Le Comptoir, bistro et snack au 6 rue de Strasbourg à Truchtersheim : kebabs à la broche poulet maison, yufkas, burgers, assiettes grillades. Sur place, en terrasse ou à emporter.",
+ "ville": "Truchtersheim",
+ "adresse": "6 rue de Strasbourg",
+ "cp_ville": "67370 Truchtersheim",
+ "maps_dest": "48.6623636,7.6091664",
+ "tel": "+33973682201",
+ "tel_affiche": "09 73 68 22 01",
+ "email": "lecomptoir.truch@gmail.com",
+ "facebook": "https://www.facebook.com/p/Le-comptoir-Truchtersheim-61557034242752/",
+ "note": "4,3",
+ "avis": 205,
+ "couleurs": {
+  "principale": "#7a1f2b",
+  "accent": "#e8c26a"
+ },
+ "logo": "logo",
+ "hero": "kofte",
+ "hero_alt": "Des köftes grillés sur un riz pilaf aux tomates, avec une salade et une sauce",
+ "hero_pos": "45% 45%",
+ "accroche": "Bistro et snack, 6 rue de Strasbourg à Truchtersheim",
+ "titre_lignes": ["Le Comptoir"],
+ "slogan": "Broche poulet maison et bœuf 100 % bœuf, pain frais du boulanger, préparés chaque matin. Sur place, en terrasse ou à emporter.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Deux sauces au choix par sandwich et par assiette.",
+ "offre_groupes": [
+  {"titre": "Les sandwichs", "items": [
+   {"titre": "Kebab poulet « fait maison »", "texte": "Poulet, crudités au choix.", "prix": "8,00 €"},
+   {"titre": "Kebab 100 % bœuf", "texte": "Bœuf, crudités au choix.", "prix": "8,50 €"},
+   {"titre": "Kebab mixte", "texte": "Bœuf et poulet, crudités au choix.", "prix": "8,90 €"},
+   {"titre": "Le Truch'", "texte": "En kebab ou en yufka : sauce maison, bœuf, poulet ou mixte, oignons et poivrons grillés, cornichons, raclette fondue.", "prix": "10,40 €"},
+   {"titre": "Yufka poulet « fait maison »", "texte": "Poulet, crudités au choix. En maxi : 14,50 €.", "prix": "8,50 €"}
+  ]},
+  {"titre": "Les assiettes", "items": [
+   {"titre": "Kebab mixte", "texte": "Bœuf et poulet, salade, accompagnement au choix.", "prix": "14,00 €"},
+   {"titre": "Kofte", "texte": "Kofte, salade, accompagnement au choix.", "prix": "14,90 €"},
+   {"titre": "Émincé de poulet", "texte": "Salade, accompagnement au choix.", "prix": "12,90 €"},
+   {"titre": "Végétarien", "texte": "Deux galettes de pomme de terre, feta, salade, accompagnement au choix.", "prix": "10,90 €"}
+  ]},
+  {"titre": "Les burgers", "items": [
+   {"titre": "Classic", "texte": "Steak de bœuf, cheddar, salade, sauce maison, oignons, cornichons. Avec des frites.", "prix": "12,40 €"},
+   {"titre": "Le New York", "texte": "Double steak de bœuf, cheddar, sauce maison, salade, oignons, cornichons.", "prix": "14,90 €"},
+   {"titre": "Burger l'Oriental", "texte": "Sauce orientale maison, oignons grillés, jalapeño, cheddar.", "prix": "14,40 €"},
+   {"titre": "Le Kochers'Burger", "texte": "Triple steak de bœuf, triple raclette, rösti, sauce maison, oignons rouges, tomate.", "prix": "20,90 €"}
+  ]}
+ ],
+ "notes": [
+  {"k": "Formule à emporter", "v": "+4 € : une portion de frites et une boisson 33 cl"},
+  {"k": "Les burgers", "v": "existent aussi en version végétarienne"}
+ ],
+ "moment": {
+  "titre": "Préparé chaque matin",
+  "intro": "Ce qui sort de la cuisine du Comptoir :",
+  "items": [
+   {"img": "burgers", "titre": "Les burgers", "texte": "Pain noir au sésame, cheddar, frites et crudités.", "alt": "Deux burgers au pain noir et au sésame, avec des frites, des carottes râpées, du maïs et du chou rouge"},
+   {"img": "burger-anglais", "titre": "Le burger L'Anglais", "texte": "Sauce barbecue, oignons, cornichons, steak de bœuf, cheddar.", "alt": "Un burger au pain doré et au sésame, avec ses frites et sa salade"},
+   {"img": "salade", "titre": "La salade", "texte": "Carottes, maïs, chou rouge, oignons et sauce blanche.", "alt": "Un bol de salade de crudités, carottes, maïs, chou rouge, sauce blanche et aneth"}
+  ]
+ },
+ "photos": [
+  {"img": "facade", "alt": "La façade bordeaux et crème du Comptoir, rue de Strasbourg, avec ses tables en terrasse"},
+  {"img": "terrasse", "alt": "La terrasse du Comptoir, ses grandes tables en bois et ses parasols verts"}
+ ],
+ "commande_intro": "Par téléphone au 09 73 68 22 01 : vous passez la prendre au 6 rue de Strasbourg.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Un kebab, une yufka, un burger, une assiette : la carte est ci-dessus."},
+  {"titre": "Appelez", "texte": "Au 09 73 68 22 01, du lundi au samedi."},
+  {"titre": "Passez la prendre", "texte": "Au 6 rue de Strasbourg, ou restez manger en terrasse."}
+ ],
+ "horaires": {
+  "lundi": ["11:30-21:00"],
+  "mardi": ["11:30-21:00"],
+  "mercredi": ["11:30-21:00"],
+  "jeudi": ["11:30-21:00"],
+  "vendredi": ["11:30-21:00"],
+  "samedi": ["11:30-21:00"],
+  "dimanche": []
+ }
+}

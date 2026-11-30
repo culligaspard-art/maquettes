@@ -1,0 +1,35 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "bowlby-one",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "archivo",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "11:30-21:00"
+  ],
+  "mardi": [
+   "11:30-21:00"
+  ],
+  "mercredi": [
+   "11:30-21:00"
+  ],
+  "jeudi": [
+   "11:30-21:00"
+  ],
+  "vendredi": [
+   "11:30-21:00"
+  ],
+  "samedi": [
+   "11:30-21:00"
+  ],
+  "dimanche": []
+ }
+}
