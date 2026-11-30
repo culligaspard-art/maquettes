@@ -1,0 +1,78 @@
+{
+ "slug": "litaliano-strasbourg",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 10,
+ "nom": "L'Italiano",
+ "activite": "Ristorante pizzeria",
+ "description": "L'Italiano, 133 avenue de Colmar à Strasbourg : cuisine traditionnelle italienne faite maison, pâtes fraîches, pizzas, viandes et poissons. Chef napolitain.",
+ "ville": "Strasbourg",
+ "adresse": "133 avenue de Colmar",
+ "cp_ville": "67100 Strasbourg",
+ "maps_dest": "48.56402,7.752654",
+ "tel": "+33368415939",
+ "tel_affiche": "03 68 41 59 39",
+ "email": "tavola.litaliano@gmail.com",
+ "instagram": "https://www.instagram.com/italianostrasbourg/",
+ "facebook": "https://m.facebook.com/LItaliano-109691757381351/",
+ "resa_url": null,
+ "note": "4,5",
+ "avis": 263,
+ "couleurs": {
+  "principale": "#24533a",
+  "accent": "#d9434a"
+ },
+ "initiales": "I",
+ "hero": "paccheri",
+ "hero_alt": "Des paccheri sur une crème verte, lardons grillés et copeaux de parmesan",
+ "hero_pos": "50% 50%",
+ "accroche": "Ristorante pizzeria, avenue de Colmar à Strasbourg",
+ "titre_lignes": [
+  "L'Italiano"
+ ],
+ "slogan": "Une cuisine italienne casareccia, faite maison, dans un cadre convivial et familial. En cuisine, Nicola, notre chef napolitain.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de la carte",
+ "offre_intro": "Des antipasti aux desserts, des pâtes fraîches et des pizzas : Naples est le berceau de la pizza. Chaque semaine, nos suggestions s'ajoutent à la carte.",
+ "offre": [
+  {"titre": "Don Gennaro", "texte": "Tagliolini, pâtes fraîches, boulettes pur bœuf français, sauce tomate, basilic, mozzarella fior di latte, parmesan.", "prix": "18 €"},
+  {"titre": "Lasagna della Nonna", "texte": "Pâte fraîche maison, sauce bolognaise, béchamel, boulettes pur bœuf français, ricotta, mozzarella fior di latte, basilic, parmesan.", "prix": "15,50 €"},
+  {"titre": "Tagliatelle alla Norma", "texte": "Pâtes fraîches, sauce tomate, aubergine, ricotta, poivre, basilic, copeaux de parmesan.", "prix": "15 €"},
+  {"titre": "Margellina", "texte": "Pizza blanche, San Daniele, roquette, tomates cerises, mozzarella fior di latte, bufala, parmesan, basilic.", "prix": "16 €"},
+  {"titre": "Napoletana", "texte": "Tomate, ail, origan, persil, olives noires, mozzarella fior di latte, huile d'olive, parmesan.", "prix": "13,50 €"},
+  {"titre": "Cuoppo Mediterraneo", "texte": "Friture mixte de calamars, crevettes, courgettes.", "prix": "17 €"},
+  {"titre": "Plancha dell'Italiano", "texte": "Assortiment de charcuteries et fromages italiens.", "prix": "15 €"}
+ ],
+ "encart": {
+  "titre": "Soirées privées et traiteur",
+  "texte": "Pour les fêtes de fin d'année et toute l'année : service traiteur pour vos soirées festives ou familiales, et privatisation du restaurant. Nous sommes aussi spécialisés en cuisine de la mer, poissons et crustacés."
+ },
+ "photos": [
+  {"img": "tagliatelle", "alt": "Des tagliatelle à la sauce tomate et aubergine, ricotta, copeaux de parmesan et basilic"},
+  {"img": "pizza-burrata", "alt": "Une pizza blanche au jambon cru, tomates cerises, burrata et copeaux de parmesan"},
+  {"img": "spaghetti", "alt": "Des spaghetti aux lardons, persil et copeaux de parmesan"},
+  {"img": "pizza", "alt": "Une pizza à la tomate, olives noires, fruits de mer et persil"},
+  {"img": "antipasti", "alt": "Des légumes grillés, aubergines, courgettes et poivrons, servis en antipasti"},
+  {"img": "tartes", "alt": "Deux tartelettes meringuées"}
+ ],
+ "bloc2": {
+  "titre": "Avenue de Colmar",
+  "texte": "Une salle climatisée, accessible aux personnes à mobilité réduite. Le midi du lundi au vendredi, le soir du jeudi au samedi, et les soirs de match du Racing à domicile.",
+  "img": "salle",
+  "alt": "La salle de L'Italiano, son comptoir à l'enseigne du restaurant, ses ardoises et un grand portrait en noir et blanc"
+ },
+ "horaires": {
+  "lundi": ["12:00-14:00"],
+  "mardi": ["12:00-14:00"],
+  "mercredi": ["12:00-14:00"],
+  "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": ["19:00-22:00"],
+  "dimanche": []
+ }
+}
