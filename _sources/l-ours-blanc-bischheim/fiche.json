@@ -1,0 +1,77 @@
+{
+ "slug": "l-ours-blanc-bischheim",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 5,
+ "nom": "L'Ours Blanc",
+ "activite": "Restaurant, cuisine moderne",
+ "description": "L'Ours Blanc, 96 route de Bischwiller à Bischheim : foie gras et saumon marinés maison, magret au miel et à la fève de tonka, pièce du boucher maturée 21 jours, desserts revisités. Sur place ou à emporter.",
+ "ville": "Bischheim",
+ "adresse": "96 route de Bischwiller",
+ "cp_ville": "67800 Bischheim",
+ "maps_dest": "48.617928,7.7546784",
+ "tel": "+33367975187",
+ "tel_affiche": "03 67 97 51 87",
+ "email": "sebastienclaus@live.fr",
+ "resa_url": null,
+ "note": "4,7",
+ "avis": 22,
+ "couleurs": {
+  "principale": "#1f3550",
+  "accent": "#a3262b"
+ },
+ "initiales": "OB",
+ "hero": "viande",
+ "hero_alt": "Une pièce de viande rôtie et tranchée, son jus, des carottes, des courgettes et du brocoli",
+ "hero_pos": "50% 40%",
+ "accroche": "Restaurant, cuisine moderne, route de Bischwiller",
+ "titre_lignes": [
+  "L'Ours Blanc"
+ ],
+ "slogan": "Le foie gras et le saumon marinés maison, le magret au miel et à la fève de tonka, et des desserts revisités : le midi et le soir, sur place ou à emporter.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "La carte",
+ "offre_intro": "Tous les plats sont accompagnés de légumes frais et de frites. La carte change selon l'arrivage.",
+ "offre": [
+  {"titre": "Foie gras de canard maison", "texte": "Pain toasté.", "prix": "12 €"},
+  {"titre": "Saumon mariné maison", "texte": "Croustillant de pomme de terre, fromage blanc au concombre et à l'aneth.", "prix": "10 €"},
+  {"titre": "Crevettes marinées au citron yuzu", "texte": "Guacamole épicé, chips de légumes.", "prix": "10 €"},
+  {"titre": "Pièce du boucher « vintage séché 21 jours »", "texte": "Sauce au poivre.", "prix": "18 €"},
+  {"titre": "Magret de canard rôti", "texte": "Sauce miel et fève de tonka.", "prix": "18 €"},
+  {"titre": "Filet de rouget", "texte": "Risotto croustillant, ratatouille, sauce au Ricard.", "prix": "18 €"},
+  {"titre": "Rognon de veau flambé au cognac", "texte": "Entier ou émincé, sauce moutarde à l'ancienne.", "prix": "18 €"},
+  {"titre": "Burger français", "texte": "Brie, mayonnaise, salade, tomate, oignon frit.", "prix": "16 €"},
+  {"titre": "Mille-feuille aux fraises façon « L'Ours Blanc »", "texte": "", "prix": "7 €"},
+  {"titre": "Vacherin exotique revisité", "texte": "Meringue, mangue et ananas frais, chantilly, sorbet coco et mangue, coulis de fruits rouges.", "prix": "7 €"}
+ ],
+ "encart": {
+  "titre": "Sur place ou à emporter",
+  "texte": "Le restaurant est ouvert tous les jours. Des places de parking gratuites vous attendent devant, et nous préparons aussi vos plats à emporter."
+ },
+ "photos": [
+  {"img": "magret", "alt": "Un magret de canard tranché, sauce brune, carottes, courgette et brocoli dans une assiette creuse"},
+  {"img": "saumon", "alt": "Le saumon mariné à l'aneth, son croustillant et son fromage blanc au concombre, sur une assiette bleue"},
+  {"img": "gateau", "alt": "Un gâteau d'anniversaire couvert de crème, de fraises, de kiwis et de physalis, avec une bougie 10"},
+  {"img": "foie-gras", "alt": "Le foie gras maison sur une table dressée de rouge, avec une bouteille de champagne"}
+ ],
+ "bloc2": {
+  "titre": "Une table dressée de rouge",
+  "texte": "Route de Bischwiller, à Bischheim : une cuisine moderne, un espace fumeurs séparé, et une table pour vos anniversaires. Réservez votre table par téléphone.",
+  "img": "foie-gras",
+  "alt": "Le foie gras maison sur une table dressée de rouge, avec une bouteille de champagne"
+ },
+ "horaires": {
+  "lundi": ["11:45-14:00"],
+  "mardi": ["11:00-14:00", "18:00-21:30"],
+  "mercredi": ["11:00-14:00", "18:00-21:30"],
+  "jeudi": ["11:00-14:00", "18:00-21:30"],
+  "vendredi": ["11:00-14:00", "18:00-21:30"],
+  "samedi": ["18:00-21:30"],
+  "dimanche": ["11:45-14:00", "18:45-21:30"]
+ }
+}
