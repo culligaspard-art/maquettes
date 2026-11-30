@@ -47,7 +47,7 @@ Champs obligatoires : `slug`, `famille`, `nom`, `activite`, `ville`, `adresse`, 
 Champs utiles par famille :
 - `beaute` : `forme`, `logo_blanc` (logo blanc pour l'ouverture), `offre`, `photos` (jusqu'à 7, la galerie), `bloc2` (bandeau sombre avec une photo).
 - `emporter` : `offre_groupes` (la carte avec les prix), `notes`, `moment`, `etapes` (facultatif), `hero` = un plat vu de dessus si possible (il tourne).
-- `patisserie` : `nom_plaque` (nom court sur la plaque), `ruban`, `photos` (6, la vitrine), `bloc2` (obligatoire, la maison), `commande`.
+- `patisserie` : `nom_plaque` (nom court sur la plaque), `ruban`, `photos` (6, la vitrine), `bloc2` (obligatoire, la maison), `commande`, `offre` (affichée en liste avec les prix sous les photos, depuis le 30/11).
 - `restaurant` : `offre` (plats), `encart`, `photos` (la 1re à côté de la carte, les 5 suivantes en mosaïque), `bloc2`, `resa_url`.
 - `artisan` : `offre` (services), `photos` (réalisations), `zone`, `bloc2.faits`, `dessin`.
 - `commerce` : `photos` (l'étal, 3 à 6 avec titre), `offre` (liste simple), `bloc2` (la maison), `hero_legende`.
