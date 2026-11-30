@@ -161,3 +161,4 @@ Une ligne par maquette. Avant chaque nouveau site, relire les 10 dernières lign
 | 2026-11-30 | L'Intemporel (Drusenheim) | Restaurant, poissons et foie gras | Rozha One / Hanken Grotesk | vert olive de leur salle, rouge de leur logo | hero daurade royale, carte avec prix |
 | 2026-11-30 | Barbu'To (Strasbourg) | Restaurant italien, pizza napolitaine | Bebas Neue / Barlow | rouge bordeaux de leur façade, vert | hero pizza figues-burrata, plats de la galerie sans prix |
 | 2026-11-30 | Pizzéria Sarda (Strasbourg) | Pizzeria, restaurant italien | Young Serif / Karla | rouge de leur logo, vert basilic | hero pizza pistache-burrata, carte avec prix, encart Bambini |
+| 2026-11-30 | Pizzeria Insieme (Strasbourg) | Pizza napoletana | Marcellus / Figtree | bordeaux de leur logo, cuivre de leur four | hero geste du basilic, carte avec prix, encart emporter et vélo |

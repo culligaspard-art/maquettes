@@ -1,0 +1,80 @@
+{
+ "slug": "pizzeria-insieme",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 5,
+ "nom": "Pizzeria Insieme",
+ "activite": "Pizza napoletana",
+ "description": "Pizzeria Insieme, 1 rue de Verdun à Strasbourg, quartier de l'Orangerie : pizza napoletana, antipasti, salades et desserts, sur place, à emporter ou livrés à vélo.",
+ "ville": "Strasbourg",
+ "adresse": "1 rue de Verdun",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.5852498,7.7698802",
+ "tel": "+33388450114",
+ "tel_affiche": "03 88 45 01 14",
+ "email": "insieme67000@gmail.com",
+ "instagram": "https://www.instagram.com/insieme_pizzeria/",
+ "facebook": "https://www.facebook.com/pages/category/Caterer/Insieme-Pizzeria-104662567951578/",
+ "resa_url": null,
+ "note": "4,6",
+ "avis": 477,
+ "couleurs": {
+  "principale": "#8e2b33",
+  "accent": "#c57b45"
+ },
+ "initiales": "IN",
+ "hero": "geste",
+ "hero_alt": "Les mains du pizzaiolo déposent des feuilles de basilic sur une pâte nappée de tomate",
+ "hero_pos": "50% 78%",
+ "accroche": "Pizza napoletana, quartier de l'Orangerie à Strasbourg",
+ "titre_lignes": [
+  "Insieme"
+ ],
+ "slogan": "Une cuisine italienne simple, où tout tient au choix des produits. Antipasti, pizze, desserts et vins, choisis avec soin.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques pizze et antipasti",
+ "offre_intro": "La pâte napolitaine, cuite dans notre four en cuivre. Voici une partie de notre carte.",
+ "offre": [
+  {"titre": "Margherita", "texte": "Tomates pelées, mozza fior di latte, huile d'olive, basilic.", "prix": "12 €"},
+  {"titre": "Fresca", "texte": "Tomates pelées, mozzarella di bufala, artichauts grillés, copeaux de Grana Padano, huile d'olive, basilic.", "prix": "16 €"},
+  {"titre": "Ortolana", "texte": "Tomates pelées, mozza fior di latte, aubergines grillées, champignons, tomates séchées, poivrons grillés, amandes, huile d'olive, basilic.", "prix": "17 €"},
+  {"titre": "4 Formaggi", "texte": "Mozza fior di latte, crème fraîche, Grana Padano, gorgonzola, provola, poivre, huile d'olive, basilic.", "prix": "16 €"},
+  {"titre": "Marinara sbagliata", "texte": "Tomates pelées, tomates datterini, ail, origan, anchois, câpres, olives, huile d'olive, basilic.", "prix": "15 €"},
+  {"titre": "Burrata", "texte": "Servie avec une focaccia napolitaine, origan et huile d'olive.", "prix": "10 €"},
+  {"titre": "Baba napolitain au limoncello", "texte": "", "prix": "9 €"},
+  {"titre": "Tiramisu du jour", "texte": "Fait maison.", "prix": "7 €"}
+ ],
+ "encart": {
+  "titre": "À emporter ou livré à vélo",
+  "texte": "Appelez-nous au 03 88 45 01 14 pour emporter vos pizze, de la burrata ou de la mozzarella di bufala. Livraison à vélo avec Kooglof (CoopCycle)."
+ },
+ "photos": [
+  {"img": "four", "alt": "Le four à pizza au dôme de cuivre, ses pelles accrochées au mur"},
+  {"img": "deux-pizzas", "alt": "Deux pizzas napolitaines aux bords gonflés et tachetés, une margherita et une au jambon, artichauts et champignons"},
+  {"img": "salle", "alt": "La salle, ses tables en bois clair, sa banquette noire et son mur bleu dessiné de poissons"},
+  {"img": "margherita", "alt": "Une margherita coupée en parts, mozzarella fondue et basilic"},
+  {"img": "vitrine", "alt": "La vitrine gravée de fleurs, le mot pizzeria et l'église de l'autre côté de la rue"},
+  {"img": "dessert", "alt": "Un dessert crémeux en verrine"},
+  {"img": "trois-pizzas", "alt": "Trois pizzas posées sur le comptoir en marbre"}
+ ],
+ "bloc2": {
+  "titre": "Au coin de la rue de Verdun",
+  "texte": "Notre pizzeria est au cœur du quartier de l'Orangerie. Une salle, une terrasse, et la pizza napoletana du mardi au samedi, midi et soir.",
+  "img": "facade",
+  "alt": "La façade de la pizzeria, ses stores gris « Pizza Napoletana » et « Trattoria »"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-13:30", "18:30-21:00"],
+  "mercredi": ["12:00-13:30", "18:30-21:00"],
+  "jeudi": ["12:00-13:30", "18:30-21:00"],
+  "vendredi": ["12:00-13:30", "18:30-21:00"],
+  "samedi": ["12:00-13:30", "18:30-21:00"],
+  "dimanche": []
+ }
+}
