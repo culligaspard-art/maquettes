@@ -1,0 +1,76 @@
+{
+ "slug": "lintemporel-drusenheim",
+ "famille": "restaurant",
+ "braises": false,
+ "polices": 6,
+ "nom": "L'Intemporel",
+ "activite": "Restaurant, poissons, crustacés et foie gras",
+ "description": "L'Intemporel, 1 pont du Rhin à Drusenheim, chez Nathalie et Fabrice Bienvenot : foie gras de canard, saint-jacques et gambas, daurade royale en croûte de sel. Tous les plats sont faits maison.",
+ "ville": "Drusenheim",
+ "adresse": "1 pont du Rhin",
+ "cp_ville": "67410 Drusenheim",
+ "maps_dest": "48.7554832,7.9666731",
+ "tel": "+33388077045",
+ "tel_affiche": "03 88 07 70 45",
+ "email": "bienvenot.nathalie@orange.fr",
+ "resa_url": null,
+ "note": "4,5",
+ "avis": 82,
+ "couleurs": {
+  "principale": "#38431c",
+  "accent": "#c4122f"
+ },
+ "initiales": "LI",
+ "hero": "daurade",
+ "hero_alt": "Une daurade royale sur une ardoise, avec des pommes de terre grenaille, du poireau fondant, un citron et sa sauce",
+ "hero_pos": "50% 45%",
+ "accroche": "Restaurant au pont du Rhin, à Drusenheim",
+ "titre_lignes": [
+  "L'Intemporel"
+ ],
+ "slogan": "Bienvenue chez Nathalie et Fabrice Bienvenot : poissons, crustacés et foie gras, et tous nos plats sont faits maison.",
+ "nav_labels": {
+  "carte": "La carte",
+  "lieu": "La maison",
+  "horaires": "Horaires et accès"
+ },
+ "bouton_offre": "Voir la carte",
+ "offre_titre": "Quelques plats de la carte",
+ "offre_intro": "Les entrées sont servies uniquement suivies d'un plat principal. Consultez aussi notre tableau de suggestions.",
+ "offre": [
+  {"titre": "Friture de petits poissons", "texte": "Mayonnaise à la moutarde à l'ancienne. En entrée, à l'apéritif ou à partager.", "prix": "16 €"},
+  {"titre": "Terrine de foie gras de canard", "texte": "Chutney aux fruits, pain. En entrée ou en plat (32 €).", "prix": "23 €"},
+  {"titre": "Escalope de foie gras de canard", "texte": "Pommes caramélisées. En entrée ou en plat (36 €).", "prix": "27 €"},
+  {"titre": "Salade de saint-jacques et gambas", "texte": "Vinaigrette thaï douce. En entrée ou en plat (28 €).", "prix": "19 €"},
+  {"titre": "Soupe de poissons", "texte": "Croûtons à l'ail, gruyère râpé, rouille.", "prix": "15 €"},
+  {"titre": "Gambas décortiquées", "texte": "Juste snackées, pesto, spaghetti à l'ail.", "prix": "30 €"},
+  {"titre": "Daurade royale en croûte de sel", "texte": "Beurre citronné.", "prix": "35 €"},
+  {"titre": "Cassolette de saint-jacques et gambas", "texte": "", "prix": "29 €"}
+ ],
+ "encart": {
+  "titre": "Faits maison",
+  "texte": "Tous nos plats sont faits maison. Si vous réservez en ligne et n'avez pas de confirmation dans les 30 minutes, appelez-nous au 03 88 07 70 45."
+ },
+ "photos": [
+  {"img": "spaghetti", "alt": "Des spaghetti au pesto et aux gambas snackées, avec un brin de romarin"},
+  {"img": "salade-mer", "alt": "Une salade de saint-jacques et de gambas, tomates cerises, trévise et citron"},
+  {"img": "thon", "alt": "Un pavé de thon sur une fondue de poivrons, roquette, tomates rôties et coulis vert, sur une assiette noire"},
+  {"img": "tournedos", "alt": "Un tournedos surmonté d'une escalope de foie gras poêlée, nappé de sauce"},
+  {"img": "dessert", "alt": "Un dessert aux framboises et aux meringues roses, dans une assiette creuse blanche"}
+ ],
+ "bloc2": {
+  "titre": "Une salle pour vos fêtes",
+  "texte": "Au pont du Rhin, une salle claire, une terrasse et un parking. Nous accueillons aussi vos repas de famille et vos événements privés : appelez-nous pour en parler.",
+  "img": "salle",
+  "alt": "La salle dressée pour une fête : longue table blanche, fleurs, ballons dorés et cœur rouge à la fenêtre"
+ },
+ "horaires": {
+  "lundi": ["12:00-13:45"],
+  "mardi": ["12:00-13:45"],
+  "mercredi": [],
+  "jeudi": ["12:00-13:45", "18:45-21:00"],
+  "vendredi": ["12:00-13:45", "18:45-21:00"],
+  "samedi": ["18:45-21:00"],
+  "dimanche": ["12:00-14:00", "18:45-20:45"]
+ }
+}
