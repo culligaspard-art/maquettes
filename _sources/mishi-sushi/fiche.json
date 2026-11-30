@@ -1,0 +1,95 @@
+{
+ "slug": "mishi-sushi",
+ "famille": "emporter",
+ "polices": 6,
+ "nom": "Mishi Sushi & Ramen",
+ "activite": "Restaurant japonais, sushi, ramen et donburi",
+ "description": "Mishi Sushi & Ramen, 18 rue de Saverne à Molsheim : sushi, poke bowls, ramen au bouillon maison et donburi. Sur place, à emporter, et possibilité de livraison.",
+ "ville": "Molsheim",
+ "adresse": "18 rue de Saverne",
+ "cp_ville": "67120 Molsheim",
+ "maps_dest": "48.543475,7.4921744",
+ "tel": "+33986175297",
+ "tel_affiche": "09 86 17 52 97",
+ "email": "mishisushi67120@gmail.com",
+ "note": "4,7",
+ "avis": 306,
+ "couleurs": {
+  "principale": "#17505c",
+  "accent": "#e4523b"
+ },
+ "hero": "plateau-sushis",
+ "hero_alt": "Un plateau de sushis au saumon, au thon et à la crevette, de makis et de california rolls aux oignons frits",
+ "hero_pos": "50% 45%",
+ "accroche": "Sushi, ramen et donburi, 18 rue de Saverne à Molsheim",
+ "titre_lignes": [
+  "Mishi Sushi",
+  "& Ramen"
+ ],
+ "slogan": "Les plateaux de sushis, les poke bowls, les ramen au bouillon maison et les donburi : sur place, à emporter ou livrés chez vous.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte : les ramen et les donburi, avec leurs prix. Les sushis et les poke bowls sont à découvrir sur place.",
+ "offre_groupes": [
+  {
+   "titre": "Les ramen",
+   "items": [
+    {"titre": "Ramen", "texte": "Bouillon maison : shio, shoyu, miso, tonkotsu ou ikei.", "prix": "15,90 €"},
+    {"titre": "Ramen végan", "texte": "Bouillon végan, ou miso végan.", "prix": "15,90 €"},
+    {"titre": "Œuf en supplément", "texte": "", "prix": "2 €"},
+    {"titre": "Chashu en supplément", "texte": "", "prix": "3,90 €"},
+    {"titre": "Tofu en supplément", "texte": "", "prix": "2 €"}
+   ]
+  },
+  {
+   "titre": "Les donburi",
+   "items": [
+    {"titre": "Donburi karaage", "texte": "", "prix": "13,90 €"},
+    {"titre": "Donburi katsu", "texte": "", "prix": "13,90 €"},
+    {"titre": "Donburi dak spicy", "texte": "", "prix": "13,90 €"},
+    {"titre": "Donburi dak sweet and sour", "texte": "", "prix": "13,90 €"},
+    {"titre": "Donburi curry japonais", "texte": "", "prix": "13,90 €"}
+   ]
+  },
+  {
+   "titre": "Les desserts",
+   "items": [
+    {"titre": "Mochis", "texte": "Les 3 pièces.", "prix": "3,90 €"},
+    {"titre": "Mochi glacé", "texte": "", "prix": "2,50 €"},
+    {"titre": "Tiramisu", "texte": "", "prix": "5,50 €"},
+    {"titre": "Cheesecake au yuzu", "texte": "", "prix": "5,50 €"}
+   ]
+  }
+ ],
+ "notes": [
+  {"k": "Sur place", "v": "ou à emporter"},
+  {"k": "Livraison", "v": "possible, au 09 86 17 52 97"}
+ ],
+ "moment": {
+  "titre": "Dans nos bols",
+  "intro": "Ce qui sort de la cuisine de Mishi :",
+  "items": [
+   {"img": "poke-porc", "titre": "Le poke bowl", "texte": "Carottes, avocat, edamame, radis, concombre et sésame.", "alt": "Un poke bowl aux carottes râpées, avocat, edamame, radis, concombre, viande grillée et sauce, vu du dessus"},
+   {"img": "bento-brochettes", "titre": "Le bento", "texte": "Brochettes grillées, riz au sésame et salade de champignons.", "alt": "Un bento rouge avec trois brochettes grillées, du riz au sésame et une salade de champignons"},
+   {"img": "bol-boeuf", "titre": "Le bol au bœuf", "texte": "Bœuf sauté, oignon rouge, menthe et coriandre.", "alt": "Un bol de bœuf sauté avec oignon rouge, menthe, coriandre, avocat et edamame"}
+  ]
+ },
+ "photos": [
+  {"img": "poke-mangue", "alt": "Un poke bowl à la mangue, avocat, edamame, radis et carottes, vu du dessus"},
+  {"img": "facade", "alt": "La vitrine de Mishi Sushi rue de Saverne, et la voiture de livraison à leurs couleurs"}
+ ],
+ "commande_intro": "Par téléphone : vous passez la prendre au 18 rue de Saverne, ou nous vous la livrons.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Des sushis, un poke bowl, des ramen : la carte est ci-dessus."},
+  {"titre": "Appelez", "texte": "Au 09 86 17 52 97, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 18 rue de Saverne, ou demandez la livraison."}
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:45-13:30", "18:00-21:00"],
+  "mercredi": ["11:45-13:30", "18:00-21:00"],
+  "jeudi": ["11:45-13:30", "18:00-21:00"],
+  "vendredi": ["11:45-13:30", "18:00-21:00"],
+  "samedi": ["11:45-13:30", "18:00-21:00"],
+  "dimanche": []
+ }
+}
