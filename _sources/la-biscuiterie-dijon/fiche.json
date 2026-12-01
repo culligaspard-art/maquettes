@@ -1,0 +1,69 @@
+{
+ "slug": "la-biscuiterie-dijon",
+ "famille": "restaurant",
+ "nom": "La Biscuiterie",
+ "activite": "Salon de thé artisanal",
+ "description": "La Biscuiterie, salon de thé artisanal au 12 rue de la Poste à Dijon : pâtisseries, cakes, gâteaux et biscuits faits maison, chocolat chaud artisanal, cafés, thés, petits-déjeuners et brunch végétarien sur réservation. Carte avec prix, horaires et accès.",
+ "ville": "Dijon",
+ "adresse": "12 rue de la Poste",
+ "cp_ville": "21000 Dijon",
+ "maps_dest": "47.3235444,5.035727",
+ "tel": "+33988093626",
+ "tel_affiche": "09 88 09 36 26",
+ "email": "labiscuiterie.dijon@gmail.com",
+ "note": "4,7",
+ "avis": 176,
+ "couleurs": {
+  "principale": "#4d6470",
+  "accent": "#c9a46a"
+ },
+ "initiales": "B",
+ "hero": "facade",
+ "hero_alt": "La devanture gris-bleu de La Biscuiterie, salon de thé artisanal, ses vitrines, son ardoise et ses tables de terrasse",
+ "hero_pos": "50% 50%",
+ "accroche": "Salon de thé artisanal, rue de la Poste à Dijon",
+ "titre_lignes": [
+  "La Biscuiterie"
+ ],
+ "slogan": "Pâtisseries, cakes, gâteaux, biscuits et confiseries, fabriqués par nos soins. Car nous mangeons avec les yeux.",
+ "offre_titre": "La carte",
+ "offre_intro": "Commande au comptoir. Un extrait de notre carte, avec les prix.",
+ "offre": [
+  {"titre": "Café'Scuit", "texte": "Un café et des biscuits du moment.", "prix": "3 €"},
+  {"titre": "Double'Scuits", "texte": "Un café et un assortiment de biscuits du moment.", "prix": "4,50 €"},
+  {"titre": "Cappuccino", "texte": "", "prix": "3,70 €"},
+  {"titre": "Chocolat chaud artisanal", "texte": "Ou viennois, à 4,70 €. Laits végétaux : amande, soja, coco ou avoine.", "prix": "4,20 €"},
+  {"titre": "Mocha viennois", "texte": "", "prix": "4,70 €"},
+  {"titre": "Smoothie de saison", "texte": "", "prix": "4 €"},
+  {"titre": "Jus de fruits pressés de saison", "texte": "", "prix": "4,50 €"},
+  {"titre": "Granola maison", "texte": "Avec son fromage blanc. Petit-déjeuner jusqu'à 11 h 30.", "prix": "6,50 €"},
+  {"titre": "Une part de cake et un double expresso", "texte": "", "prix": "6 €"},
+  {"titre": "Brioches perdues sucrées maison", "texte": "Et jus de fruits de saison.", "prix": "8,50 €"},
+  {"titre": "Pains perdus salés", "texte": "Bacon et œufs au plat.", "prix": "8,50 €"}
+ ],
+ "encart": {
+  "titre": "Le brunch du dimanche",
+  "texte": "Découvrez nos brunchs gourmands, le dimanche, entièrement végétariens. Uniquement sur réservation, au 09 88 09 36 26."
+ },
+ "photos": [
+  {"img": "chocolat", "alt": "Un chocolat chaud saupoudré de cacao dans une tasse grise, sur une étoffe bleue"},
+  {"img": "tartes", "alt": "Une tarte à la banane, chantilly et copeaux de chocolat, à côté d'une tarte meringuée dorée"},
+  {"img": "gateau", "alt": "Un gâteau rose à la chantilly, coiffé de fraises et décoré de vermicelles et de cœurs en sucre"},
+  {"img": "the", "alt": "Une théière en fonte, une tasse et un filtre de thé en vrac sur une table en bois clair"}
+ ],
+ "bloc2": {
+  "titre": "Le salon",
+  "texte": "Une salle claire aux murs de pierre et d'horloges, des tables en bois et des chaises bleu ciel. Au comptoir, nos pâtisseries, cakes, gâteaux, biscuits et confiseries, fabriqués par nos soins.",
+  "img": "salle",
+  "alt": "La salle aux murs de pierre ornés d'horloges, ses tables en bois clair et ses chaises bleu ciel"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-18:00"],
+  "mercredi": ["12:00-18:00"],
+  "jeudi": ["12:00-18:00"],
+  "vendredi": ["12:00-18:00"],
+  "samedi": ["10:00-19:00"],
+  "dimanche": []
+ }
+}

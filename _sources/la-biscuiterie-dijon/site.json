@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "rozha-one",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "hanken-grotesk",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-18:00"
+  ],
+  "mercredi": [
+   "12:00-18:00"
+  ],
+  "jeudi": [
+   "12:00-18:00"
+  ],
+  "vendredi": [
+   "12:00-18:00"
+  ],
+  "samedi": [
+   "10:00-19:00"
+  ],
+  "dimanche": []
+ }
+}
