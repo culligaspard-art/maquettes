@@ -1,0 +1,113 @@
+{
+ "slug": "asie-gourmand",
+ "famille": "emporter",
+ "polices": 3,
+ "nom": "Asie Gourmand",
+ "activite": "Restaurant vietnamien",
+ "description": "Asie Gourmand, restaurant vietnamien au 12 rue de l'Académie à Strasbourg : bánh mì, phở bò, bò bún, nouilles sautées, plats signatures et formules du midi. Sur place, à emporter ou en livraison.",
+ "ville": "Strasbourg",
+ "adresse": "12 rue de l'Académie",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.5815107,7.7612548",
+ "tel": "+33367996313",
+ "tel_affiche": "03 67 99 63 13",
+ "email": "asiegourmand@gmail.com",
+ "note": "4,8",
+ "avis": 342,
+ "couleurs": {
+  "principale": "#7f2b26",
+  "accent": "#d6a431"
+ },
+ "logo": "logo",
+ "hero": "bo-nouilles-dessus",
+ "hero_alt": "Un bol de nouilles sautées au bœuf vu du dessus, entouré de nems, de samoussas, d'un rouleau de printemps et de beignets de crevettes",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant vietnamien, 12 rue de l'Académie à Strasbourg",
+ "titre_lignes": ["Asie", "Gourmand"],
+ "slogan": "Les saveurs authentiques du Vietnam. Une cuisine familiale transmise de génération en génération, avec des produits frais et halal.",
+ "offre_titre": "La carte",
+ "offre_intro": "Toute notre carte, avec les prix. Sur place, à emporter ou en livraison.",
+ "offre_groupes": [
+  {"titre": "Bánh mì", "items": [
+   {"titre": "Bánh mì poulet citronnelle", "texte": "Pain garni de carottes marinées, concombre, coriandre et sauce de la cheffe.", "prix": "6,90 €"},
+   {"titre": "Bánh mì bœuf citronnelle", "texte": "Même garniture, au bœuf.", "prix": "6,90 €"},
+   {"titre": "Bánh mì tofu citronnelle", "texte": "Végétarien.", "prix": "6,90 €"},
+   {"titre": "Bánh mì traditionnel au porc vietnamien", "texte": "Carottes marinées, concombre, coriandre, sauce de la cheffe et mayonnaise.", "prix": "6,90 €"}
+  ]},
+  {"titre": "Les dynamites", "items": [
+   {"titre": "Dynamite poulet", "texte": "Filet de poulet pané maison, sauce relevée, sauce signature de la cheffe, salade fraîcheur et oignons frits croustillants.", "prix": "6,90 €"},
+   {"titre": "Dynamite crevette", "texte": "Crevettes panées maison, mêmes sauces et garniture.", "prix": "7,50 €"},
+   {"titre": "Dynamite tofu", "texte": "Tofu pané maison. Végétarien.", "prix": "6,90 €"}
+  ]},
+  {"titre": "Entrées", "items": [
+   {"titre": "Nems poulet, crevette ou légumes", "texte": "Deux pièces.", "prix": "4,90 €"},
+   {"titre": "Samoussa bœuf", "texte": "Trois pièces.", "prix": "5,90 €"},
+   {"titre": "Beignets de crevette", "texte": "Quatre pièces.", "prix": "6,50 €"},
+   {"titre": "Rouleaux de printemps", "texte": "Quatre pièces : vermicelles de riz, pousses de soja, coriandre, menthe, carotte, poulet et crevette.", "prix": "7,90 €"},
+   {"titre": "Bánh xèo", "texte": "Crêpe au lait de coco et au curcuma, garnie de poulet, crevettes, pousses de soja et coriandre, servie avec une sauce nuoc-mâm.", "prix": "7,50 €"},
+   {"titre": "Gyoza de légumes", "texte": "Quatre pièces. Végétarien.", "prix": "5,00 €"},
+   {"titre": "Riz cantonais", "texte": "Poulet, œuf, petits pois, sauce de la cheffe. Riz parfumé seul : 3,00 €.", "prix": "5,90 €"}
+  ]},
+  {"titre": "Bò bún et soupe", "items": [
+   {"titre": "Phở bò", "texte": "Bouillon de bœuf, nouilles de riz, lamelles de bœuf, pousses de soja, cébette, oignon, coriandre, citron.", "prix": "15,90 €"},
+   {"titre": "Bò bún poulet à la citronnelle", "texte": "Vermicelles de riz froids, poulet sauté à la citronnelle, soja, concombre, carotte marinée, salade, menthe, oignons frits, nem, cacahuètes.", "prix": "14,90 €"},
+   {"titre": "Bò bún bœuf à la citronnelle", "texte": "La même recette, au bœuf sauté.", "prix": "15,90 €"},
+   {"titre": "Bò bún tofu à la citronnelle", "texte": "La même recette, au tofu. Végétarien.", "prix": "14,90 €"}
+  ]},
+  {"titre": "Nos plats signatures", "items": [
+   {"titre": "Poulet crousty", "texte": "Filet de poulet croustillant, sauce de la cheffe, oignons frits, cébette, crudités.", "prix": "12,50 €"},
+   {"titre": "Tasty crousty", "texte": "Poulet croustillant, mayonnaise signature, sauce aigre-douce, oignons frits, ciboulette.", "prix": "13,90 €"},
+   {"titre": "Tasty spicy", "texte": "Poulet croustillant, mayonnaise signature relevée, sauce de la cheffe, oignons frits, ciboulette.", "prix": "13,90 €"},
+   {"titre": "Poulet citronnelle", "texte": "Poulet sauté à la citronnelle, crudités.", "prix": "13,50 €"},
+   {"titre": "Bœuf aux oignons", "texte": "Bœuf sauté aux oignons, sauce oignon, crudités.", "prix": "13,90 €"},
+   {"titre": "Bœuf lúc lắc", "texte": "Bœuf mariné sauté aux oignons, poivrons et tomates, servi avec un œuf au plat.", "prix": "15,50 €"},
+   {"titre": "Crevettes sautées au curry et coco", "texte": "Crevettes sautées au lait de coco, curry et curcuma.", "prix": "16,50 €"},
+   {"titre": "Crousty tofus", "texte": "Tofus panés maison, légumes sautés à l'huile de sésame, oignons frits, sauce de la cheffe. Végétarien.", "prix": "14,50 €"}
+  ]},
+  {"titre": "Nouilles", "items": [
+   {"titre": "Nouilles sautées aux légumes", "texte": "", "prix": "12,50 €"},
+   {"titre": "Nouilles sautées au poulet", "texte": "", "prix": "13,90 €"},
+   {"titre": "Nouilles sautées au bœuf ou aux crevettes", "texte": "", "prix": "14,90 €"},
+   {"titre": "Nouilles piquantes au poulet frit ou au tofu frit", "texte": "", "prix": "14,90 €"}
+  ]},
+  {"titre": "Formules", "items": [
+   {"titre": "Formule midi", "texte": "Poulet crousty ou nouilles aux légumes, et une boisson.", "prix": "13,50 €"},
+   {"titre": "Formule gourmande", "texte": "Nems au choix, poulet crousty ou nouilles aux légumes, et une boisson.", "prix": "17,50 €"}
+  ]}
+ ],
+ "notes": [
+  {"k": "Produits", "v": "frais et halal"},
+  {"k": "Formules", "v": "boissons à 2,50 € incluses, hors boissons premium"}
+ ],
+ "moment": {
+  "titre": "Sortis de la cuisine",
+  "intro": "Quelques plats de la carte :",
+  "items": [
+   {"img": "luc-lac", "titre": "Bœuf lúc lắc", "texte": "Bœuf mariné, poivrons, tomates et son œuf au plat.", "alt": "Un bol de riz au bœuf sauté, tomates, poivrons et concombre, surmonté d'un œuf au plat"},
+   {"img": "pho-bo", "titre": "Phở bò", "texte": "Le bouillon de bœuf, les nouilles de riz et les lamelles de bœuf.", "alt": "Un bol de phở au bœuf, nouilles de riz, boulettes et lamelles de bœuf, oignon et coriandre"},
+   {"img": "nouilles-crevettes", "titre": "Nouilles aux crevettes", "texte": "Nouilles sautées, crevettes et carottes.", "alt": "Des nouilles sautées surmontées de crevettes et de coriandre, dans un bol bleu, avec des baguettes"}
+  ]
+ },
+ "photos": [
+  {"img": "table-dessus", "alt": "Une table vue du dessus : nouilles sautées, beignets de crevettes, samoussas, gyoza et rouleau de printemps, avec le logo Asie Gourmand"},
+  {"img": "crevettes-gyoza", "alt": "Des gyoza nappés de sauce et de carottes, des beignets de crevettes et des samoussas sur des plats bleus"},
+  {"img": "table-du-soir", "alt": "Une table du soir : nouilles au bœuf, riz aux crevettes et au curry, riz sauté et nems à la menthe"},
+  {"img": "nems-samoussas", "alt": "Des nems et des samoussas sur un plat noir, avec trois sauces à tremper"},
+  {"img": "gyoza", "alt": "Des gyoza grillés autour d'une saucière, avec des nouilles sautées derrière"}
+ ],
+ "commande_intro": "Par téléphone au 03 67 99 63 13 : vous passez prendre votre commande au 12 rue de l'Académie. Nous livrons aussi.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Un bánh mì, un bò bún, un plat signature ou une formule."},
+  {"titre": "Appelez", "texte": "Au 03 67 99 63 13, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 12 rue de l'Académie, ou faites-vous livrer."}
+ ],
+ "horaires": {
+  "lundi": ["11:30-14:00", "19:00-21:30"],
+  "mardi": ["11:30-14:00", "19:00-21:30"],
+  "mercredi": [],
+  "jeudi": ["11:30-14:00", "19:00-21:30"],
+  "vendredi": ["11:30-14:00", "19:00-22:00"],
+  "samedi": ["19:00-22:00"],
+  "dimanche": ["19:00-21:00"]
+ }
+}
