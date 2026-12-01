@@ -1,0 +1,165 @@
+{
+ "slug": "la-fourchette-luronne",
+ "famille": "restaurant",
+ "polices": 0,
+ "nom": "La Fourchette Luronne",
+ "activite": "Restaurant de cuisine française et franc-comtoise",
+ "description": "La Fourchette Luronne, restaurant au 4 route de la Saline à Lure : menu du jour, friture de carpe à volonté, croûte aux morilles, assiette franc-comtoise au Mont d'or, terrasse couverte. Carte avec prix, horaires et accès.",
+ "ville": "Lure",
+ "adresse": "4 route de la Saline",
+ "cp_ville": "70200 Lure",
+ "maps_dest": "47.6732243,6.5082821",
+ "tel": "+33384200009",
+ "tel_affiche": "03 84 20 00 09",
+ "email": "lafourchetteluronne1@orange.fr",
+ "note": "4,4",
+ "avis": 677,
+ "couleurs": {
+  "principale": "#a51d24",
+  "accent": "#d9a25f"
+ },
+ "logo": "logo",
+ "hero": "terrasse",
+ "hero_alt": "La terrasse couverte sous sa charpente en bois, les suspensions en osier allumées, les tables et le jardin fleuri",
+ "hero_pos": "50% 42%",
+ "accroche": "Restaurant à Lure, route de la Saline",
+ "titre_lignes": [
+  "La Fourchette",
+  "Luronne"
+ ],
+ "slogan": "Une cuisine française et franc-comtoise, du menu du jour à la croûte aux morilles, en salle ou sur la terrasse couverte.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Le midi, du mardi au vendredi, le menu du jour.",
+ "offre": [
+  {
+   "titre": "Menu du jour",
+   "texte": "Entrée, plat et dessert. Le midi, du mardi au vendredi.",
+   "prix": "19,50 €"
+  },
+  {
+   "titre": "Menu du jour en deux plats",
+   "texte": "Entrée et plat, ou plat et dessert.",
+   "prix": "16,50 €"
+  },
+  {
+   "titre": "Plat du jour",
+   "texte": "",
+   "prix": "13,50 €"
+  },
+  {
+   "titre": "Œuf cocotte au Mont d'or",
+   "texte": "Œuf de chez Ringuey, lardons, Mont d'or, oignon, pain.",
+   "prix": "6,90 €"
+  },
+  {
+   "titre": "Croûte aux morilles",
+   "texte": "Morilles, crème, croûtons de pain. En entrée, ou 24,90 € en plat.",
+   "prix": "14,90 €"
+  },
+  {
+   "titre": "Cassolette d'escargots maison",
+   "texte": "Escargots, persillade, crème.",
+   "prix": "9,90 €"
+  },
+  {
+   "titre": "Friture de carpe à volonté",
+   "texte": "Carpe de la pisciculture du Sundgau, frites, salade, mayonnaise, citron.",
+   "prix": "24,90 €"
+  },
+  {
+   "titre": "Filet de truite rose aux amandes",
+   "texte": "Truite de la pisciculture Beaume, risotto.",
+   "prix": "23 €"
+  },
+  {
+   "titre": "Assiette franc-comtoise au Mont d'or",
+   "texte": "Saucisse fumée de Montbéliard, saucisse de Morteau, jambon cuit du Haut-Doubs, pommes de terre grenaille, salade, sauce au Mont d'or.",
+   "prix": "24,90 €"
+  },
+  {
+   "titre": "Filet de bœuf aux morilles",
+   "texte": "Pommes de terre rôties, légumes. Charolais ou Limousin, origine France.",
+   "prix": "34,90 €"
+  },
+  {
+   "titre": "Menu terroir",
+   "texte": "Croûte aux morilles, suprême de volaille au vin d'Arbois et au Comté, coupe glacée aux griottes de Fougerolles.",
+   "prix": "39,90 €"
+  },
+  {
+   "titre": "Menu enfant",
+   "texte": "Steak haché frites, hamburger frites ou mini friture de carpe, une boule de glace, un sirop ou un diabolo.",
+   "prix": "12,50 €"
+  },
+  {
+   "titre": "Vacherin glacé maison",
+   "texte": "",
+   "prix": "9,90 €"
+  },
+  {
+   "titre": "Rocher praliné maison",
+   "texte": "",
+   "prix": "11,90 €"
+  }
+ ],
+ "encart": {
+  "titre": "Le vendredi midi, c'est poisson",
+  "texte": "Tous les vendredis midi, c'est poisson. Nos viandes sont sélectionnées par notre maître boucher, la carpe vient de la pisciculture du Sundgau et la truite de la pisciculture Beaume."
+ },
+ "photos": [
+  {
+   "img": "sardines",
+   "alt": "Des filets de sardine sur une brunoise de légumes de saison, sauce vierge, riz et citron"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle dressée pour une fête, nappes blanches, fleurs et chaises en cuir camel"
+  },
+  {
+   "img": "pasteque",
+   "alt": "Un dessert d'été sur une tranche de pastèque : sorbets, fruits frais et menthe"
+  },
+  {
+   "img": "macarons",
+   "alt": "Un dessert aux macarons, sorbet, fruits rouges et chantilly dans une assiette creuse"
+  },
+  {
+   "img": "saumon",
+   "alt": "Des assiettes de saumon sur un riz aux légumes, dressées en série en cuisine"
+  },
+  {
+   "img": "facade",
+   "alt": "La maison de La Fourchette Luronne, son toit de tuiles et l'enseigne à la fourchette rouge"
+  }
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Une salle climatisée, une terrasse couverte au calme pour les beaux jours, et un parking gratuit devant le restaurant. Nous accueillons aussi vos repas de famille, vos fêtes et vos mariages, et nous préparons vos plats à emporter.",
+  "img": "coeurs",
+  "alt": "Deux desserts en forme de cœur glacé rouge sur sablé, sauce chocolat et physalis"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-13:30",
+   "19:00-20:30"
+  ],
+  "mercredi": [
+   "12:00-13:30",
+   "19:00-20:30"
+  ],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-20:30"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "dimanche": []
+ }
+}
