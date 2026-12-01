@@ -1,0 +1,158 @@
+{
+ "slug": "lescale-nancy",
+ "famille": "restaurant",
+ "nom": "L'Escale",
+ "activite": "Restaurant de cuisine française traditionnelle",
+ "description": "L'Escale, 37 rue des Maréchaux à Nancy, près de la place Stanislas : cuisine française traditionnelle, raffinée et faite maison depuis 1997. Menu Saveur, carte avec prix, deux salles climatisées et une terrasse. Horaires et réservation.",
+ "ville": "Nancy",
+ "adresse": "37 rue des Maréchaux",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6940178,6.1806761",
+ "tel": "+33383350931",
+ "tel_affiche": "03 83 35 09 31",
+ "email": "lescale.ncy@gmail.com",
+ "note": "4,3",
+ "avis": 1061,
+ "couleurs": {
+  "principale": "#2b3a3a",
+  "accent": "#c9b98d"
+ },
+ "initiales": "E",
+ "hero": "gourmand",
+ "hero_alt": "Un café gourmand sur ardoise : macaron, financier au physalis, verrines, groseilles, carambole, kiwi et un expresso",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant à Nancy, près de la place Stanislas",
+ "titre_lignes": [
+  "L'Escale"
+ ],
+ "slogan": "Depuis 1997, une cuisine française traditionnelle, raffinée et faite maison, à deux pas de la place Stanislas.",
+ "offre_titre": "La carte",
+ "offre_intro": "Notre carte et notre Menu Saveur, avec les prix.",
+ "offre": [
+  {
+   "titre": "Menu Saveur",
+   "texte": "Entrée, plat et dessert, au choix dans la carte du menu. Entrée et plat, ou plat et dessert : 36 €.",
+   "prix": "45 €"
+  },
+  {
+   "titre": "Quiche lorraine à la muscade",
+   "texte": "Et salade verte.",
+   "prix": "12 €"
+  },
+  {
+   "titre": "Feuilleté au munster et lard fumé",
+   "texte": "",
+   "prix": "15 €"
+  },
+  {
+   "titre": "Carpaccio de tomate d'antan",
+   "texte": "Burrata et jambon cru.",
+   "prix": "15 €"
+  },
+  {
+   "titre": "Terrine de foie gras",
+   "texte": "Chutney de mirabelle et pain d'épices.",
+   "prix": "20 €"
+  },
+  {
+   "titre": "Risotto végétarien de saison",
+   "texte": "",
+   "prix": "18,90 €"
+  },
+  {
+   "titre": "Poisson du jour",
+   "texte": "Et son accompagnement de saison.",
+   "prix": "19,90 €"
+  },
+  {
+   "titre": "Bavette de bœuf, sauce béarnaise",
+   "texte": "Frites maison.",
+   "prix": "20,90 €"
+  },
+  {
+   "titre": "Tartare de bœuf",
+   "texte": "Frites maison et salade verte.",
+   "prix": "22,90 €"
+  },
+  {
+   "titre": "Brochette de Saint-Jacques au chorizo",
+   "texte": "Risotto crémeux au paprika.",
+   "prix": "26,90 €"
+  },
+  {
+   "titre": "Pavé de thon, sauce chimichurri",
+   "texte": "Tian de légumes à la provençale.",
+   "prix": "26,90 €"
+  },
+  {
+   "titre": "Souris d'agneau confite au romarin",
+   "texte": "Purée de patate douce.",
+   "prix": "29,90 €"
+  },
+  {
+   "titre": "Baba au rhum",
+   "texte": "",
+   "prix": "11,50 €"
+  },
+  {
+   "titre": "Café gourmand",
+   "texte": "",
+   "prix": "11,50 €"
+  }
+ ],
+ "encart": {
+  "titre": "Vos événements",
+  "texte": "Deux salles climatisées et une terrasse : nous accueillons aussi vos événements privés. Appelez-nous au 03 83 35 09 31."
+ },
+ "photos": [
+  {
+   "img": "tartare",
+   "alt": "Un tartare de bœuf au sésame sur ardoise, salade de roquette et brioche toastée"
+  },
+  {
+   "img": "poisson",
+   "alt": "Un dos de poisson nacré, asperges vertes, pommes de terre grenaille, orange et pousses, dans une assiette en grès"
+  },
+  {
+   "img": "houmous",
+   "alt": "Une entrée de houmous, pois chiches et poivron confit, focaccia et trait de balsamique sur ardoise"
+  },
+  {
+   "img": "terrine",
+   "alt": "Une terrine maison, cornichons et ciboulette, quiche et saucisson, sur une planche en ardoise"
+  }
+ ],
+ "bloc2": {
+  "titre": "Près de la place Stanislas",
+  "texte": "Situé à proximité de la place Stanislas, L'Escale vous propose depuis 1997 une cuisine française traditionnelle, raffinée et faite maison. Notre restaurant compte deux salles climatisées et une terrasse.",
+  "img": "devanture",
+  "alt": "La devanture de L'Escale rue des Maréchaux, son enseigne et la porte ouverte sur la salle"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ]
+ }
+}
