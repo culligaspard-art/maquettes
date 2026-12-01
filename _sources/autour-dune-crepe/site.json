@@ -1,0 +1,38 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "dm-serif-display",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "dm-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-13:45",
+   "19:00-21:00"
+  ],
+  "mercredi": [
+   "12:00-13:45",
+   "19:00-21:00"
+  ],
+  "jeudi": [
+   "12:00-13:45",
+   "19:00-21:00"
+  ],
+  "vendredi": [
+   "12:00-13:45",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "12:00-13:45",
+   "19:00-21:30"
+  ],
+  "dimanche": []
+ }
+}

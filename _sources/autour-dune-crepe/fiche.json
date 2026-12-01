@@ -1,0 +1,77 @@
+{
+ "slug": "autour-dune-crepe",
+ "famille": "restaurant",
+ "nom": "Autour d'une crêpe",
+ "activite": "Crêperie",
+ "description": "Autour d'une crêpe, crêperie au 33 rue du Général de Gaulle à Héricourt : galettes au sarrasin, crêpes sucrées, desserts faits maison et coupes glacées, avec des produits frais et aussi locaux que possible. Carte, horaires et accès.",
+ "ville": "Héricourt",
+ "adresse": "33 rue du Général de Gaulle",
+ "cp_ville": "70400 Héricourt",
+ "maps_dest": "47.5755726,6.7588077",
+ "tel": "+33982631603",
+ "tel_affiche": "09 82 63 16 03",
+ "email": "Autourdunecrepe70@gmail.com",
+ "instagram": "https://www.instagram.com/autourdunecrepe70/",
+ "note": "4,7",
+ "avis": 167,
+ "couleurs": {
+  "principale": "#2f3437",
+  "accent": "#e2802e"
+ },
+ "initiales": "AC",
+ "hero": "galette-chevre",
+ "hero_alt": "Une galette de sarrasin pliée en carré, garnie de chèvre, de lardons et de pomme, avec de la salade verte",
+ "hero_pos": "60% 50%",
+ "accroche": "Crêperie, 33 rue du Général de Gaulle à Héricourt",
+ "titre_lignes": [
+  "Autour",
+  "d'une crêpe"
+ ],
+ "slogan": "Des galettes au sarrasin, des crêpes sucrées, des desserts faits maison et des coupes glacées. Nos produits sont frais et aussi locaux que possible.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Toutes les galettes sont servies avec une salade verte.",
+ "offre": [
+  {"titre": "Galette complète", "texte": "Œuf, emmental, jambon.", "prix": "10,50 €"},
+  {"titre": "Galette paysanne", "texte": "Œuf, emmental, jambon braisé, pomme de terre.", "prix": "11,30 €"},
+  {"titre": "Galette chèvre miel", "texte": "Emmental, chèvre, noix concassées, miel artisanal. Avec jambon d'Aoste : 2 € de plus.", "prix": "11,50 €"},
+  {"titre": "Galette franc-comtoise", "texte": "Comté, saucisse de Montbéliard, pomme de terre, cancoillotte nature.", "prix": "13,10 €"},
+  {"titre": "Galette Morteau", "texte": "Emmental, saucisse de Morteau, morbier, pomme de terre.", "prix": "13,10 €"},
+  {"titre": "Galette bretonne", "texte": "Œuf, emmental, andouille de Guéméné, pomme de terre.", "prix": "13,90 €"},
+  {"titre": "Galette nordique", "texte": "Emmental, crème fraîche, saumon fumé, ciboulette, tomates cerises.", "prix": "12,90 €"},
+  {"titre": "Galette ricotta épinards", "texte": "Ricotta, œuf, pousses d'épinard, pignons de pin grillés.", "prix": "10,50 €"},
+  {"titre": "Crêpe au caramel beurre salé", "texte": "Caramel fait maison.", "prix": "4,90 €"},
+  {"titre": "Crêpe Breizh", "texte": "Caramel beurre salé maison et pomme cuite.", "prix": "6,70 €"},
+  {"titre": "Crêpe canadienne", "texte": "Banane, sirop d'érable, cerneaux de noix, une boule de glace vanille.", "prix": "7,50 €"},
+  {"titre": "Crêpe vosgienne", "texte": "Confiture de myrtille, chantilly, une boule de glace au choix.", "prix": "7,30 €"},
+  {"titre": "Coupe fraîcheur", "texte": "Purée de mangue, faisselle, coulis de framboise, chantilly, poudre de spéculoos. Faite maison.", "prix": "6,50 €"},
+  {"titre": "Coupe Rouge Meringue", "texte": "Vanille, framboise, fraise, coulis de framboise, chantilly et petites meringues.", "prix": "8,90 €"},
+  {"titre": "Menu enfant", "texte": "Jusqu'à 12 ans : un sirop, une petite galette emmental-jambon, une petite crêpe ou une boule de glace.", "prix": "9,80 €"}
+ ],
+ "encart": {
+  "titre": "Réservation par téléphone",
+  "texte": "Pour réserver une table, appelez-nous au 09 82 63 16 03. Les réservations se font uniquement par téléphone."
+ },
+ "photos": [
+  {"img": "crepe-caramel", "alt": "Une crêpe pliée nappée de chocolat et de caramel, avec éclats de noisette et chantilly"},
+  {"img": "rouge-meringue", "alt": "La coupe Rouge Meringue, sorbets rouges, chantilly, coulis de framboise et petites meringues"},
+  {"img": "crepe-banane", "alt": "Une crêpe dorée couverte de rondelles de banane"},
+  {"img": "coupe-fraicheur", "alt": "La coupe fraîcheur, mangue au fond, faisselle, coulis de framboise et chantilly au spéculoos"},
+  {"img": "salle", "alt": "La salle, mur de pierre claire, tables noires, parquet et ardoise des suggestions"},
+  {"img": "terrasse", "alt": "La terrasse sous les parasols et le store orange, rue du Général de Gaulle"}
+ ],
+ "bloc2": {
+  "titre": "La crêperie",
+  "texte": "Une crêperie au cadre moderne, au cœur d'Héricourt : une salle claire au mur de pierre, et une terrasse sous les parasols dès les beaux jours. Les desserts sont faits maison.",
+  "img": "terrasse",
+  "alt": "La terrasse d'Autour d'une crêpe sous les parasols"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-13:45", "19:00-21:00"],
+  "mercredi": ["12:00-13:45", "19:00-21:00"],
+  "jeudi": ["12:00-13:45", "19:00-21:00"],
+  "vendredi": ["12:00-13:45", "19:00-21:30"],
+  "samedi": ["12:00-13:45", "19:00-21:30"],
+  "dimanche": []
+ }
+}
