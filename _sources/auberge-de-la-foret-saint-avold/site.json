@@ -1,0 +1,39 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "gloock",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "manrope",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "08:30-14:00"
+  ],
+  "mardi": [
+   "08:30-14:00"
+  ],
+  "mercredi": [
+   "08:30-14:00"
+  ],
+  "jeudi": [
+   "08:30-14:00"
+  ],
+  "vendredi": [
+   "08:30-14:00",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "10:00-14:00",
+   "19:00-21:30"
+  ],
+  "dimanche": [
+   "10:00-14:00"
+  ]
+ }
+}

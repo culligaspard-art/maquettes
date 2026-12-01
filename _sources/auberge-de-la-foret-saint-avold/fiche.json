@@ -1,0 +1,159 @@
+{
+ "slug": "auberge-de-la-foret-saint-avold",
+ "famille": "restaurant",
+ "polices": 9,
+ "nom": "L'Auberge de la Forêt",
+ "activite": "Restaurant de spécialités alsaciennes",
+ "description": "L'Auberge de la Forêt, 78 rue du Général Mangin à Saint-Avold : choucroute garnie, bouchée à la reine, tête de veau, jarret de porc, plats du jour et suggestions de saison. Sur place, à emporter. Horaires et accès.",
+ "ville": "Saint-Avold",
+ "adresse": "78 rue du Général Mangin",
+ "cp_ville": "57500 Saint-Avold",
+ "maps_dest": "49.1085358,6.7329435",
+ "tel": "+33387041254",
+ "tel_affiche": "03 87 04 12 54",
+ "email": "aubergedelaforet@gmail.com",
+ "facebook": "https://www.facebook.com/people/Auberge-de-la-for%C3%AAt/100027233212496/",
+ "note": "4,3",
+ "avis": 800,
+ "couleurs": {
+  "principale": "#607244",
+  "accent": "#d8c9a8"
+ },
+ "logo": "logo",
+ "hero": "facade",
+ "hero_alt": "La façade orange de L'Auberge de la Forêt, son enseigne, ses marches en pierre et la porte en bois ouverte",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant de spécialités alsaciennes à Saint-Avold",
+ "titre_lignes": [
+  "L'Auberge",
+  "de la Forêt"
+ ],
+ "slogan": "Choucroute garnie, bouchée à la reine, tête de veau, jarret de porc : les spécialités, à table ou à emporter.",
+ "offre_titre": "La carte",
+ "offre_intro": "Nos suggestions du moment, avec les prix, et nos spécialités.",
+ "offre": [
+  {
+   "titre": "Choucroute garnie",
+   "texte": "",
+   "prix": "19,50 €"
+  },
+  {
+   "titre": "Paleron de bœuf à la bière de Noël",
+   "texte": "",
+   "prix": "22,50 €"
+  },
+  {
+   "titre": "Tagliata de bœuf",
+   "texte": "",
+   "prix": "22,50 €"
+  },
+  {
+   "titre": "Jarmite du pêcheur",
+   "texte": "",
+   "prix": "18,50 €"
+  },
+  {
+   "titre": "Boîte à fromage",
+   "texte": "Avec charcuterie et pommes de terre.",
+   "prix": "16 €"
+  },
+  {
+   "titre": "Escalope à la crème",
+   "texte": "",
+   "prix": "16,50 €"
+  },
+  {
+   "titre": "Pehl Knödle",
+   "texte": "",
+   "prix": "14 €"
+  },
+  {
+   "titre": "Cheeseburger",
+   "texte": "",
+   "prix": "16,90 €"
+  },
+  {
+   "titre": "Bouchée à la reine",
+   "texte": "Volaille, champignons, carottes, crème.",
+   "prix": ""
+  },
+  {
+   "titre": "Tête de veau, pommes vapeur",
+   "texte": "Oignons, carottes, poireaux, sauce vinaigrette et gribiche.",
+   "prix": ""
+  },
+  {
+   "titre": "Jarret de porc",
+   "texte": "Plus de 600 g.",
+   "prix": ""
+  },
+  {
+   "titre": "Hamburger alsacien",
+   "texte": "Steak haché, galettes de pommes de terre, tomate, salade, oignons, munster.",
+   "prix": ""
+  },
+  {
+   "titre": "Galettes de pommes de terre et saumon fumé",
+   "texte": "Crème au raifort.",
+   "prix": ""
+  },
+  {
+   "titre": "Onglet de bœuf",
+   "texte": "Sauce au choix : poivre, forestière ou maître d'hôtel.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Sur place ou à emporter",
+  "texte": "Nos plats se dégustent en salle ou se commandent à emporter. Pour réserver ou commander, appelez le 03 87 04 12 54."
+ },
+ "photos": [
+  {
+   "img": "choucroute",
+   "alt": "Une choucroute garnie : saucisses, lard, palette, pommes de terre et un petit pot de moutarde"
+  },
+  {
+   "img": "galettes",
+   "alt": "Une galette de pommes de terre au saumon et à la crème, sur salade, dans une assiette ancienne à fleurs"
+  },
+  {
+   "img": "mijote",
+   "alt": "Une viande mijotée en sauce brune, haricots plats et carottes, servie dans une assiette creuse bleue"
+  },
+  {
+   "img": "poisson",
+   "alt": "Un filet de poisson à la crème, roquette, tomates cerises et citron, sur une assiette carrée"
+  }
+ ],
+ "bloc2": {
+  "titre": "La salle",
+  "texte": "Une salle aux murs vert feuillage, des tables nappées et des appliques allumées, au 78 rue du Général Mangin. Nous vous y accueillons du lundi au dimanche midi, et le vendredi et le samedi soir.",
+  "img": "salle",
+  "alt": "La salle aux murs verts à motifs de feuilles, ses tables nappées et ses appliques"
+ },
+ "horaires": {
+  "lundi": [
+   "08:30-14:00"
+  ],
+  "mardi": [
+   "08:30-14:00"
+  ],
+  "mercredi": [
+   "08:30-14:00"
+  ],
+  "jeudi": [
+   "08:30-14:00"
+  ],
+  "vendredi": [
+   "08:30-14:00",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "10:00-14:00",
+   "19:00-21:30"
+  ],
+  "dimanche": [
+   "10:00-14:00"
+  ]
+ }
+}
