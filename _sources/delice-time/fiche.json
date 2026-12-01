@@ -1,0 +1,104 @@
+{
+ "slug": "delice-time",
+ "famille": "emporter",
+ "polices": 4,
+ "nom": "Délice Time",
+ "activite": "Tacos, burgers et paninis",
+ "description": "Délice Time, 53 rue de la Xavée à Remiremont : tacos, burgers au pain artisanal local, kebabs et assiettes, sur place ou à emporter, tous les jours. Carte avec les prix, horaires et accès.",
+ "ville": "Remiremont",
+ "adresse": "53 rue de la Xavée",
+ "cp_ville": "88200 Remiremont",
+ "maps_dest": "48.018574,6.5891058",
+ "tel": "+33953002728",
+ "tel_affiche": "09 53 00 27 28",
+ "email": "befa-2@hotmail.fr",
+ "note": "4,4",
+ "avis": 546,
+ "couleurs": {
+  "principale": "#7a1450",
+  "accent": "#f2b318"
+ },
+ "logo": "logo",
+ "hero": "tacos-dessus",
+ "hero_alt": "Un tacos grillé en losanges, des frites aux oignons frits et une salade tomate oignon rouge, sur fond jaune et prune",
+ "hero_pos": "50% 60%",
+ "accroche": "Tacos et burgers, 53 rue de la Xavée à Remiremont",
+ "titre_lignes": [
+  "Délice",
+  "Time"
+ ],
+ "slogan": "Des tacos grillés, des burgers au pain artisanal local et nos sauces maison, sur place ou à emporter, tous les jours.",
+ "offre_titre": "La carte",
+ "offre_intro": "Nos tacos, nos burgers et leurs prix. En menu, avec frites et boisson : 2 € de plus.",
+ "offre_groupes": [
+  {
+   "titre": "Nos tacos",
+   "items": [
+    {"titre": "Tacos 1 viande", "texte": "Au choix : kebab, merguez, steak, cordon bleu, nuggets, chicken curry, chicken pané, tenders ou fish.", "prix": "6,50 €"},
+    {"titre": "Tacos 2 viandes", "texte": "Avec la sauce de votre choix, parmi plus de vingt.", "prix": "7,50 €"},
+    {"titre": "Tacos maxi", "texte": "", "prix": "10,00 €"},
+    {"titre": "Tacos forestier", "texte": "Escalope, champignons, emmental, sauce fromagère.", "prix": "8,00 €"},
+    {"titre": "Tacos Boursin", "texte": "Poulet nature, sauce Boursin.", "prix": "8,00 €"},
+    {"titre": "Tacos Délice", "texte": "Steak, œuf, bacon, fromage.", "prix": "8,00 €"},
+    {"titre": "Tacos raclette", "texte": "Steak, lardons, pomme de terre, fromage à raclette.", "prix": "8,00 €"},
+    {"titre": "Suppléments", "texte": "Lardons de dinde, olives, bacon, galette de pomme de terre, cheddar, raclette, chèvre, Boursin, poivrons, œuf, champignons.", "prix": "0,90 €"}
+   ]
+  },
+  {
+   "titre": "Nos burgers signature",
+   "items": [
+    {"titre": "Notorious Big", "texte": "Double steak façon bouchère de 300 g, triple cheddar, bacon, oignons rouges, cornichons, sauce biggy, crudités au choix.", "prix": "10,50 €"},
+    {"titre": "Chèvre miel", "texte": "Steak façon bouchère de 150 g, fromage de chèvre, miel, noix, oignons rouges, crudités au choix.", "prix": "9,00 €"},
+    {"titre": "Canadien", "texte": "Steak de 150 g, double cheddar, œuf, bacon, oignons rouges.", "prix": "9,00 €"},
+    {"titre": "Suprême mozza", "texte": "Steak de 150 g, double mozzarella, cornichons, oignons rouges.", "prix": "9,00 €"},
+    {"titre": "Vosgien", "texte": "Steak de 150 g, double raclette, lardons, sauce fromagère, galette de pomme de terre.", "prix": "9,00 €"}
+   ]
+  },
+  {
+   "titre": "Nos burgers",
+   "items": [
+    {"titre": "Cheese", "texte": "Steak, cheddar.", "prix": "3,50 €"},
+    {"titre": "Double cheese", "texte": "Deux steaks, cheddar.", "prix": "4,50 €"},
+    {"titre": "Le 180", "texte": "Steak de 180 g, cheddar, salade, tomates.", "prix": "7,00 €"},
+    {"titre": "Le 360", "texte": "Deux steaks de 180 g, cheddar, salade, tomates.", "prix": "8,50 €"},
+    {"titre": "Le Baps", "texte": "Steak, cheddar, salade, tomate, galette de pomme de terre.", "prix": "7,00 €"},
+    {"titre": "Chicken Délice", "texte": "Poulet, salade, tomate, galette de pomme de terre.", "prix": "7,00 €"},
+    {"titre": "Le Mixte", "texte": "Steak, poulet, salade, tomate, cheddar.", "prix": "7,50 €"}
+   ]
+  }
+ ],
+ "notes": [
+  {"k": "Pain", "v": "artisanal et local pour nos burgers signature"},
+  {"k": "Sauces maison", "v": "cheddar, fromagère, braisée, blanche"}
+ ],
+ "moment": {
+  "titre": "Tout juste sortis",
+  "intro": "Quelques plats de la carte :",
+  "items": [
+   {"img": "burger-chevre", "titre": "Chèvre miel", "texte": "Chèvre fondu, noix, tomate et oignon rouge.", "alt": "Le burger chèvre miel, son chèvre fondu et ses noix, tomate et oignon rouge, dans un pain doré"},
+   {"img": "tacos-frites", "titre": "Tacos et frites", "texte": "Grillé en losanges, frites nappées de sauce cheddar.", "alt": "Un tacos grillé en losanges et des frites nappées de sauce cheddar"},
+   {"img": "tacos-oignons", "titre": "L'assiette", "texte": "Frites aux oignons frits, salade, tomate.", "alt": "Des frites aux oignons frits devant un tacos grillé, avec salade et tomate"}
+  ]
+ },
+ "photos": [
+  {"img": "tacos-dessus", "alt": "Un tacos grillé, des frites aux oignons frits et une salade"},
+  {"img": "chevre-miel-scene", "alt": "Le burger chèvre miel et ses frites au bacon, sur une table noire brillante"},
+  {"img": "burger-chevre", "alt": "Le burger chèvre miel en gros plan"},
+  {"img": "tacos-frites", "alt": "Un tacos et des frites à la sauce cheddar"}
+ ],
+ "commande_intro": "Par téléphone au 09 53 00 27 28 : vous passez prendre votre commande au 53 rue de la Xavée. Ou installez-vous sur place.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Un tacos, un burger signature, avec la sauce de votre choix."},
+  {"titre": "Appelez", "texte": "Au 09 53 00 27 28, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 53 rue de la Xavée, à Remiremont."}
+ ],
+ "horaires": {
+  "lundi": ["11:30-14:00", "18:00-22:30"],
+  "mardi": ["11:30-14:00", "18:00-22:30"],
+  "mercredi": ["11:30-14:00", "18:00-22:30"],
+  "jeudi": ["11:30-14:00", "18:00-22:30"],
+  "vendredi": ["11:30-13:30", "18:00-23:00"],
+  "samedi": ["11:30-14:00", "18:00-23:00"],
+  "dimanche": ["18:00-22:30"]
+ }
+}
