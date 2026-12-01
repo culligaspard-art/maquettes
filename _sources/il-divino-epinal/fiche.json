@@ -1,0 +1,76 @@
+{
+ "slug": "il-divino-epinal",
+ "famille": "restaurant",
+ "polices": 5,
+ "nom": "Il Divino",
+ "activite": "Restaurant italien et lounge bar",
+ "description": "Il Divino, restaurant italien et lounge bar au 11 rue de la Calandre à Épinal : tapas et antipasti, pâtes, risottos, viandes, tout fait maison à partir de produits frais. Carte d'automne, horaires et accès.",
+ "ville": "Épinal",
+ "adresse": "11 rue de la Calandre",
+ "cp_ville": "88000 Épinal",
+ "maps_dest": "48.175779,6.4515294",
+ "tel": "+33329391909",
+ "tel_affiche": "03 29 39 19 09",
+ "email": "restaurant-ildivino@outlook.fr",
+ "instagram": "https://www.instagram.com/ildivinoepinal/",
+ "note": "4,5",
+ "avis": 502,
+ "couleurs": {
+  "principale": "#36648f",
+  "accent": "#c39a72"
+ },
+ "logo": "logo",
+ "hero": "pizza-partager",
+ "hero_alt": "Une pizza à partager, pesto, mortadelle, salami, petites mozzarellas et parmesan, à la lueur d'une bougie",
+ "hero_pos": "50% 55%",
+ "accroche": "Restaurant italien et lounge bar, rue de la Calandre à Épinal",
+ "titre_lignes": [
+  "Il Divino"
+ ],
+ "slogan": "Chez nous, tout est fait maison, à partir de produits frais. Cuisiner, c'est partager une passion, et bien manger, c'est savourer la vie.",
+ "offre_titre": "La carte d'automne",
+ "offre_intro": "Un extrait de notre carte d'octobre à décembre, avec les prix.",
+ "offre": [
+  {"titre": "Croquettes à la truffe", "texte": "Jambon blanc, truffe, ricotta. Trois pièces.", "prix": "8 €"},
+  {"titre": "Arancini", "texte": "Croquettes de riz au ragoût de bœuf, petits pois et parmesan. Deux pièces.", "prix": "8 €"},
+  {"titre": "Pains bao", "texte": "Effiloché de bœuf cuit 18 heures, chou rouge. Deux pièces.", "prix": "9 €"},
+  {"titre": "Burrata", "texte": "Nature, au pesto de basilic, à la pistache ou à la truffe.", "prix": "9 €"},
+  {"titre": "Planche de charcuteries italiennes", "texte": "", "prix": "18 €"},
+  {"titre": "Salade Vosg'Lienne", "texte": "La salade vosgienne revisitée à l'italienne : guanciale, croûtons, pommes de terre, tomates cerises, crème de burrata, œuf.", "prix": "17 €"},
+  {"titre": "Pasta tomate burrata", "texte": "Sauce tomate, pesto, burrata entière, parmesan, basilic.", "prix": "16,50 €"},
+  {"titre": "Pasta carbonara", "texte": "Guanciale, œuf, parmesan, pecorino romano, poivre.", "prix": "17,50 €"},
+  {"titre": "Linguine al tartufo", "texte": "Chips de jambon de Parme, truffe, parmesan.", "prix": "18 €"},
+  {"titre": "Risotto alla milanese", "texte": "Risotto safrané, saucisse italienne luganega, parmesan.", "prix": "18 €"},
+  {"titre": "Divino Burger", "texte": "Steak haché par nos soins, taleggio pané, chips de jambon de Parme, oignons caramélisés, frites maison.", "prix": "19,90 €"},
+  {"titre": "Tagliata de bœuf", "texte": "Bavette, roquette, parmesan, balsamique, un accompagnement au choix.", "prix": "19,90 €"},
+  {"titre": "Tataki de bœuf aux trois sels", "texte": "Bœuf mariné juste saisi, sels au paprika, aux herbes et à l'ail, salsa verde, frites maison.", "prix": "22 €"},
+  {"titre": "Cotoletta alla valdostana", "texte": "Escalope de veau panée, fontina et jambon blanc, sauce tartare, frites maison.", "prix": "24,90 €"},
+  {"titre": "Menu enfant", "texte": "Une boisson, une pizza margherita ou des pâtes à la sauce tomate, deux boules de glace vanille.", "prix": "9,90 €"}
+ ],
+ "encart": {
+  "titre": "Le lounge bar",
+  "texte": "Il Divino, c'est aussi un lounge bar : des tapas et des antipasti à partager, des burratas et des planches de charcuteries italiennes, en terrasse dès les beaux jours."
+ },
+ "photos": [
+  {"img": "antipasti", "alt": "Un plat d'antipasti : jambon de Parme, salami, burratas à la truffe, arancini et croquettes au parmesan sur de la roquette"},
+  {"img": "arancino-terrasse", "alt": "Un arancino sur une tartare de légumes et trois points de sauce tomate, sur une table en terrasse"},
+  {"img": "assiette-ronde", "alt": "Une assiette noire de tapas : croquettes, toast en étoile, parmesan râpé et fleurs"},
+  {"img": "saucisse-polenta", "alt": "Une saucisse italienne en spirale sur une polenta crémeuse, sauce et pousses vertes, dans une assiette bleue"},
+  {"img": "facade", "alt": "La façade blanche d'Il Divino, son enseigne ronde bleue et ses deux oliviers en bac"}
+ ],
+ "bloc2": {
+  "titre": "Notre histoire",
+  "texte": "Il Divino, c'est le rêve d'un enfant devenu réalité. Aujourd'hui, ce rêve est concret et nous sommes ravis de vous accueillir, rue de la Calandre. Notre équipe vous reçoit avec le sourire.",
+  "img": "facade",
+  "alt": "L'entrée d'Il Divino, rue de la Calandre"
+ },
+ "horaires": {
+  "lundi": ["12:00-13:30", "19:00-21:00"],
+  "mardi": ["12:00-13:30", "19:00-21:00"],
+  "mercredi": ["12:00-13:30", "19:00-21:00"],
+  "jeudi": ["12:00-13:30", "19:00-21:00"],
+  "vendredi": ["12:00-13:30", "19:00-22:00"],
+  "samedi": ["12:00-13:30", "19:00-22:00"],
+  "dimanche": []
+ }
+}
