@@ -1,0 +1,76 @@
+{
+ "slug": "choumar-epinal",
+ "famille": "restaurant",
+ "polices": 6,
+ "nom": "Choumar",
+ "activite": "Restaurant méditerranéen, spécialités libanaises",
+ "description": "Choumar, restaurant méditerranéen au 11 rue d'Ambrail, dans la vieille ville d'Épinal : mezzes libanais, houmous bowls, chakchouka, grillades et baklawa, faits maison. Sur place, à emporter et traiteur. Carte, horaires et accès.",
+ "ville": "Épinal",
+ "adresse": "11 rue d'Ambrail",
+ "cp_ville": "88000 Épinal",
+ "maps_dest": "48.1742293,6.452691",
+ "tel": "+33978800062",
+ "tel_affiche": "09 78 80 00 62",
+ "email": "choumar.restaurant@gmail.com",
+ "instagram": "https://www.instagram.com/choumar_restaurant/",
+ "note": "4,8",
+ "avis": 256,
+ "couleurs": {
+  "principale": "#0f6e7a",
+  "accent": "#c9a227"
+ },
+ "logo": "logo",
+ "hero": "table-dessus",
+ "hero_alt": "Une table vue du dessus couverte de mezzes : houmous, falafels, tzatziki, caviar d'aubergines, poulet shawarma, frites de patates douces à la fêta, grenades et figues",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant méditerranéen, dans la vieille ville d'Épinal",
+ "titre_lignes": [
+  "Choumar"
+ ],
+ "slogan": "Des spécialités du Liban, mais aussi de Grèce et du Maghreb, à deux pas de la Tour Chinoise et de la place de l'Âtre. Tout est fait maison.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Mezzes servis avec du pain libanais. Toutes nos viandes sont certifiées halal.",
+ "offre": [
+  {"titre": "Houmous", "texte": "Purée de pois chiche à la crème de sésame.", "prix": "5,50 €"},
+  {"titre": "Caviar d'aubergines", "texte": "Baba ganoush aux aubergines fumées.", "prix": "6,70 €"},
+  {"titre": "Muhamarra", "texte": "Crème de poivron épicée, noix et mélasse de grenade.", "prix": "5,90 €"},
+  {"titre": "Falafels", "texte": "Boulettes de pois chiche aux épices et aux herbes, cinq pièces.", "prix": "5,90 €"},
+  {"titre": "Cigares au fromage", "texte": "Feuilletés au fromage fondant, trois pièces.", "prix": "7 €"},
+  {"titre": "Kebbé", "texte": "Beignets de boulgour, viande hachée et pignons de pin, deux pièces.", "prix": "6,90 €"},
+  {"titre": "Chakchouka grande", "texte": "Poêlée de tomate pimentée, poivrons, oignons et deux œufs fermiers. Uniquement sur place.", "prix": "11,90 €"},
+  {"titre": "Houmous total", "texte": "Lit de houmous, poulet shawarma et falafels.", "prix": "15,50 €"},
+  {"titre": "Poulet shawarma", "texte": "Poulet mariné aux douces épices libanaises, salade orientale, riz aux cheveux d'ange ou frites.", "prix": "14,90 €"},
+  {"titre": "Kefta d'agneau", "texte": "Steak d'agneau haché aux épices et aux herbes fraîches.", "prix": "18,90 €"},
+  {"titre": "Grillade mixte", "texte": "Poulet shawarma, kefta de bœuf et kefta d'agneau.", "prix": "22,90 €"},
+  {"titre": "Assiette mezzes", "texte": "Houmous, tzatziki, caviar d'aubergines, falafels, cigares au fromage. Aussi en version vegan.", "prix": "14,90 €"},
+  {"titre": "Formule midi", "texte": "Du mardi au vendredi : une grillade et deux mezzes froids au choix.", "prix": "12,90 €"},
+  {"titre": "Baklawa", "texte": "Feuilleté aux amandes et au miel, trois pièces.", "prix": "5,90 €"},
+  {"titre": "Mahlabieh", "texte": "Crème de lait végétal parfumée à la fleur d'oranger.", "prix": "5,50 €"}
+ ],
+ "encart": {
+  "titre": "À emporter et traiteur",
+  "texte": "Toute la carte se commande à emporter. Nous préparons aussi des réceptions pour plusieurs dizaines de personnes, et vous pouvez privatiser le restaurant pour vos événements."
+ },
+ "photos": [
+  {"img": "mezzes-chauds", "alt": "Des mezzes chauds sur des plats en faïence bleue : falafels, bricks, cigares au fromage et sauce au yaourt"},
+  {"img": "houmous-total", "alt": "Un houmous garni de poulet shawarma, de falafels et de grains de grenade, et une citronnade maison"},
+  {"img": "chakchouka", "alt": "Une chakchouka aux deux œufs dans une poêle en cuivre"},
+  {"img": "table-du-soir", "alt": "Une grande table de mezzes, grillades et frites de patates douces, le soir"},
+  {"img": "facade", "alt": "La façade noire et or du restaurant Choumar, rue d'Ambrail"}
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Un petit restaurant authentique, ouvert en novembre 2022 au cœur de la vieille ville d'Épinal, entre la Tour Chinoise accolée au mur du château et la place de l'Âtre. Citronnade maison et thé à la menthe pour finir le voyage.",
+  "img": "facade",
+  "alt": "La devanture de Choumar, Restaurant Méditerranéen, fait maison, sur place, à emporter et livraison"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:00", "19:00-21:30"],
+  "mercredi": ["12:00-14:00", "19:00-21:30"],
+  "jeudi": ["12:00-14:00", "19:00-21:30"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": ["12:00-14:00", "19:00-22:00"],
+  "dimanche": []
+ }
+}
