@@ -1,0 +1,106 @@
+{
+ "slug": "hang-seng",
+ "famille": "emporter",
+ "polices": 6,
+ "nom": "Hang Seng",
+ "activite": "Traiteur asiatique",
+ "description": "Hang Seng, traiteur asiatique au 32 rue de la Course à Strasbourg : plat du jour, menus, nems, rouleaux de printemps, plats sautés, sandwichs et fondue chinoise sur commande. À emporter.",
+ "ville": "Strasbourg",
+ "adresse": "32 rue de la Course",
+ "cp_ville": "67000 Strasbourg",
+ "maps_dest": "48.5830922,7.7358076",
+ "tel": "+33388222969",
+ "tel_affiche": "03 88 22 29 69",
+ "email": "traiteur.hangseng@gmail.com",
+ "note": "4,8",
+ "avis": 62,
+ "couleurs": {
+  "principale": "#8c1d2c",
+  "accent": "#e2a72e"
+ },
+ "hero": "rouleaux",
+ "hero_alt": "Deux rouleaux de printemps aux crevettes avec leur sauce, de la salade et de la menthe, sur un plat ovale",
+ "hero_pos": "50% 45%",
+ "accroche": "Traiteur asiatique, 32 rue de la Course à Strasbourg",
+ "titre_lignes": ["Hang", "Seng"],
+ "slogan": "Des plats asiatiques, un plat du jour du lundi au vendredi et des sandwichs. Tout se commande à emporter.",
+ "offre_titre": "La carte",
+ "offre_intro": "Toute notre carte, avec les prix. Le plat du jour change chaque jour, du lundi au vendredi.",
+ "offre_groupes": [
+  {"titre": "Nos menus", "items": [
+   {"titre": "Plat du jour", "texte": "Du lundi au vendredi.", "prix": "7,10 €"},
+   {"titre": "Menu du jour", "texte": "Salade de crudités au poulet ou au bœuf, et le plat du jour.", "prix": "9,90 €"},
+   {"titre": "Menu solo", "texte": "Deux nems, salade et sauce, un plat de poulet ou de bœuf, riz cantonais ou nouilles sautées, un dessert ou un café.", "prix": "12,40 €"},
+   {"titre": "Menu duo", "texte": "Quatre nems, salade et sauce, deux plats de poulet ou de bœuf, riz cantonais ou nouilles sautées, deux desserts ou cafés.", "prix": "23,70 €"},
+   {"titre": "Fondue chinoise", "texte": "Bouillon au sâté, crevettes, émincé de poulet et de bœuf, salade, soja et menthe, vermicelles de soja. Par personne, sur commande 48 heures à l'avance.", "prix": "22,10 €"}
+  ]},
+  {"titre": "Nos entrées", "items": [
+   {"titre": "Petite crudités", "texte": "Au poulet ou au bœuf : 4,20 €. Aux crevettes : 4,60 €.", "prix": "4,00 €"},
+   {"titre": "Grande crudités", "texte": "Au poulet ou au bœuf : 6,00 €. Aux crevettes : 6,40 €.", "prix": "5,25 €"},
+   {"titre": "Rouleaux de printemps", "texte": "Deux pièces, avec leur sauce.", "prix": "7,00 €"},
+   {"titre": "Nems au choix", "texte": "Trois pièces, avec salade, menthe et sauce.", "prix": "5,20 €"},
+   {"titre": "Beignets de crevette", "texte": "Trois pièces, avec leur sauce.", "prix": "4,50 €"},
+   {"titre": "Hacaos ou bouchées aux crevettes", "texte": "Trois pièces, avec leur sauce.", "prix": "3,60 €"},
+   {"titre": "Soupe aux légumes", "texte": "Potiron, poireaux, tomates, carotte, selon la saison.", "prix": "4,20 €"}
+  ]},
+  {"titre": "Nos plats asiatiques", "items": [
+   {"titre": "Poulet sauté à l'ananas", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 7,70 €.", "prix": "7,10 €"},
+   {"titre": "Poulet sauté à la sauce piquante", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 7,70 €.", "prix": "7,10 €"},
+   {"titre": "Poulet sauté au sâté", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 7,70 €.", "prix": "7,10 €"},
+   {"titre": "Bœuf sauté aux champignons noirs", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 8,30 €.", "prix": "7,70 €"},
+   {"titre": "Bœuf sauté à la sauce thaï", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 8,30 €.", "prix": "7,70 €"},
+   {"titre": "Crevettes sautées à la sauce piquante", "texte": "Avec riz nature. Avec riz cantonais ou nouilles sautées : 9,20 €.", "prix": "8,60 €"}
+  ]},
+  {"titre": "Végétarien et accompagnements", "items": [
+   {"titre": "Légumes et riz nature", "texte": "Avec riz cantonais ou nouilles : 8,00 €.", "prix": "7,70 €"},
+   {"titre": "Nems végétariens", "texte": "La portion.", "prix": "5,20 €"},
+   {"titre": "Portion de riz nature", "texte": "Riz cantonais ou nouilles sautées : 4,20 €. Légumes sautés : 4,50 €.", "prix": "2,60 €"}
+  ]},
+  {"titre": "Nos sandwichs", "items": [
+   {"titre": "Sandwich aux nems", "texte": "", "prix": "5,40 €"},
+   {"titre": "Sandwich au poulet ou au bœuf à la citronnelle", "texte": "", "prix": "4,50 €"},
+   {"titre": "Sandwich au poulet ou au bœuf sauce curry", "texte": "", "prix": "4,50 €"}
+  ]},
+  {"titre": "Au détail", "items": [
+   {"titre": "Nem", "texte": "La pièce.", "prix": "1,60 €"},
+   {"titre": "Beignet de crevette", "texte": "La pièce.", "prix": "1,50 €"},
+   {"titre": "Hacao ou bouchée", "texte": "La pièce.", "prix": "1,15 €"},
+   {"titre": "Rouleau de printemps", "texte": "La pièce.", "prix": "3,30 €"},
+   {"titre": "Crevettes sautées", "texte": "Les 100 g. Bœuf sauté 2,70 €, poulet sauté 2,30 €, légumes sautés 1,90 €, riz cantonais ou nouilles 1,80 €, riz nature 1,40 €, cuisse de poulet 1,70 €.", "prix": "3,45 €"}
+  ]}
+ ],
+ "notes": [
+  {"k": "Fondue chinoise", "v": "notre spécialité, à commander 48 heures à l'avance"},
+  {"k": "Paiement", "v": "cartes, espèces et titres-restaurant"}
+ ],
+ "moment": {
+  "titre": "Sortis de nos cuisines",
+  "intro": "Quelques plats de la carte :",
+  "items": [
+   {"img": "crevettes-sautees", "titre": "Crevettes sautées", "texte": "À la sauce piquante, avec petits pois et pousses de bambou.", "alt": "Des crevettes sautées à la sauce piquante, petits pois et pousses de bambou, sur un plat ovale"},
+   {"img": "boeuf-champignons", "titre": "Bœuf aux champignons noirs", "texte": "Sauté avec carottes, petits pois et pousses de bambou.", "alt": "Du bœuf sauté aux champignons noirs, carottes, petits pois et pousses de bambou, sur un plat ovale"},
+   {"img": "nouilles", "titre": "Nouilles sautées", "texte": "Avec pousses de soja et omelette en lanières.", "alt": "Des nouilles sautées aux pousses de soja et à l'omelette, sur un plat ovale posé sur une nappe rouge"}
+  ]
+ },
+ "photos": [
+  {"img": "facade", "alt": "La vitrine de Hang Seng, son store bordeaux et l'inscription traiteur, sandwich et plat du jour"},
+  {"img": "comptoir", "alt": "Le comptoir, sa vitrine et les ardoises du plat du jour et de la fondue chinoise"},
+  {"img": "riz-cantonais", "alt": "Un plat de riz cantonais aux petits pois, carottes et omelette"},
+  {"img": "poulet-legumes", "alt": "Du poulet sauté aux carottes, haricots verts et champignons noirs"}
+ ],
+ "commande_intro": "Par téléphone au 03 88 22 29 69 : vous passez prendre votre commande au 32 rue de la Course. La fondue chinoise se commande 48 heures à l'avance.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Le plat du jour, un menu, un plat sauté ou un sandwich."},
+  {"titre": "Appelez", "texte": "Au 03 88 22 29 69, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 32 rue de la Course, à Strasbourg."}
+ ],
+ "horaires": {
+  "lundi": ["11:00-19:00"],
+  "mardi": ["11:00-19:00"],
+  "mercredi": ["11:00-19:00"],
+  "jeudi": ["11:00-19:00"],
+  "vendredi": ["11:00-19:00"],
+  "samedi": ["11:00-16:00"],
+  "dimanche": []
+ }
+}
