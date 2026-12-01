@@ -1,0 +1,74 @@
+{
+ "slug": "restaurant-aime-montigny",
+ "famille": "restaurant",
+ "nom": "Aime",
+ "activite": "Restaurant de cuisine française",
+ "description": "Restaurant Aime, 277 rue de Pont-à-Mousson à Montigny-lès-Metz : une cuisine française sincère et généreuse, à partir de produits locaux, frais et de saison. Menu Découverte, Menu Aime Signature, terrasse. Horaires et réservation.",
+ "ville": "Montigny-lès-Metz",
+ "adresse": "277 rue de Pont-à-Mousson",
+ "cp_ville": "57950 Montigny-lès-Metz",
+ "maps_dest": "49.0975776,6.1444547",
+ "tel": "+33354227950",
+ "tel_affiche": "03 54 22 79 50",
+ "email": "restaurantaime.montigny@gmail.com",
+ "instagram": "https://www.instagram.com/restaurant_aime",
+ "resa_url": "https://bookings.zenchef.com/results?rid=370320&pid=1001",
+ "resa_label": "Réserver",
+ "note": "4,8",
+ "avis": 306,
+ "couleurs": {
+  "principale": "#3a3340",
+  "accent": "#d7a24a"
+ },
+ "initiales": "A",
+ "hero": "truffe",
+ "hero_alt": "Un œuf parfait nappé de crème, lamelles de truffe et jeunes pousses, dans un bol en grès sur une table en bois clair",
+ "hero_pos": "50% 55%",
+ "accroche": "Restaurant à Montigny-lès-Metz",
+ "titre_lignes": [
+  "Aime"
+ ],
+ "slogan": "Une cuisine sincère et généreuse, élaborée à partir de produits locaux, frais et de saison.",
+ "offre_titre": "Le Menu Découverte",
+ "offre_intro": "La carte évolue au gré des arrivages et de l'inspiration. Voici nos formules et quelques assiettes du moment.",
+ "offre": [
+  {"titre": "Entrée et plat, ou plat et dessert", "texte": "Le midi, du mercredi au vendredi, hors jours fériés.", "prix": "31 €"},
+  {"titre": "Entrée, plat et dessert", "texte": "Ou fromages. Tous les jours.", "prix": "39 €"},
+  {"titre": "Menu Aime Signature", "texte": "Amuse-bouche, puis le menu signature de la maison.", "prix": "50 €"},
+  {"titre": "Entrée seule", "texte": "", "prix": "13 €"},
+  {"titre": "Plat seul", "texte": "", "prix": "24 €"},
+  {"titre": "Dessert seul", "texte": "", "prix": "11 €"},
+  {"titre": "Œuf parfait, notre entrée signature", "texte": "Haricots blancs façon potée lorraine, crème de lard fumé et jus corsé.", "prix": ""},
+  {"titre": "La pomme de foie gras", "texte": "Chutney de pomme et gingembre, pain d'épices maison.", "prix": ""},
+  {"titre": "Magret de canard", "texte": "Purée de butternut, noisettes torréfiées, pickles de graines de moutarde et jus réduit.", "prix": ""},
+  {"titre": "Échine de porc confite", "texte": "Crémeux de pommes de terre, légumes en brunoise et jus de porc réduit.", "prix": ""},
+  {"titre": "Gambas poêlées", "texte": "Riz crémeux au citron et basilic, jus corsé de crustacés.", "prix": ""},
+  {"titre": "Chou chocolat et vanille", "texte": "Sauce chocolat, glace vanille et praliné.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Traiteur et foie gras",
+  "texte": "Nous proposons aussi un menu traiteur et notre foie gras maison. Pour réserver une table, utilisez le bouton de réservation ou appelez le 03 54 22 79 50."
+ },
+ "photos": [
+  {"img": "canard", "alt": "Un magret de canard, purée de butternut, endive rôtie, jeune carotte et jus réduit, dans une assiette blanche"},
+  {"img": "geste", "alt": "La main du chef râpe une truffe au-dessus d'un bol en grès, en cuisine"},
+  {"img": "tartare", "alt": "Un tartare rond couvert de lamelles d'abricot, jaune d'œuf confit, tuile et jeunes pousses, dans la lumière"},
+  {"img": "dessert", "alt": "Un dessert au chocolat et noisettes, couronné de crème montée et de caramel, sur une assiette noire"},
+  {"img": "salle", "alt": "La salle : suspensions dorées, comptoir en bois à lattes et affiches au mur"}
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Dans un cadre chaleureux et soigneusement décoré, notre chef revisite les grands classiques de la cuisine française avec précision, gourmandise et respect des saisons. Aux beaux jours, la terrasse vous accueille à l'ombre des parasols.",
+  "img": "terrasse",
+  "alt": "La terrasse sur gravier, ses parasols et ses tables, entourée de verdure"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": ["12:00-13:30", "19:00-21:30"],
+  "jeudi": ["12:00-13:30", "19:00-21:30"],
+  "vendredi": ["12:00-13:30", "19:00-21:30"],
+  "samedi": ["19:00-21:30"],
+  "dimanche": ["12:00-13:30", "19:00-21:30"]
+ }
+}
