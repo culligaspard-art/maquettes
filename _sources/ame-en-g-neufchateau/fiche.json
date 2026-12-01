@@ -1,0 +1,124 @@
+{
+ "slug": "ame-en-g-neufchateau",
+ "famille": "restaurant",
+ "polices": 10,
+ "nom": "Ame en G",
+ "activite": "Restaurant et traiteur",
+ "description": "Ame en G, restaurant et traiteur au 39 rue Saint-Jean à Neufchâteau, en face de la mairie : cuisine traditionnelle, menu du jour, terrasse dans la cour intérieure, salle de réunion à louer. Horaires et accès.",
+ "ville": "Neufchâteau",
+ "adresse": "39 rue Saint-Jean",
+ "cp_ville": "88300 Neufchâteau",
+ "maps_dest": "48.3546992,5.6942339",
+ "tel": "+33987780184",
+ "tel_affiche": "09 87 78 01 84",
+ "email": "ameeng@bbox.fr",
+ "note": "4,6",
+ "avis": 97,
+ "couleurs": {
+  "principale": "#9e2f28",
+  "accent": "#c8b38a"
+ },
+ "initiales": "AG",
+ "hero": "cour",
+ "hero_alt": "La terrasse ombragée dans la cour intérieure : murs de pierre, escalier à rampe de fer forgé et tables en bois",
+ "hero_pos": "50% 60%",
+ "accroche": "Restaurant et traiteur, rue Saint-Jean à Neufchâteau, en face de la mairie",
+ "titre_lignes": [
+  "Ame en G"
+ ],
+ "slogan": "Une cuisine traditionnelle soignée au cœur de ville, à déguster en salle, en terrasse dans la cour, ou chez vous avec notre service traiteur.",
+ "offre_titre": "À table, et au-delà",
+ "offre_intro": "Ce que nous vous proposons, avec les prix.",
+ "offre": [
+  {
+   "titre": "Menu du jour",
+   "texte": "Avec choix multiple, du mardi au samedi midi.",
+   "prix": "17,50 €"
+  },
+  {
+   "titre": "Formule enfant",
+   "texte": "",
+   "prix": "10 €"
+  },
+  {
+   "titre": "Suggestions de saison",
+   "texte": "À la carte, selon la saison.",
+   "prix": ""
+  },
+  {
+   "titre": "Salle de réunion, la demi-journée",
+   "texte": "De 20 à 30 personnes.",
+   "prix": "60 €"
+  },
+  {
+   "titre": "Salle de réunion, la journée",
+   "texte": "De 20 à 30 personnes.",
+   "prix": "100 €"
+  },
+  {
+   "titre": "Service traiteur",
+   "texte": "Buffets, livraison et événements privés, repas sur place ou en extérieur.",
+   "prix": ""
+  },
+  {
+   "titre": "Location de vaisselle",
+   "texte": "",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Le traiteur",
+  "texte": "Pour vos réunions, vos fêtes et vos événements privés : buffets, plateaux et desserts préparés chez nous, servis sur place ou livrés, avec la vaisselle si besoin. Pour réserver ou demander un devis, appelez le 09 87 78 01 84."
+ },
+ "photos": [
+  {
+   "img": "feuilletes",
+   "alt": "Un plateau traiteur : petits pains garnis et feuilletés dorés, disposés en couronne"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture rouge d'Ame en G, rue Saint-Jean"
+  },
+  {
+   "img": "desserts",
+   "alt": "Des verrines au coulis rouge, des tartelettes à la chantilly et des biscuits au chocolat"
+  },
+  {
+   "img": "wraps",
+   "alt": "Des wraps roulés au poulet et aux crudités, chacun dans sa barquette"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle côté rue, tables dressées et poêle au centre"
+  },
+  {
+   "img": "barquettes",
+   "alt": "Des barquettes de salade de blé, tomate, olive noire et copeaux de fromage"
+  }
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Au cœur de ville, en face de la mairie : une salle côté rue d'une vingtaine de places, une terrasse ombragée dans la cour intérieure, et une salle de réunion pour 20 à 30 personnes, à louer à la demi-journée ou à la journée.",
+  "img": "cour",
+  "alt": "La cour intérieure en pierre, avec ses tables et son escalier"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "09:00-15:00"
+  ],
+  "mercredi": [
+   "09:00-15:00"
+  ],
+  "jeudi": [
+   "09:00-15:00"
+  ],
+  "vendredi": [
+   "09:00-15:00"
+  ],
+  "samedi": [
+   "09:00-15:00"
+  ],
+  "dimanche": []
+ }
+}

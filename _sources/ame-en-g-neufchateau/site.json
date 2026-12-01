@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "libre-caslon-display",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "public-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "09:00-15:00"
+  ],
+  "mercredi": [
+   "09:00-15:00"
+  ],
+  "jeudi": [
+   "09:00-15:00"
+  ],
+  "vendredi": [
+   "09:00-15:00"
+  ],
+  "samedi": [
+   "09:00-15:00"
+  ],
+  "dimanche": []
+ }
+}
