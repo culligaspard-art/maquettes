@@ -1,0 +1,171 @@
+{
+ "slug": "letincelle-montbeliard",
+ "famille": "restaurant",
+ "polices": 8,
+ "nom": "L'Étincelle",
+ "activite": "Restaurant traditionnel et pizzeria au feu de bois",
+ "description": "L'Étincelle, restaurant traditionnel au 6 rue de l'Étuve à Montbéliard : pizzas cuites au feu de bois, roestis maison, viandes et suggestions de saison, tout fait maison avec des produits frais. Carte, horaires et accès.",
+ "ville": "Montbéliard",
+ "adresse": "6 rue de l'Étuve",
+ "cp_ville": "25200 Montbéliard",
+ "maps_dest": "47.5113416,6.7984862",
+ "tel": "+33381910028",
+ "tel_affiche": "03 81 91 00 28",
+ "email": "restaurantetincelle@gmail.com",
+ "instagram": "https://www.instagram.com/letincelle_montbeliard/",
+ "note": "4,2",
+ "avis": 736,
+ "couleurs": {
+  "principale": "#1d2a4d",
+  "accent": "#d9772b"
+ },
+ "logo": "logo",
+ "braises": true,
+ "hero": "pizza-four",
+ "hero_alt": "Une pizza blanche au magret, à la roquette et aux champignons devant la bouche du four à bois, braises rougeoyantes au fond",
+ "hero_pos": "50% 62%",
+ "accroche": "Restaurant traditionnel, 6 rue de l'Étuve à Montbéliard",
+ "titre_lignes": [
+  "L'Étincelle"
+ ],
+ "slogan": "Des pizzas cuites au feu de bois, des viandes et des suggestions selon les produits de saison. Tout est fait maison, avec des produits frais.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix.",
+ "offre": [
+  {
+   "titre": "Croûte aux morilles et champignons",
+   "texte": "",
+   "prix": "16 €"
+  },
+  {
+   "titre": "Salade comtoise",
+   "texte": "En formule avec un plat : 4,50 € de plus.",
+   "prix": "13,50 €"
+  },
+  {
+   "titre": "Carpaccio de bœuf",
+   "texte": "",
+   "prix": "13,50 €"
+  },
+  {
+   "titre": "Lasagne maison",
+   "texte": "",
+   "prix": "15 €"
+  },
+  {
+   "titre": "Sandre aux morilles et vin jaune",
+   "texte": "",
+   "prix": "23 €"
+  },
+  {
+   "titre": "Filet de bœuf",
+   "texte": "Sauce au choix : miel, roquefort, poivre vert, forestière ou morilles. Au foie gras : 32 €.",
+   "prix": "25 €"
+  },
+  {
+   "titre": "Tartare de bœuf",
+   "texte": "Frites maison.",
+   "prix": "19 €"
+  },
+  {
+   "titre": "Escalope de veau à la crème et champignons",
+   "texte": "",
+   "prix": "20 €"
+  },
+  {
+   "titre": "Roesti saucisse de Montbéliard et cancoillotte",
+   "texte": "Nos roestis sont faits maison.",
+   "prix": "16 €"
+  },
+  {
+   "titre": "Roesti saucisse de Morteau, mont-d'or, morilles et vin jaune",
+   "texte": "",
+   "prix": "22 €"
+  },
+  {
+   "titre": "Pizza Lizaine",
+   "texte": "Cancoillotte, pommes de terre, saucisse, crème. Au feu de bois.",
+   "prix": "13 €"
+  },
+  {
+   "titre": "Pizza Marée",
+   "texte": "Tomate, moules, crevettes, persillade, fromage, olives.",
+   "prix": "14 €"
+  },
+  {
+   "titre": "Pizza Douillette",
+   "texte": "Crème, andouillette, oignons, olives noires, beurre persillé, fromage.",
+   "prix": "13,50 €"
+  },
+  {
+   "titre": "Pizza Favorite",
+   "texte": "Sept ingrédients au choix : demandez-nous un bon pour composer votre pizza.",
+   "prix": "17 €"
+  },
+  {
+   "titre": "Pizza Bambino",
+   "texte": "Pour les enfants : tomate, jambon, fromage.",
+   "prix": "6 €"
+  }
+ ],
+ "encart": {
+  "titre": "Les pizzas au feu de bois",
+  "texte": "Dix-huit pizzas cuites au feu de bois, de 9,50 € à 15 €, plus la Favorite à composer vous-même et la Bambino pour les enfants. Elles se commandent aussi à emporter."
+ },
+ "photos": [
+  {
+   "img": "tartare",
+   "alt": "Un tartare de bœuf au jaune d'œuf, entouré de ses petits pots de condiments"
+  },
+  {
+   "img": "risotto",
+   "alt": "Un risotto crémeux au poulet, dés de poivron et brin de persil, dans une assiette creuse"
+  },
+  {
+   "img": "legumes-farcis",
+   "alt": "Des petits légumes farcis, courgette ronde, aubergine et poivron, avec basilic et pommes de terre"
+  },
+  {
+   "img": "planche",
+   "alt": "Une planche avec brochettes, saucisses grillées, crudités et melon"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux tables claires, chaises blanches et verres de couleur, un mur bleu canard au fond"
+  },
+  {
+   "img": "facade",
+   "alt": "La vitrine éclairée le soir, l'inscription restaurant au-dessus et la salle derrière"
+  }
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Un restaurant traditionnel au 6 rue de l'Étuve, dans le centre de Montbéliard. Une salle claire, une terrasse, et le four à bois où cuisent nos pizzas. Nous accueillons aussi vos événements privés.",
+  "img": "salle",
+  "alt": "La salle de L'Étincelle, tables claires et chaises blanches"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ }
+}
