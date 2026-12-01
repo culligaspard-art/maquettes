@@ -1,0 +1,71 @@
+{
+ "slug": "la-rose-nancy",
+ "famille": "restaurant",
+ "polices": 8,
+ "nom": "La Rose",
+ "activite": "Restaurant, cuisine faite maison et cocktails",
+ "description": "La Rose, restaurant au 5 rue Clodion à Nancy : cuisine entièrement faite maison à partir de produits frais, carte de saison, cocktails et mocktails signature, soirées à thème, bar rooftop. Carte avec prix, horaires et réservation.",
+ "ville": "Nancy",
+ "adresse": "5 rue Clodion",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6894403,6.1795675",
+ "tel": "+33960131741",
+ "tel_affiche": "09 60 13 17 41",
+ "email": "restaurantlarosenancy@outlook.com",
+ "note": "4,9",
+ "avis": 230,
+ "couleurs": {
+  "principale": "#7d2f3f",
+  "accent": "#e7c3bd"
+ },
+ "initiales": "LR",
+ "hero": "salle",
+ "hero_alt": "La salle de La Rose : fauteuils bouclette crème, tables en marbre blanc, ampoules dorées suspendues et le nom La Rose au mur",
+ "hero_pos": "50% 45%",
+ "accroche": "Restaurant à Nancy, rue Clodion",
+ "titre_lignes": [
+  "La Rose"
+ ],
+ "slogan": "Le goût d'un instant précieux. Une cuisine entièrement faite maison, à partir de produits frais, qui évolue au fil des saisons.",
+ "offre_titre": "La carte d'automne",
+ "offre_intro": "Un extrait de notre carte, avec les prix.",
+ "offre": [
+  {"titre": "Bol de velours", "texte": "Velouté de potimarron, crème légère et croûtons croustillants.", "prix": "8 €"},
+  {"titre": "Douceur d'automne", "texte": "Salade verte, figues, roquefort, jambon cru et éclats croquants, relevée d'une touche balsamique.", "prix": "13 €"},
+  {"titre": "Élégance royale", "texte": "Tranches de foie gras, confiture de figues et pain grillé.", "prix": "14 €"},
+  {"titre": "Moelle et cristaux", "texte": "Os à moelle rôti, pain doré et fleur de sel de Guérande, relevé d'herbes fines.", "prix": "14 €"},
+  {"titre": "Figues et préjugés", "texte": "Salade, burrata crémeuse, figues fraîches, tomates, tomates séchées, pesto.", "prix": "19 €"},
+  {"titre": "Forêt et mer", "texte": "Tagliatelles crémeuses aux champignons, saumon fumé et parmesan.", "prix": "19 €"},
+  {"titre": "La Rognonne", "texte": "Rognons de veau mijotés dans une sauce moutarde, écrasé de pommes de terre.", "prix": "22 €"},
+  {"titre": "Écrin des bois", "texte": "Risotto aux cèpes, noix de Saint-Jacques poêlées et filet de pesto.", "prix": "25 €"},
+  {"titre": "Cocotte aromatique", "texte": "Ragoût d'agneau mijoté à la bière, carottes et pommes de terre fondantes.", "prix": "25 €"},
+  {"titre": "Entrecôte maître d'hôtel", "texte": "Origine France, 250 g, frites et salade.", "prix": "29 €"},
+  {"titre": "Crème brûlée pistache", "texte": "", "prix": "9 €"},
+  {"titre": "Tiramisu pistache framboise", "texte": "", "prix": "9 €"}
+ ],
+ "encart": {
+  "titre": "Cocktails et soirées",
+  "texte": "Laissez-vous tenter par nos cocktails ou mocktails signature, ou créés sur mesure pour vous, et vivez l'ambiance de nos soirées à thème. Pour un dîner intime, un moment entre amis ou un événement privé."
+ },
+ "photos": [
+  {"img": "burrata", "alt": "Une burrata au pesto et au balsamique sur roquette, tomates cerises, pignons, une fleur et des croûtons"},
+  {"img": "foiegras", "alt": "Deux tranches de foie gras, groseilles, framboises et pain grillé sur une assiette grise"},
+  {"img": "onglet", "alt": "Une pièce de bœuf grillée, sa sauce, une salade fleurie et une assiette de frites maison, servies en salle"},
+  {"img": "concombre", "alt": "Une entrée de tomates vertes et de concombre roulé, garni de légumes, et les initiales LR tracées au balsamique"}
+ ],
+ "bloc2": {
+  "titre": "À La Rose",
+  "texte": "Chez nous, chaque détail compte. Une salle claire aux fauteuils bouclette, la climatisation, un accès pour les personnes à mobilité réduite et un bar rooftop. Nous accueillons aussi vos événements privés et vos réceptions de mariage.",
+  "img": "onglet",
+  "alt": "Le service en salle"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:00", "19:00-21:30"],
+  "mercredi": ["12:00-14:00", "19:00-21:30"],
+  "jeudi": ["12:00-14:00", "19:00-21:30"],
+  "vendredi": ["12:00-14:00", "19:00-21:30"],
+  "samedi": ["12:00-14:00", "19:00-22:00"],
+  "dimanche": ["12:00-14:00", "19:00-21:30"]
+ }
+}
