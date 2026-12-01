@@ -1,0 +1,66 @@
+{
+ "slug": "o-ptit-bois-toul",
+ "famille": "restaurant",
+ "polices": 11,
+ "nom": "Ô P'tit Bois",
+ "activite": "Restaurant de cuisine traditionnelle",
+ "description": "Ô P'tit Bois, restaurant au 16 rue Gambetta à Toul : une cuisine traditionnelle améliorée, à base de produits frais et locaux. Salle principale, salle privative et salle de réunion. Horaires et réservation.",
+ "ville": "Toul",
+ "adresse": "16 rue Gambetta",
+ "cp_ville": "54200 Toul",
+ "maps_dest": "48.6740192,5.8883498",
+ "tel": "+33383648767",
+ "tel_affiche": "03 83 64 87 67",
+ "email": "optitbois54@gmail.com",
+ "facebook": "https://www.facebook.com/OptitBois54/",
+ "instagram": "https://www.instagram.com/optitbois54/",
+ "note": "4,6",
+ "avis": 365,
+ "couleurs": {
+  "principale": "#1f4f5c",
+  "accent": "#a8673a"
+ },
+ "logo": "logo",
+ "hero": "salle",
+ "hero_alt": "La salle d'Ô P'tit Bois : bardage en bois clair, suspensions en fil de métal, fauteuils en velours bleu canard autour d'une table ronde dressée",
+ "hero_pos": "50% 55%",
+ "accroche": "Restaurant à Toul, rue Gambetta",
+ "titre_lignes": [
+  "Ô P'tit Bois"
+ ],
+ "slogan": "Une cuisine traditionnelle améliorée, basée sur des produits frais et locaux.",
+ "offre_titre": "Chez nous",
+ "offre_intro": "Ce que nous vous proposons, du déjeuner en semaine aux repas privés.",
+ "offre": [
+  {"titre": "Le déjeuner", "texte": "Le mercredi, le jeudi et le vendredi midi.", "prix": ""},
+  {"titre": "Le dîner", "texte": "Du lundi au samedi soir.", "prix": ""},
+  {"titre": "La salle principale", "texte": "Un accueil chaleureux pour 32 couverts.", "prix": ""},
+  {"titre": "La salle privative", "texte": "14 couverts, pour vos repas de famille et entre amis.", "prix": ""},
+  {"titre": "La salle de réunion", "texte": "Une salle individuelle de 12 personnes pour vos réunions, entretiens, repas privés, formations ou tout autre événement privatif.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Réserver",
+  "texte": "À partir de 19 h, pour réserver, composez le 03 83 64 87 67. Le restaurant est accessible aux personnes à mobilité réduite ; les sanitaires ne le sont malheureusement pas en fauteuil roulant."
+ },
+ "photos": [
+  {"img": "tartelette", "alt": "Une tartelette de légumes croquants : rubans de carotte, pois gourmands, radis et jeunes pousses sur une crème, dans une assiette noire"},
+  {"img": "salle-nom", "alt": "La salle et le nom Ô P'tit Bois au mur, tables blanches et suspensions"},
+  {"img": "saumon", "alt": "Du saumon sur un sablé, surmonté de chantilly et de pousses vertes, dans une assiette creuse grise"},
+  {"img": "salon", "alt": "Le coin salon près de la cheminée, papier peint de bouleaux et fauteuils bleu canard"}
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Notre cheffe vous propose une cuisine traditionnelle améliorée, basée sur des produits frais et locaux. La salle principale accueille 32 couverts, la salle privative 14, et une salle de réunion de 12 personnes complète la maison.",
+  "img": "salon",
+  "alt": "Le coin salon et la cheminée"
+ },
+ "horaires": {
+  "lundi": ["19:00-21:00"],
+  "mardi": ["19:00-21:00"],
+  "mercredi": ["12:00-13:30", "19:00-21:00"],
+  "jeudi": ["12:00-13:30"],
+  "vendredi": ["12:00-13:30", "19:00-21:00"],
+  "samedi": ["19:00-21:30"],
+  "dimanche": []
+ }
+}
