@@ -1,0 +1,68 @@
+{
+ "slug": "leffet-maison-gerardmer",
+ "famille": "commerce",
+ "polices": 4,
+ "nom": "L'Effet Maison",
+ "activite": "Restaurant, traiteur et produits du terroir",
+ "description": "L'Effet Maison, boutique, restaurant et traiteur au 13 boulevard de Colmar à Gérardmer : plats cuisinés sur place avec des produits frais et locaux, à emporter, buffets et plateaux traiteur, fromages, charcuteries et gourmandises des Vosges. Horaires, téléphone et accès.",
+ "ville": "Gérardmer",
+ "adresse": "13 boulevard de Colmar",
+ "cp_ville": "88400 Gérardmer",
+ "maps_dest": "48.0793209,6.8914777",
+ "tel": "+33329631173",
+ "tel_affiche": "03 29 63 11 73",
+ "email": "leffetmaison88@gmail.com",
+ "note": "4,9",
+ "avis": 222,
+ "couleurs": {
+  "principale": "#2f6b3f",
+  "accent": "#8a5a3b",
+  "fond": "#f6f3ec",
+  "fond2": "#e9efe6",
+  "encre": "#1c2a1f"
+ },
+ "hero": "vosg-box",
+ "hero_alt": "Un munster dans sa boîte en bois, l'étiquette La Vosg'Box de L'Effet Maison, à côté d'un lard fumé et de branches de sapin",
+ "hero_pos": "55% 50%",
+ "accroche": "Restaurant, traiteur et terroir, boulevard de Colmar à Gérardmer",
+ "titre_lignes": [
+  "L'Effet",
+  "Maison"
+ ],
+ "slogan": "Des plats cuisinés sur place avec des produits frais et locaux, à emporter. Il y en a pour tous les goûts et toutes les envies.",
+ "offre_titre": "À la boutique",
+ "offre_intro": "Une boutique, un restaurant et un traiteur. Quelques réalisations de la maison :",
+ "offre": [
+  {"titre": "Plats du jour", "texte": "cuisinés sur place, à emporter pour le déjeuner ou le dîner"},
+  {"titre": "Traiteur", "texte": "plateaux, buffets, verrines et bouchées pour vos réceptions"},
+  {"titre": "Produits du terroir", "texte": "fromages et charcuteries de nos vallées, bonbons des Vosges"},
+  {"titre": "Cave", "texte": "vins d'Alsace et bière artisanale"}
+ ],
+ "photos": [
+  {"img": "plateau-charcuterie", "alt": "Deux plateaux de charcuteries des Vosges, jambons, terrines en croûte, tomates cerises et concombre", "titre": "Plateaux de charcuterie", "texte": "Jambons, viande séchée et terrines en croûte."},
+  {"img": "fromages", "alt": "Une planche de fromages des vallées, noix, cranberries et graines de courge", "titre": "Les fromages", "texte": "De nos vallées, sur la planche."},
+  {"img": "rosbif", "alt": "Des tranches de rosbif rosé, légumes du soleil, salade et graines, en barquette", "titre": "Rosbif et légumes", "texte": "Un plat à emporter de la maison."},
+  {"img": "verrines", "alt": "Des verrines de saumon sur une crème de petits pois, fleurs et câpres", "titre": "Verrines de saumon", "texte": "Pour vos buffets et apéritifs."},
+  {"img": "bouchees", "alt": "Des bouchées salées à la crème verte, pipettes de coulis rouge et basilic pourpre", "titre": "Bouchées traiteur", "texte": "Crème verte et pipette de coulis."},
+  {"img": "entremets", "alt": "Des entremets blancs garnis de groseilles, mûres, framboises et pensées", "titre": "Les desserts", "texte": "Entremets aux fruits rouges."}
+ ],
+ "bloc2": {
+  "titre": "La Vosg'Box",
+  "texte": "Un munster et un lard des Vosges, réunis dans une boîte en bois à l'étiquette de la maison, avec la recette pour le passer au four. Une idée à offrir, ou à garder pour soi.",
+  "img": "vosg-box",
+  "alt": "La Vosg'Box : munster en boîte et lard des Vosges",
+  "faits": [
+   {"k": "Boulevard de Colmar", "v": "Au 13, à Gérardmer. Terrasse en été."},
+   {"k": "6 jours sur 7", "v": "De 9 h à 19 h 30, le dimanche jusqu'à 18 h. Fermé le mardi."}
+  ]
+ },
+ "horaires": {
+  "lundi": ["09:00-19:30"],
+  "mardi": [],
+  "mercredi": ["09:00-19:30"],
+  "jeudi": ["09:00-19:30"],
+  "vendredi": ["09:00-19:30"],
+  "samedi": ["09:00-19:30"],
+  "dimanche": ["09:00-18:00"]
+ }
+}
