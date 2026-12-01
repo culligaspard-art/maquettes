@@ -1,0 +1,75 @@
+{
+ "slug": "la-bonne-source",
+ "famille": "restaurant",
+ "polices": 9,
+ "nom": "La Bonne Source",
+ "activite": "Restaurant bistronomique",
+ "description": "La Bonne Source, restaurant familial au 18 rue du Lazaret à Strasbourg-Neudorf : cuisine locale, de saison et faite maison, carte d'hiver, tartes flambées du vendredi au dimanche soir. Carte, horaires et accès.",
+ "ville": "Strasbourg",
+ "adresse": "18 rue du Lazaret",
+ "cp_ville": "67100 Strasbourg",
+ "maps_dest": "48.5631953,7.7596889",
+ "tel": "+33388840112",
+ "tel_affiche": "03 88 84 01 12",
+ "email": "restaurantlabonnesource@hotmail.com",
+ "instagram": "https://www.instagram.com/restaurantlabonnesource/",
+ "note": "4,3",
+ "avis": 522,
+ "couleurs": {
+  "principale": "#3d5a2c",
+  "accent": "#c8643c"
+ },
+ "initiales": "BS",
+ "braises": true,
+ "hero": "pate-en-croute",
+ "hero_alt": "Une tranche de pâté en croûte maison aux pistaches, avec un cornichon et de la salade verte",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant familial à Neudorf, 18 rue du Lazaret",
+ "titre_lignes": ["La Bonne", "Source"],
+ "slogan": "Une cuisine locale, de saison et faite maison, avec les produits de nos producteurs. La carte évolue au fil des semaines.",
+ "offre_titre": "La carte d'hiver",
+ "offre_intro": "Un extrait de notre carte d'hiver 2026-2027.",
+ "offre": [
+  {"titre": "Soupe à l'oignon gratinée à l'emmental", "texte": "", "prix": "8 €"},
+  {"titre": "Escargots de Bourgogne à l'alsacienne", "texte": "Six pièces.", "prix": "9 €"},
+  {"titre": "Presskopf maison", "texte": "Sauce gribiche et salade verte.", "prix": "10 €"},
+  {"titre": "Pâté en croûte maison", "texte": "Pickles et moutarde à l'ancienne.", "prix": "10 €"},
+  {"titre": "Os à moelle gratinés", "texte": "Deux os, pain toasté. Comptez dix minutes.", "prix": "11 €"},
+  {"titre": "Foie gras de canard", "texte": "Chutney de saison, gelée de gewurztraminer.", "prix": "16,50 €"},
+  {"titre": "Burger alsacien", "texte": "Fleischkiechele, sauce munster, choucroute, grumbeerkiechele, poitrine grillée, salade et frites.", "prix": "20 €"},
+  {"titre": "Jarret braisé à la bière de Noël", "texte": "Pommes sautées et choucroute.", "prix": "20 €"},
+  {"titre": "Bouchée à la reine de veau et volaille", "texte": "Champignons et spaetzles, croûte de la boulangerie Rémy Batt.", "prix": "21 €"},
+  {"titre": "Sandre façon matelote au vin rouge", "texte": "Légumes et pommes vapeur.", "prix": "22 €"},
+  {"titre": "Civet de cerf sauce grand veneur", "texte": "Spaetzles et chou rouge braisé aux pommes.", "prix": "23 €"},
+  {"titre": "Gnocchis de patate douce", "texte": "Émulsion au curry et chips de vitelotte. Notre plat végétarien.", "prix": "16 €"},
+  {"titre": "Kougelhof glacé au marc de gewurztraminer", "texte": "", "prix": "9 €"},
+  {"titre": "Crème brûlée à la vanille", "texte": "La crème de Lucie, à Hochfelden.", "prix": "8 €"}
+ ],
+ "encart": {
+  "titre": "Les tartes flambées",
+  "texte": "Comme dans la tradition alsacienne, tous les vendredis, samedis et dimanches soir. Le dimanche soir, c'est uniquement tartes flambées. Menu enfant à 10 €."
+ },
+ "photos": [
+  {"img": "jarret", "alt": "Un jarret braisé nappé de sauce, avec des pommes sautées et de la choucroute"},
+  {"img": "os-a-moelle", "alt": "Des os à moelle gratinés sur des assiettes noires, avec ciboulette et fleur de sel"},
+  {"img": "poireaux-oeuf", "alt": "Des tronçons de poireau, un œuf mollet et du lard grillé dans une sauce crémée"},
+  {"img": "cassolette", "alt": "Une cassolette en sauce crémée aux champignons et aux morilles"},
+  {"img": "brunch", "alt": "Un buffet avec une raclette, un caquelon de fondue et une fontaine de chocolat"},
+  {"img": "facade-neige", "alt": "La façade du restaurant, rue du Lazaret, sous la neige"}
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Un restaurant familial à Neudorf, au 18 rue du Lazaret. Une ambiance chaleureuse et décontractée, pour un déjeuner rapide ou un dîner entre amis. Tout est fait maison, à partir de produits frais et de saison.",
+  "img": "facade-neige",
+  "alt": "La façade de La Bonne Source sous la neige"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": ["12:00-14:00", "19:00-22:00"],
+  "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": ["11:00-14:00", "19:00-22:00"],
+  "dimanche": ["12:00-14:00", "19:00-22:00"]
+ }
+}
