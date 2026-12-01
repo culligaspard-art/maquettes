@@ -1,0 +1,66 @@
+{
+ "slug": "brasserie-k-toul",
+ "famille": "restaurant",
+ "nom": "Brasserie K",
+ "activite": "Brasserie, cuisine de saison",
+ "description": "Brasserie K, rue Guy Pernin à Toul : formule du midi, menu déjeuner, menu du chef et carte du moment, produits frais et de saison. Salle de 96 couverts, terrasse au bord du jardin, salle de séminaire. Horaires et accès.",
+ "ville": "Toul",
+ "adresse": "664 rue Guy Pernin",
+ "cp_ville": "54200 Toul",
+ "maps_dest": "48.6990267,5.9100889",
+ "tel": "+33383431910",
+ "tel_affiche": "03 83 43 19 10",
+ "email": "brasseriek@live.fr",
+ "facebook": "https://www.facebook.com/BrasserieKToul/",
+ "instagram": "https://www.instagram.com/brasseriek/",
+ "note": "4,3",
+ "avis": 300,
+ "couleurs": {
+  "principale": "#b3242a",
+  "accent": "#d6a33a"
+ },
+ "initiales": "K",
+ "hero": "salle",
+ "hero_alt": "La salle de la Brasserie K : banquettes capitonnées moutarde, chaises en velours rouge et tables dressées de nappes blanches",
+ "hero_pos": "50% 55%",
+ "accroche": "Brasserie à Toul, rue Guy Pernin",
+ "titre_lignes": [
+  "Brasserie K"
+ ],
+ "slogan": "Notre carte change, venez la découvrir : des produits frais et de saison, du lundi au vendredi midi et le vendredi soir.",
+ "offre_titre": "À table",
+ "offre_intro": "Notre carte évolue régulièrement, au fil des produits frais et de saison.",
+ "offre": [
+  {"titre": "La formule du midi", "texte": "Du lundi au vendredi.", "prix": "à partir de 18,90 €"},
+  {"titre": "Le menu déjeuner", "texte": "", "prix": ""},
+  {"titre": "Le menu du chef", "texte": "", "prix": ""},
+  {"titre": "La carte du moment", "texte": "Elle évolue régulièrement, pour vous proposer des produits frais et de saison.", "prix": ""},
+  {"titre": "Le vendredi soir", "texte": "La brasserie vous accueille aussi pour le dîner.", "prix": ""},
+  {"titre": "Les week-ends de fête", "texte": "Fermés le samedi et le dimanche, sauf événements : fête des mères, Pâques, Saint-Valentin… ou sur devis.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "La salle de séminaire",
+  "texte": "Une grande salle équipée d'un vidéoprojecteur, à privatiser pour vos anniversaires, baptêmes, réunions d'entreprise ou formations. Pour plus de renseignements, appelez le 03 83 43 19 10."
+ },
+ "photos": [
+  {"img": "plateau", "alt": "Un plateau de fruits de mer : homard, langoustines, crevettes, huîtres et bulots, citron et romarin"},
+  {"img": "plat", "alt": "Une pièce de bœuf saisie, purée de carotte, champignons et épinards, jus brun et graines torréfiées"},
+  {"img": "terrasse", "alt": "La terrasse au bord du jardin, ses parasols, ses bacs rouges fleuris et ses arbres"},
+  {"img": "seminaire", "alt": "La salle de séminaire dressée pour une réunion, avec un buffet de madeleines et de cake"}
+ ],
+ "bloc2": {
+  "titre": "La maison",
+  "texte": "Notre salle de restaurant accueille 96 couverts, dont trois tables rondes pouvant recevoir jusqu'à huit personnes chacune. Aux beaux jours, notre terrasse vous offre un repas en toute tranquillité, aux abords de notre jardin.",
+  "img": "terrasse",
+  "alt": "La terrasse et le jardin"
+ },
+ "horaires": {
+  "lundi": ["12:00-14:00"],
+  "mardi": ["12:00-14:00"],
+  "mercredi": ["12:00-14:00"],
+  "jeudi": ["12:00-14:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"],
+  "samedi": [],
+  "dimanche": []
+ }
+}
