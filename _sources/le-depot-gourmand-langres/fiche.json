@@ -1,0 +1,68 @@
+{
+ "slug": "le-depot-gourmand-langres",
+ "famille": "commerce",
+ "polices": 3,
+ "nom": "Le Dépôt Gourmand",
+ "activite": "Épicerie fine, en-cas et salon de thé",
+ "description": "Le Dépôt Gourmand, épicerie fine au 3 rue Diderot à Langres : plus de 500 références, fromages locaux, vins et spiritueux, en-cas salés et sucrés faits chaque jour, pause café et pâtisseries, relais colis. Horaires, téléphone et accès.",
+ "ville": "Langres",
+ "adresse": "3 rue Diderot",
+ "cp_ville": "52200 Langres",
+ "maps_dest": "47.8617443,5.3339285",
+ "tel": "+33973894948",
+ "tel_affiche": "09 73 89 49 48",
+ "email": "ledepotgourmand@gmail.com",
+ "note": "4,8",
+ "avis": 33,
+ "couleurs": {
+  "principale": "#4f5b66",
+  "accent": "#c98a3f",
+  "fond": "#f5f1ea",
+  "fond2": "#e8e2d6",
+  "encre": "#24292e"
+ },
+ "hero": "boutique",
+ "hero_alt": "L'intérieur du Dépôt Gourmand : étagères en bois clair garnies de bocaux et de conserves, guirlande lumineuse, comptoir et petite table de bistrot",
+ "hero_pos": "50% 55%",
+ "accroche": "Épicerie fine, rue Diderot à Langres",
+ "titre_lignes": [
+  "Le Dépôt",
+  "Gourmand"
+ ],
+ "slogan": "Plus de 500 références choisies avec soin, des en-cas faits chaque jour et une pause café dans une ambiance chaleureuse.",
+ "offre_titre": "À l'épicerie",
+ "offre_intro": "Des produits du territoire et d'ailleurs, choisis pour leurs ingrédients, leurs saveurs et leurs qualités gustatives :",
+ "offre": [
+  {"titre": "L'épicerie fine", "texte": "miels, confitures, moutardes de Dijon, poivres, sels, épices, huiles, vinaigres, tartinables, terrines, foie gras, plats mijotés"},
+  {"titre": "La vitrine fraîche", "texte": "saucisses de canard, jambon fumé et fromages locaux : Langres, Époisses, affiné au Chablis, triple crème"},
+  {"titre": "Vins et spiritueux", "texte": "sélectionnés avec patience pour vos plats et vos apéritifs"},
+  {"titre": "Sur le pouce", "texte": "salades composées, sandwichs, croques, wraps, tartes et pasta box, à manger sur place ou à emporter"},
+  {"titre": "La pause", "texte": "café, thé, goûter et pâtisseries, et une table pour télétravailler"},
+  {"titre": "Les cadeaux", "texte": "pour vos proches, ou en souvenir de vos vacances"},
+  {"titre": "Relais colis", "texte": "dépôt et retrait Colissimo, Chronopost et DPD"}
+ ],
+ "photos": [
+  {"img": "sandwichs", "alt": "Des sandwichs baguette au jambon, crudités, tomate et carottes râpées", "titre": "Sur le pouce", "texte": "Préparés chaque jour, sur place ou à emporter."},
+  {"img": "saucissons", "alt": "Des saucissons suspendus à un présentoir en bois, devant le mot Dépôt Gourmand en lettres de Scrabble", "titre": "La charcuterie", "texte": "Saucissons, jambon fumé, saucisses de canard."},
+  {"img": "facade", "alt": "La devanture gris ardoise du Dépôt Gourmand, rue Diderot, et son ardoise sur le trottoir", "titre": "Rue Diderot", "texte": "Au numéro 3, au cœur de Langres."}
+ ],
+ "bloc2": {
+  "titre": "Celle qui chuchote à l'oreille des estomacs gourmands",
+  "texte": "Le Dépôt Gourmand ravit les papilles des Langrois et des Langroises depuis 2020. En 2022, une nouvelle gérante reprend le lieu et le façonne à son image : accueillant, original et chaleureux.",
+  "img": "facade",
+  "alt": "La devanture du Dépôt Gourmand",
+  "faits": [
+   {"k": "Plus de 500 références", "v": "Du territoire et d'ailleurs."},
+   {"k": "Du mardi au samedi", "v": "De 10 h à 18 h. Fermé le dimanche et le lundi."}
+  ]
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["10:00-18:00"],
+  "mercredi": ["10:00-18:00"],
+  "jeudi": ["10:00-18:00"],
+  "vendredi": ["10:00-18:00"],
+  "samedi": ["10:00-18:00"],
+  "dimanche": []
+ }
+}

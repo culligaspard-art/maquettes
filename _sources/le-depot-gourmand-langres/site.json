@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "alfa-slab-one",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "nunito-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "10:00-18:00"
+  ],
+  "mercredi": [
+   "10:00-18:00"
+  ],
+  "jeudi": [
+   "10:00-18:00"
+  ],
+  "vendredi": [
+   "10:00-18:00"
+  ],
+  "samedi": [
+   "10:00-18:00"
+  ],
+  "dimanche": []
+ }
+}
