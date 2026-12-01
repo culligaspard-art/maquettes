@@ -1,0 +1,129 @@
+{
+ "slug": "il-forno-saint-die",
+ "famille": "emporter",
+ "polices": 5,
+ "nom": "Il Forno",
+ "activite": "Pizzeria à emporter",
+ "description": "Il Forno, pizzeria à emporter au 4 rue Pasteur à Saint-Dié-des-Vosges : pizzas faites maison, calzones, pizza aux fruits de mer sur réservation le vendredi et le samedi. Livraison possible.",
+ "ville": "Saint-Dié-des-Vosges",
+ "adresse": "4 rue Pasteur",
+ "cp_ville": "88100 Saint-Dié-des-Vosges",
+ "maps_dest": "48.2830447,6.9499305",
+ "tel": "+33635589501",
+ "tel_affiche": "06 35 58 95 01",
+ "email": "ilforno88100@gmail.com",
+ "note": "4,9",
+ "avis": 264,
+ "couleurs": {
+  "principale": "#2f5a3c",
+  "accent": "#e0714e"
+ },
+ "logo": "logo",
+ "hero": "margherita",
+ "hero_alt": "Une pizza margherita à la croûte gonflée et tachetée par le four, avec quelques feuilles de basilic",
+ "hero_pos": "50% 50%",
+ "accroche": "Pizzeria à emporter, 4 rue Pasteur à Saint-Dié-des-Vosges",
+ "titre_lignes": [
+  "Il",
+  "Forno"
+ ],
+ "slogan": "Des pizzas faites maison avec des produits frais, à emporter ou livrées chez vous.",
+ "offre_titre": "La carte",
+ "offre_intro": "Toutes nos pizzas, avec les prix. Un ingrédient en plus : 1 € (légumes, fromages, noix, miel) ou 1,50 € (charcuteries, thon, anchois, poulet, mozzarella en boule).",
+ "offre_groupes": [
+  {
+   "titre": "Les classiques",
+   "items": [
+    {"titre": "Margherita", "texte": "Tomate, mozzarella, basilic.", "prix": "10,00 €"},
+    {"titre": "Napoli", "texte": "Tomate, mozzarella, anchois, câpres, olives.", "prix": "11,50 €"},
+    {"titre": "Prosciutto e funghi", "texte": "Tomate, mozzarella, jambon blanc, champignons.", "prix": "11,00 €"},
+    {"titre": "Salame", "texte": "Tomate, mozzarella, salami.", "prix": "10,50 €"},
+    {"titre": "Chorizo", "texte": "Tomate, mozzarella, chorizo, olives.", "prix": "10,50 €"},
+    {"titre": "Tonno e cipolle", "texte": "Tomate, mozzarella, thon, oignons.", "prix": "11,50 €"},
+    {"titre": "Capricciosa", "texte": "Tomate, mozzarella, artichauts, champignons, jambon blanc, olives.", "prix": "12,00 €"},
+    {"titre": "Quattro formaggi", "texte": "Tomate, mozzarella, gorgonzola, scamorza, parmesan.", "prix": "11,50 €"},
+    {"titre": "Vegetariana", "texte": "Tomate, mozzarella, aubergines, courgettes, poivrons, ail, huile d'olive.", "prix": "12,00 €"},
+    {"titre": "Rustica", "texte": "Tomate, mozzarella, gorgonzola, salami.", "prix": "11,00 €"}
+   ]
+  },
+  {
+   "titre": "Nos spéciales",
+   "items": [
+    {"titre": "Parma", "texte": "Tomate, mozzarella, roquette, parmesan, jambon de Parme.", "prix": "12,50 €"},
+    {"titre": "Tirolese", "texte": "Tomate, mozzarella, speck, scamorza.", "prix": "12,00 €"},
+    {"titre": "Alessio", "texte": "Tomate, mozzarella, origan, basilic, petites boules de mozzarella, tomates cerises, crème de vinaigre balsamique.", "prix": "12,50 €"},
+    {"titre": "Gourmet", "texte": "Tomate, mozzarella, gorgonzola, confiture de figue, jambon de Parme, roquette, parmesan, balsamique.", "prix": "13,50 €"},
+    {"titre": "Pollo e pesto", "texte": "Tomate, mozzarella, poulet mariné à l'ail, pesto, tomates cerises, parmesan.", "prix": "13,50 €"},
+    {"titre": "Orientale", "texte": "Tomate, mozzarella, chorizo, poivrons, olives, oignons, merguez.", "prix": "13,50 €"},
+    {"titre": "Calabrese", "texte": "Piquante. Tomate, mozzarella, n'duja, oignons, olives.", "prix": "11,50 €"},
+    {"titre": "N'duja e miele", "texte": "Piquante. Tomate, mozzarella, chorizo, n'duja, miel.", "prix": "12,00 €"}
+   ]
+  },
+  {
+   "titre": "Calzones et cannoli",
+   "items": [
+    {"titre": "Calzone", "texte": "Tomate, mozzarella, jambon blanc, champignons, œufs.", "prix": "11,50 €"},
+    {"titre": "Calzone napoletano", "texte": "Jambon blanc, salami, ricotta, tomate, mozzarella, basilic.", "prix": "12,50 €"},
+    {"titre": "Cannoli", "texte": "Aubergine, mozzarella, ricotta, salami, basilic, poudre de pistache.", "prix": "12,50 €"}
+   ]
+  },
+  {
+   "titre": "Base crème fraîche",
+   "items": [
+    {"titre": "Vosgienne", "texte": "Crème fraîche, mozzarella, lardons, oignons, origan.", "prix": "11,00 €"},
+    {"titre": "Savoyarde", "texte": "Crème fraîche, mozzarella, pommes de terre, reblochon, lardons, origan.", "prix": "12,00 €"},
+    {"titre": "Chèvre, miel et noix", "texte": "Crème fraîche, mozzarella, chèvre, miel et noix.", "prix": "12,50 €"}
+   ]
+  },
+  {
+   "titre": "Le vendredi et le samedi",
+   "items": [
+    {"titre": "Pizza aux fruits de mer", "texte": "Sur réservation, au moins 24 heures à l'avance. Les produits sont frais et peuvent changer selon les arrivages.", "prix": "16,00 €"}
+   ]
+  },
+  {
+   "titre": "Boissons",
+   "items": [
+    {"titre": "Canette", "texte": "", "prix": "2,00 €"},
+    {"titre": "Bouteille", "texte": "", "prix": "2,50 €"},
+    {"titre": "Eau", "texte": "", "prix": "1,50 €"},
+    {"titre": "Bière", "texte": "", "prix": "3,50 €"},
+    {"titre": "Lambrusco", "texte": "37,5 cl. La bouteille de 75 cl : 12,50 €.", "prix": "6,50 €"}
+   ]
+  }
+ ],
+ "notes": [
+  {"k": "Fruits de mer", "v": "le vendredi et le samedi, à réserver 24 heures à l'avance"},
+  {"k": "Livraison", "v": "3 €, sans minimum de commande"}
+ ],
+ "moment": {
+  "titre": "Sortis du four",
+  "intro": "Quelques pizzas de la carte :",
+  "items": [
+   {"img": "cannoli", "titre": "Cannoli", "texte": "Pliée, garnie de ricotta, de basilic et de poudre de pistache.", "alt": "La pizza cannoli, pliée et dorée, avec de la ricotta, de la poudre de pistache et deux feuilles de basilic"},
+   {"img": "parma", "titre": "Parma", "texte": "Jambon de Parme, roquette et copeaux de parmesan.", "alt": "Une pizza au jambon de Parme couverte de roquette et de copeaux de parmesan"},
+   {"img": "fruits-de-mer", "titre": "Fruits de mer", "texte": "Le vendredi et le samedi, sur réservation.", "alt": "Une pizza blanche aux crevettes, au saumon, aux tomates cerises et à l'aneth"}
+  ]
+ },
+ "photos": [
+  {"img": "margherita", "alt": "Une pizza margherita à la croûte gonflée et tachetée par le four"},
+  {"img": "cannoli", "alt": "La pizza cannoli, pliée, à la ricotta et à la pistache"},
+  {"img": "parma", "alt": "Une pizza au jambon de Parme, roquette et parmesan"},
+  {"img": "fruits-de-mer", "alt": "Une pizza aux fruits de mer et tomates cerises"}
+ ],
+ "commande_intro": "Par téléphone au 06 35 58 95 01 : vous passez la prendre au 4 rue Pasteur, ou nous vous la livrons pour 3 €, sans minimum de commande.",
+ "etapes": [
+  {"titre": "Choisissez", "texte": "Une pizza de la carte, une calzone ou la cannoli."},
+  {"titre": "Appelez", "texte": "Au 06 35 58 95 01, aux heures d'ouverture."},
+  {"titre": "Passez la prendre", "texte": "Au 4 rue Pasteur, à Saint-Dié-des-Vosges. Ou faites-vous livrer."}
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": ["18:30-21:30"],
+  "mercredi": ["11:30-14:00", "18:30-21:30"],
+  "jeudi": ["11:30-14:00", "18:30-21:30"],
+  "vendredi": ["11:30-14:00", "18:30-22:00"],
+  "samedi": ["11:30-14:00", "18:30-22:00"],
+  "dimanche": ["18:30-21:30"]
+ }
+}
