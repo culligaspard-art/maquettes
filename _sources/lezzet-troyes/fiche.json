@@ -1,0 +1,56 @@
+{
+ "slug": "lezzet-troyes",
+ "famille": "restaurant",
+ "nom": "Lezzet",
+ "activite": "Restaurant traditionnel turc, grillades au feu de bois",
+ "description": "Lezzet, restaurant traditionnel turc au 70 rue Urbain IV à Troyes : viandes grillées au feu de bois, pide, plateaux à partager et pâtisseries turques, avec des produits frais. Sur place ou à emporter. Horaires et accès.",
+ "ville": "Troyes",
+ "adresse": "70 rue Urbain IV",
+ "cp_ville": "10000 Troyes",
+ "maps_dest": "48.2968085,4.0744032",
+ "tel": "+33646225725",
+ "tel_affiche": "06 46 22 57 25",
+ "email": "lezzet.troyes@gmail.com",
+ "note": "4,6",
+ "avis": 569,
+ "couleurs": {"principale": "#6b2a1e", "accent": "#efe4d2"},
+ "logo": "logo",
+ "hero": "plateau",
+ "hero_alt": "Un grand plateau de grillades : bœuf, poulet et agneau, piments verts et tomates grillés, pommes de terre, oignons au sumac et citron",
+ "hero_pos": "40% 50%",
+ "accroche": "Restaurant traditionnel turc à Troyes",
+ "titre_lignes": ["Lezzet"],
+ "slogan": "La cuisine traditionnelle de Turquie, avec des produits frais : des viandes grillées au feu de bois, des sauces pleines de saveurs et nos pâtisseries.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Ce que nous préparons, grillé au feu de bois ou sorti du four.",
+ "offre": [
+  {"titre": "Les grillades au feu de bois", "texte": "Bœuf, agneau et poulet, avec piments et tomates grillés.", "prix": ""},
+  {"titre": "Les plateaux à partager", "texte": "Un assortiment de nos grillades, pommes de terre et oignons au sumac, pour toute la table.", "prix": ""},
+  {"titre": "Les pide", "texte": "Le pain turc en barque, garni de fromage et d'herbes, sorti du four.", "prix": ""},
+  {"titre": "Les assiettes", "texte": "Viande grillée, boulgour, légumes grillés et salade d'oignons.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Nos pâtisseries turques, et le sütlaç, riz au lait gratiné au four.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Pour vos événements",
+  "texte": "Repas de groupe, événements privés, réceptions de mariage : appelez-nous pour en parler. Nos plats se commandent aussi à emporter."
+ },
+ "photos": [
+  {"img": "pide", "alt": "Un pide en forme de barque, garni de fromage fondu et d'herbes hachées, coupé en parts, sur une planche en bois"},
+  {"img": "poulet", "alt": "Une assiette de poulet grillé tranché, boulgour, salade d'oignons, tomate et piments grillés, cornichons"},
+  {"img": "sutlac", "alt": "Des bols en terre cuite de sütlaç, le riz au lait gratiné, sur le comptoir devant la salle aux chaises vertes"}
+ ],
+ "bloc2": {
+  "titre": "Une cuisine de famille",
+  "texte": "Lezzet a été imaginé par deux passionnés de la cuisine traditionnelle de leur pays d'origine, la Turquie, pour faire découvrir aux Troyens la richesse des plats de leur région. Salle climatisée, terrasse, accès pour les personnes à mobilité réduite.",
+  "img": "grill",
+  "alt": "Un plateau de grillades tout juste servi : brochettes, côtelettes, poulet mariné, tomates et piments grillés"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:30", "19:00-22:00"],
+  "mercredi": ["12:00-14:00", "19:00-22:00"], "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:00"], "samedi": ["12:00-14:00", "19:00-22:00"],
+  "dimanche": ["19:00-22:00"]
+ },
+ "polices": 4
+}
