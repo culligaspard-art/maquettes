@@ -1,0 +1,40 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "abril-fatface",
+   "weight": 400
+  },
+  {
+   "key": "script",
+   "family": "great-vibes",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "nunito-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "07:30-18:00"
+  ],
+  "mercredi": [
+   "07:30-18:00"
+  ],
+  "jeudi": [
+   "07:30-18:00"
+  ],
+  "vendredi": [
+   "07:30-18:00"
+  ],
+  "samedi": [
+   "07:30-18:00"
+  ],
+  "dimanche": [
+   "07:30-12:00"
+  ]
+ }
+}

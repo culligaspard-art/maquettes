@@ -1,0 +1,105 @@
+{
+ "slug": "patisserie-thomas-menweg-metz",
+ "famille": "patisserie",
+ "nom": "Pâtisserie Thomas Menweg",
+ "nom_plaque": "Menweg",
+ "ruban": "1er prix du croissant au beurre de Moselle 2024",
+ "activite": "Maître pâtissier, chocolatier, boulanger, glacier",
+ "description": "Pâtisserie Thomas Menweg, maître pâtissier, chocolatier, boulanger et glacier au 91 avenue de Strasbourg à Metz : entremets, tartes, chocolats, viennoiseries et pains. 1er prix du croissant au beurre de Moselle 2024. Horaires et accès.",
+ "ville": "Metz",
+ "adresse": "91 avenue de Strasbourg",
+ "cp_ville": "57070 Metz",
+ "maps_dest": "49.1121809,6.200581",
+ "tel": "+33354442714",
+ "tel_affiche": "03 54 44 27 14",
+ "email": "patisserie.menwegthomas@gmail.com",
+ "note": "4,6",
+ "avis": 223,
+ "couleurs": {
+  "principale": "#2e2521",
+  "accent": "#c7a15a"
+ },
+ "hero": "entremets",
+ "hero_alt": "Un entremets glacé framboise-myrtille, une framboise, une myrtille et la plaque de chocolat signée Menweg, sur un comptoir en marbre devant le logo doré de la maison",
+ "hero_pos": "50% 60%",
+ "accroche": "Maître pâtissier à Metz",
+ "titre_lignes": [
+  "Thomas",
+  "Menweg"
+ ],
+ "slogan": "Pâtissier, chocolatier, boulanger et glacier. L'authentique, l'harmonie, l'émotion.",
+ "offre_titre": "La vitrine",
+ "offre_intro": "Des matières premières choisies : noisette du Piémont IGP, vanille de Madagascar, chocolat pure origine, beurre AOP et farine française.",
+ "offre": [
+  {
+   "titre": "Les entremets",
+   "texte": "Le Carabosse pour 4 ou 6 personnes, le Glam, l'Anzu, et les créations de saison."
+  },
+  {
+   "titre": "Les tartes",
+   "texte": "Aux fruits frais, aux figues et framboises, sur pâte sablée."
+  },
+  {
+   "titre": "Les chocolats",
+   "texte": "Bonbons de chocolat pure origine, décorés à la main."
+  },
+  {
+   "titre": "Les viennoiseries",
+   "texte": "Dont notre croissant au beurre, 1er prix de Moselle en 2024, et sa version XXL."
+  },
+  {
+   "titre": "Les pains",
+   "texte": "Le Complet, le Maïs, le Campagne, et le pain XXL, faits dans notre laboratoire boulangerie."
+  },
+  {
+   "titre": "Et aussi",
+   "texte": "Glaces, desserts d'événement et pièces montées."
+  }
+ ],
+ "photos": [
+  {
+   "img": "tarte-fruits",
+   "alt": "Une longue tarte aux fraises, framboises, mûres et myrtilles, crème fouettée, menthe et un cœur rouge, devant un feuillage"
+  },
+  {
+   "img": "figues",
+   "alt": "Une tartelette longue aux figues rôties et framboises sur une crème, avec la plaque de chocolat Menweg"
+  },
+  {
+   "img": "chocolats",
+   "alt": "Des bonbons de chocolat alignés, décorés d'un pétale de rose, d'une noisette, de grué de cacao et de lavande"
+  }
+ ],
+ "bloc2": {
+  "titre": "Soixante ans d'histoire",
+  "texte": "La pâtisserie est née en 1960. Gilles Lubin la reprend en 1987, puis Thomas Menweg prend la relève en 2022, troisième génération. En 2024, la maison remporte le 1er prix du croissant au beurre de Moselle ; en 2025, elle crée son laboratoire boulangerie.",
+  "img": "facade",
+  "alt": "La boutique de l'avenue de Strasbourg : store rayé, enseigne Maître pâtissier, chocolatier, boulanger, et la plaque du meilleur croissant au beurre 2024"
+ },
+ "commande": {
+  "titre": "Pour vos événements",
+  "texte": "Entremets à partager, desserts d'événement, pièces montées : appelez-nous au 03 54 44 27 14 ou écrivez-nous pour en parler.",
+  "img": "entremets"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "07:30-18:00"
+  ],
+  "mercredi": [
+   "07:30-18:00"
+  ],
+  "jeudi": [
+   "07:30-18:00"
+  ],
+  "vendredi": [
+   "07:30-18:00"
+  ],
+  "samedi": [
+   "07:30-18:00"
+  ],
+  "dimanche": [
+   "07:30-12:00"
+  ]
+ }
+}
