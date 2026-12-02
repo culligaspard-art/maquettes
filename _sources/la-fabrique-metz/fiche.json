@@ -1,0 +1,125 @@
+{
+ "slug": "la-fabrique-metz",
+ "famille": "restaurant",
+ "nom": "La Fabrique",
+ "activite": "Restaurant iranien et kurde, frais et fait maison",
+ "description": "La Fabrique, restaurant iranien et kurde au 11 rue du Pont des Morts à Metz : plats frais et faits maison, cuisinés à la minute, kofté, bayedjann végétarien, sandwichs et menus. Carte avec prix, horaires et accès.",
+ "ville": "Metz",
+ "adresse": "11 rue du Pont des Morts",
+ "cp_ville": "57000 Metz",
+ "maps_dest": "49.1202425,6.1698884",
+ "tel": "+33952704520",
+ "tel_affiche": "09 52 70 45 20",
+ "email": "lafabrique.mb@gmail.com",
+ "facebook": "https://www.facebook.com/lafabriquemetz/",
+ "instagram": "https://www.instagram.com/lafabriquekurde/",
+ "note": "4,7",
+ "avis": 375,
+ "couleurs": {
+  "principale": "#8a1e22",
+  "accent": "#f1e3c6"
+ },
+ "logo": "logo",
+ "hero": "riz",
+ "hero_alt": "Une assiette bleue de riz blanc et doré, parsemé de petites baies, avec des morceaux de viande mijotée, sur une table en bois",
+ "hero_pos": "50% 55%",
+ "accroche": "Restaurant iranien et kurde à Metz",
+ "titre_lignes": [
+  "La Fabrique"
+ ],
+ "slogan": "Frais et fait maison, cuisiné à la minute. Une cuisine iranienne et kurde, avec des plats végétariens, à deux pas du pont des Morts.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Chaque plat est servi avec un accompagnement au choix.",
+ "offre": [
+  {
+   "titre": "Kofté",
+   "texte": "Boulettes de viande de bœuf marinées, à la sauce tomate.",
+   "prix": "15,90 €"
+  },
+  {
+   "titre": "Bayedjann",
+   "texte": "Végétarien : aubergine, poivron, tomate, ail, oignon, huile d'olive et épices.",
+   "prix": "15,90 €"
+  },
+  {
+   "titre": "Karchek",
+   "texte": "",
+   "prix": "16,90 €"
+  },
+  {
+   "titre": "Sandwich au choix",
+   "texte": "Poisson, poulet et champignons, végétarien ou kofté.",
+   "prix": "7,00 €"
+  },
+  {
+   "titre": "Menu étudiant",
+   "texte": "Sandwich, potatoes et boisson 33 cl.",
+   "prix": "6,90 €"
+  },
+  {
+   "titre": "Menu sandwich",
+   "texte": "Sandwich, potatoes et boisson 33 cl.",
+   "prix": "9,90 €"
+  },
+  {
+   "titre": "Accompagnement supplémentaire",
+   "texte": "Potatoes, riz ou salade.",
+   "prix": "3,50 €"
+  }
+ ],
+ "encart": {
+  "titre": "Un accompagnement compris",
+  "texte": "Avec chaque plat, choisissez votre accompagnement : la salade du jour, les pommes de terre maison ou le riz traditionnel. Sur place ou à emporter."
+ },
+ "photos": [
+  {
+   "img": "koofteh",
+   "alt": "Trois boulettes de kofté dans une sauce tomate, persil haché, dans une assiette creuse blanche"
+  },
+  {
+   "img": "ash",
+   "alt": "Une soupe verte aux herbes et aux nouilles, nappée de crème et garnie d'oignons frits, dans un bol bleu"
+  },
+  {
+   "img": "poisson",
+   "alt": "Des filets de poisson grillés, citron, salade et pommes de terre au paprika, devant une table dressée de la salle"
+  }
+ ],
+ "bloc2": {
+  "titre": "À La Fabrique",
+  "texte": "Une cuisine perse riche en traditions, des plats variés et fraîchement préparés, avec des spécialités halal, végétariennes et véganes. Pour un déjeuner entre collègues, un dîner en famille ou un événement privé.",
+  "img": "poisson",
+  "alt": "Un plat de poisson servi en salle"
+ },
+ "horaires": {
+  "lundi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "mardi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "mercredi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "jeudi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "vendredi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "samedi": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ],
+  "dimanche": [
+   "11:30-14:30",
+   "18:00-22:00"
+  ]
+ },
+ "polices": 5
+}
