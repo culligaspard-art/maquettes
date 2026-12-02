@@ -1,0 +1,111 @@
+{
+ "slug": "aux-bouts-de-l-europe-dijon",
+ "famille": "restaurant",
+ "nom": "Aux Bouts de l'Europe",
+ "activite": "Restaurant de spécialités turques et portugaises",
+ "description": "Aux Bouts de l'Europe, restaurant de spécialités turques et portugaises au 38 avenue Jean Jaurès à Dijon : grillades, brochettes, poulet grillé sur la braise, kebabs et spécialités traditionnelles, sur place ou à emporter. Horaires et accès.",
+ "ville": "Dijon",
+ "adresse": "38 avenue Jean Jaurès",
+ "cp_ville": "21000 Dijon",
+ "maps_dest": "47.3101547,5.0259652",
+ "tel": "+33953534579",
+ "tel_affiche": "09 53 53 45 79",
+ "email": "restaurant.abe@gmail.com",
+ "note": "4,5",
+ "avis": 192,
+ "couleurs": {
+  "principale": "#b3262c",
+  "accent": "#eeeae4"
+ },
+ "logo": "logo",
+ "hero": "salle",
+ "hero_alt": "La salle : tables dressées de serviettes rouges, piliers en pierre, et au mur les silhouettes de Lisbonne et d'Istanbul reliées par leurs ponts",
+ "hero_pos": "50% 35%",
+ "accroche": "Spécialités turques et portugaises à Dijon",
+ "titre_lignes": [
+  "Aux Bouts",
+  "de l'Europe"
+ ],
+ "slogan": "Un voyage culinaire entre la Turquie et le Portugal, dans une ambiance chaleureuse et familiale. Depuis dix ans, avenue Jean Jaurès.",
+ "offre_titre": "La carte",
+ "offre_intro": "Une carte généreuse, entre grillades, kebabs et spécialités traditionnelles.",
+ "offre": [
+  {
+   "titre": "Le poulet grillé",
+   "texte": "Grillé sur la braise, dans nos grilles.",
+   "prix": ""
+  },
+  {
+   "titre": "Les brochettes",
+   "texte": "Viande et poivrons grillés, servies avec frites, riz et salade.",
+   "prix": ""
+  },
+  {
+   "titre": "Les grillades",
+   "texte": "Pièces de viande grillées, pomme de terre au four, frites et salade.",
+   "prix": ""
+  },
+  {
+   "titre": "Les kebabs",
+   "texte": "Et nos spécialités traditionnelles turques et portugaises.",
+   "prix": ""
+  },
+  {
+   "titre": "Sur place ou à emporter",
+   "texte": "Pour un déjeuner rapide ou un dîner entre amis ou en famille.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Groupes et événements",
+  "texte": "Pour réserver une table ou organiser un repas de groupe, appelez-nous au 09 53 53 45 79."
+ },
+ "photos": [
+  {
+   "img": "poulets",
+   "alt": "Des poulets entiers dans leurs grilles, qui cuisent sur la braise du grill"
+  },
+  {
+   "img": "brochette",
+   "alt": "Une brochette de viande et de poivrons grillés suspendue au-dessus de l'assiette, avec frites, riz, tomates et salade"
+  },
+  {
+   "img": "assiette",
+   "alt": "Une assiette de viande grillée, frites, riz, salade et oignons, et une pomme de terre au four à la crème"
+  }
+ ],
+ "bloc2": {
+  "titre": "De Lisbonne à Istanbul",
+  "texte": "Notre salle confortable vous accueille le midi et le soir, du lundi au samedi. Tous nos plats sont préparés avec soin, pour un moment convivial.",
+  "img": "brochette",
+  "alt": "La brochette servie au comptoir"
+ },
+ "horaires": {
+  "lundi": [
+   "11:00-14:00",
+   "18:00-22:00"
+  ],
+  "mardi": [
+   "11:00-14:00",
+   "18:00-22:00"
+  ],
+  "mercredi": [
+   "11:00-14:00",
+   "18:00-22:00"
+  ],
+  "jeudi": [
+   "11:00-14:00",
+   "18:00-22:00"
+  ],
+  "vendredi": [
+   "11:00-14:00",
+   "18:00-22:00"
+  ],
+  "samedi": [
+   "11:30-14:00",
+   "18:00-22:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 6
+}
