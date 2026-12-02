@@ -1,0 +1,53 @@
+{
+ "slug": "le-boga-mulhouse",
+ "famille": "restaurant",
+ "nom": "Le Boga",
+ "activite": "Steakhouse, restaurant de viandes",
+ "description": "Le Boga, steakhouse au 13 rue de la Justice, en plein centre de Mulhouse : des viandes rigoureusement sélectionnées, une cuisson maîtrisée, des frites fraîches maison et des légumes de saison. Horaires et accès.",
+ "ville": "Mulhouse",
+ "adresse": "13 rue de la Justice",
+ "cp_ville": "68100 Mulhouse",
+ "maps_dest": "47.748243,7.3405095",
+ "tel": "+33978803482",
+ "tel_affiche": "09 78 80 34 82",
+ "email": "lebogamulhouse@gmail.com",
+ "note": "4,5",
+ "avis": 639,
+ "couleurs": {"principale": "#5c5a2e", "accent": "#ece7d6"},
+ "hero": "salle",
+ "hero_alt": "La salle du Boga : mur vert olive à motifs géométriques, plantes suspendues, chaises grises en velours et grandes baies vitrées",
+ "hero_pos": "45% 55%",
+ "accroche": "Steakhouse au cœur de Mulhouse",
+ "titre_lignes": ["Le Boga"],
+ "slogan": "Pour les amoureux de la viande : des pièces rigoureusement sélectionnées, une cuisson maîtrisée, des frites fraîches maison et des légumes de saison.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Une cuisine généreuse et faite maison, autour d'une large sélection de viandes.",
+ "offre": [
+  {"titre": "Les viandes", "texte": "Rigoureusement sélectionnées. La cuisson est l'art de la maison.", "prix": ""},
+  {"titre": "Le tartare", "texte": "Préparé minute, jaune d'œuf et salade.", "prix": ""},
+  {"titre": "Les poissons", "texte": "Comme notre saumon snacké, haricots verts et carottes.", "prix": ""},
+  {"titre": "Les accompagnements", "texte": "Frites fraîches maison et légumes de saison.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Crème brûlée, moelleux au chocolat, tiramisu, panna cotta.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Pour vos occasions",
+  "texte": "Dîner entre amis, repas en famille, événement privé ou réception de mariage : appelez-nous pour en parler."
+ },
+ "photos": [
+  {"img": "tartare", "alt": "Un tartare de bœuf surmonté d'un jaune d'œuf, une salade et un quartier de tomate, dans une grande assiette blanche"},
+  {"img": "saumon", "alt": "Un pavé de saumon snacké sur une sauce safranée, haricots verts, carottes et groseilles"},
+  {"img": "creme", "alt": "Une crème brûlée caramélisée avec chantilly, myrtilles et une fraise taillée en fleur"}
+ ],
+ "bloc2": {
+  "titre": "En plein centre de Mulhouse",
+  "texte": "Un cadre zen et épuré, fleuri de plantes. Terrasse, climatisation, accès pour les personnes à mobilité réduite et Wi-Fi.",
+  "img": "desserts",
+  "alt": "Trois desserts sur des assiettes noires : tiramisu, moelleux au chocolat avec sorbet, et une crème brûlée"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["12:00-14:30", "18:00-23:00"], "mercredi": ["12:00-14:30", "18:00-23:00"], "jeudi": ["12:00-14:30", "18:00-23:00"],
+  "vendredi": ["12:00-14:30", "18:00-23:00"], "samedi": ["12:00-14:30", "18:00-23:00"],
+  "dimanche": ["18:00-23:00"]
+ }
+}
