@@ -1,0 +1,59 @@
+{
+ "slug": "suzette-et-gino-nancy",
+ "famille": "restaurant",
+ "nom": "Suzette & Gino",
+ "activite": "Restaurant italien traditionnel, galettes et brunch",
+ "description": "Suzette & Gino, restaurant italien traditionnel au 20 rue Héré à Nancy, place Stanislas : antipasti, pâtes, galettes de sarrasin bio, formule du midi en semaine et brunch le dimanche. Salon privatif jusqu'à 20 personnes. Carte avec prix, horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "20 rue Héré",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6941615,6.1830436",
+ "tel": "+33383301957",
+ "tel_affiche": "03 83 30 19 57",
+ "email": "restosuzette@gmail.com",
+ "instagram": "https://www.instagram.com/suzette.et.gino/",
+ "note": "4,4",
+ "avis": 881,
+ "couleurs": {"principale": "#2f5a52", "accent": "#f6e27a"},
+ "hero": "salle",
+ "hero_alt": "La salle aux guirlandes lumineuses : table ronde dressée de serviettes noires et sets « Suzette & Gino », banquette vert sauge, étagères en bois et fenêtres en arc",
+ "hero_pos": "50% 60%",
+ "accroche": "Restaurant italien, place Stanislas à Nancy",
+ "titre_lignes": ["Suzette", "& Gino"],
+ "slogan": "Benvenuti ! Une cuisine italienne maison avec des produits locaux, toutes sortes de pâtes, une formule du midi en semaine et le brunch du dimanche.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. (V) : végétarien. On peut aussi adapter certains plats.",
+ "offre": [
+  {"titre": "Burrata with love (V)", "texte": "Burrata crémeuse, compotée de tomates cerises, pain focaccia.", "prix": "9,90 €"},
+  {"titre": "Vitello tonnato", "texte": "Fines tranches de veau, sauce tonnato, câpres, roquette, Grana Padano.", "prix": "11,50 €"},
+  {"titre": "Oh j'adore… J'en raviole !!!", "texte": "Ravioles de chèvre et figue au miel-romarin, jambon de Parme croustillant, artichaut confit.", "prix": "15,90 €"},
+  {"titre": "T'en as une de jolie Truffe ! (V)", "texte": "Mafaldine à la crème de mascarpone truffée, champignons, croûtons de pain d'épices.", "prix": "15,90 €"},
+  {"titre": "Sortez les briquets !!! Voilà la Polpette !!!", "texte": "Boulettes de veau à la tomate di Napoli, risotto de fregola sarda au safran, poivrons grillés.", "prix": "17,50 €"},
+  {"titre": "Galette Jeanine (V)", "texte": "Sarrasin bio, chèvre, ricotta, mozza fior di latte, miel de romarin, noix, pousses d'épinard.", "prix": "13,90 €"},
+  {"titre": "O Sole Mio !!!", "texte": "Ossobuco de lotte aux carottes fondantes, purée della casa, gremolata à l'orange.", "prix": "21,50 €"},
+  {"titre": "T'iras ou Tira pas ?", "texte": "Tiramisù 100 % arabica.", "prix": "7,90 €"}
+ ],
+ "encart": {
+  "titre": "Le brunch du dimanche",
+  "texte": "Tous les dimanches midis : œufs, bagels, pancakes et desserts. Et en semaine, notre formule du midi."
+ },
+ "photos": [
+  {"img": "oeufs", "alt": "Une assiette de brunch : deux œufs au plat, jambon cru, salade, tomate cerise, galette et fromage"},
+  {"img": "bagels", "alt": "Deux muffins anglais garnis de saumon, avocat et oignons rouges, avec une salade et une tasse à motifs"},
+  {"img": "pancakes", "alt": "Des pancakes nappés de chantilly, fraises, framboises, myrtilles et une tranche d'ananas"},
+  {"img": "tiramisu", "alt": "Une part de tiramisù poudrée de cacao dans un bol en céramique"}
+ ],
+ "bloc2": {
+  "titre": "Plusieurs salles",
+  "texte": "Un salon privatif jusqu'à 20 personnes pour vos anniversaires et repas d'entreprise, une salle à l'étage jusqu'à 45 personnes, et la salle du bas accessible aux personnes à mobilité réduite. Climatisation l'été, et le sourire toute l'année.",
+  "img": "salon",
+  "alt": "Le salon privatif : grande table noire, chaises médaillon bleu-vert, bibliothèques bleu nuit et lustre doré"
+ },
+ "horaires": {
+  "lundi": ["12:00-14:00"],
+  "mardi": ["12:00-14:00", "19:00-22:00"], "mercredi": ["12:00-14:00", "19:00-22:00"], "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:30"], "samedi": ["12:00-14:30", "19:00-22:30"],
+  "dimanche": ["11:30-14:30"]
+ },
+ "polices": 10
+}
