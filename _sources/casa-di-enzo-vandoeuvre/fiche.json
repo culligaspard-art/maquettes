@@ -1,0 +1,59 @@
+{
+ "slug": "casa-di-enzo-vandoeuvre",
+ "famille": "restaurant",
+ "nom": "Casa Di Enzo",
+ "activite": "Pizzeria au feu de bois",
+ "description": "Casa Di Enzo, pizzeria au feu de bois au 121 avenue du Général Leclerc à Vandœuvre-lès-Nancy : pizzas base tomate et base crème, pizzas végétariennes et de la mer, lasagnes maison. Sur place ou à emporter. Carte avec prix, horaires et accès.",
+ "ville": "Vandœuvre-lès-Nancy",
+ "adresse": "121 avenue du Général Leclerc",
+ "cp_ville": "54500 Vandœuvre-lès-Nancy",
+ "maps_dest": "48.6643465,6.1672176",
+ "tel": "+33383510967",
+ "tel_affiche": "03 83 51 09 67",
+ "email": "casadienzo54@gmail.com",
+ "note": "4,5",
+ "avis": 208,
+ "resa_url": "https://casa-di-enzo-restaurant-vandoeuvre-les-nancy.order.app.hd.digital/",
+ "resa_label": "Commander à emporter",
+ "couleurs": {"principale": "#a8412a", "accent": "#f1e4cc"},
+ "hero": "four",
+ "hero_alt": "L'intérieur du four à bois en briques, trois pizzas qui cuisent sur la sole, la flamme sur le côté",
+ "hero_pos": "40% 60%",
+ "accroche": "Pizzeria au feu de bois à Vandœuvre-lès-Nancy",
+ "titre_lignes": ["Casa", "Di Enzo"],
+ "slogan": "La vraie saveur italienne, cuite au feu de bois. La pâte, la cuisson, les ingrédients : tout est pensé pour des pizzas croustillantes et parfumées.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Toutes nos pizzas sans porc peuvent être halal.",
+ "offre": [
+  {"titre": "Margherita", "texte": "Sauce tomate, emmental.", "prix": "9,80 €"},
+  {"titre": "Forestière", "texte": "Sauce tomate, champignons, emmental.", "prix": "10,50 €"},
+  {"titre": "Capricciosa", "texte": "Sauce tomate, jambon, champignons, emmental.", "prix": "11,90 €"},
+  {"titre": "Calzone classico", "texte": "Sauce tomate, jambon, champignons, œuf, mozzarella, emmental.", "prix": "11,90 €"},
+  {"titre": "Napolitaine", "texte": "Sauce tomate, olives noires, anchois, emmental.", "prix": "12,30 €"},
+  {"titre": "Chèvre", "texte": "Fond crème, lardons, fromage de chèvre, emmental, miel.", "prix": "12,80 €"},
+  {"titre": "Carlito", "texte": "Sauce tomate, lardons, chorizo, mozzarella di bufala, crème, emmental.", "prix": "13,20 €"},
+  {"titre": "Genova", "texte": "Fond tomate, mozzarella, gorgonzola, munster, olives noires, œuf, emmental.", "prix": "14,50 €"}
+ ],
+ "encart": {
+  "titre": "Commandez à emporter",
+  "texte": "Choisissez vos pizzas en ligne et l'heure de retrait, ou appelez-nous. Nous préparons aussi des lasagnes maison, avec une sauce mijotée et un gratin fondant."
+ },
+ "photos": [
+  {"img": "pizzas", "alt": "Neuf pizzas vues du dessus sur des planches en bois et des assiettes blanches, avec des champignons et des tomates cerises"},
+  {"img": "pelle", "alt": "Une pizza blanche aux girolles et au pesto, sur la pelle, à l'entrée du four en briques"},
+  {"img": "pizza", "alt": "Une pizza au jambon, champignons, artichauts et olives vertes, sur une planche ronde en bois"}
+ ],
+ "bloc2": {
+  "titre": "Avenue du Général Leclerc",
+  "texte": "À deux pas de Nancy, près du Charmoix et des grands axes. Une pause gourmande simple et chaleureuse, sur place ou à emporter.",
+  "img": "facade",
+  "alt": "La devanture noire, l'enseigne Casa Di Enzo sur un bandeau en bois et la vitrine « Pizza cuite au feu de bois »"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["11:30-13:30", "19:00-22:00"], "mercredi": ["11:30-13:30", "19:00-22:00"],
+  "jeudi": ["11:30-13:30", "19:00-23:00"], "vendredi": ["11:30-13:30", "19:00-23:00"],
+  "samedi": ["19:00-23:00"], "dimanche": ["19:00-22:00"]
+ },
+ "polices": 13
+}
