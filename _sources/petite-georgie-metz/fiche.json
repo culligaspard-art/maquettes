@@ -1,0 +1,57 @@
+{
+ "slug": "petite-georgie-metz",
+ "famille": "restaurant",
+ "nom": "Petite Géorgie",
+ "activite": "Restaurant et bar de cuisine géorgienne",
+ "description": "Petite Géorgie, restaurant et bar de cuisine géorgienne au 67 rue du 20e Corps Américain à Metz : khatchapouri, kharcho, veau mariné, plats végétariens aux noix et vins de Géorgie. Carte avec prix, horaires et accès.",
+ "ville": "Metz",
+ "adresse": "67 rue du 20e Corps Américain",
+ "cp_ville": "57000 Metz",
+ "maps_dest": "49.1002499,6.1622857",
+ "tel": "+33634953444",
+ "tel_affiche": "06 34 95 34 44",
+ "email": "petitegeorgie@gmail.com",
+ "note": "4,5",
+ "avis": 416,
+ "couleurs": {"principale": "#1f4a45", "accent": "#e7e9d0"},
+ "logo": "logo",
+ "hero": "bar",
+ "hero_alt": "Le grand comptoir en bois sombre du bar, des tabourets, des suspensions en cuivre et une carte de la Géorgie en bois au mur",
+ "hero_pos": "50% 45%",
+ "accroche": "Cuisine géorgienne à Metz",
+ "titre_lignes": ["Petite", "Géorgie"],
+ "slogan": "Un repas traditionnel géorgien, en famille ou entre amis. Des plats cuisinés avec des produits frais, des recettes végétariennes et des vins de Géorgie.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Les noms géorgiens sont aussi sur la carte en salle.",
+ "offre": [
+  {"titre": "Khachapouri Adjarouli", "texte": "Le pain au fromage et à l'œuf. Normal ou grand.", "prix": "6,00 € / 9,00 €"},
+  {"titre": "Khachapouri Imerouli", "texte": "Pain au fromage. Normal ou grand.", "prix": "5,50 € / 8,50 €"},
+  {"titre": "Kharcho", "texte": "Viande de bœuf aux noix.", "prix": "11,00 €"},
+  {"titre": "Khbos mtsvadi", "texte": "Viande de veau marinée, cuite au four.", "prix": "12,00 €"},
+  {"titre": "Lula kababi", "texte": "Brochette de viande de bœuf hachée.", "prix": "12,00 €"},
+  {"titre": "Baje qatmit", "texte": "Poulet aux noix.", "prix": "10,00 €"},
+  {"titre": "Nigvziani badrijani", "texte": "Aubergine aux noix et grenade.", "prix": "6,00 €"},
+  {"titre": "Lobio", "texte": "Haricots rouges, oignons, persil et coriandre.", "prix": "8,00 €"},
+  {"titre": "Pelamushi", "texte": "Flan à base de jus de raisin et de semoule de maïs.", "prix": "3,00 €"}
+ ],
+ "encart": {
+  "titre": "La place du vin",
+  "texte": "La Géorgie est l'un des berceaux du vin, et le vin y accompagne chaque table. Notre carte des vins propose des crus de Géorgie, à découvrir avec les plats."
+ },
+ "photos": [
+  {"img": "salle", "alt": "La salle aux murs de briques, tables dressées de sets bleu-vert, cœur aux couleurs du drapeau géorgien et ardoises au mur"},
+  {"img": "decor", "alt": "Des cruches en terre cuite sur une étagère, des lettres géorgiennes au mur, les drapeaux français et géorgien et un tableau peint"},
+  {"img": "salle2", "alt": "Une seconde salle claire, tables en bois et chaises tressées, une grande fenêtre ouverte sur la verdure"}
+ ],
+ "bloc2": {
+  "titre": "À Petite Géorgie",
+  "texte": "Des plats de viande et une vraie place pour les recettes végétariennes : aubergines et blettes aux noix, haricots rouges, champignons au fromage. Le comptoir accueille aussi ceux qui viennent pour un verre.",
+  "img": "salle2",
+  "alt": "La seconde salle, claire et calme"
+ },
+ "horaires": {
+  "lundi": ["11:00-22:30"], "mardi": ["11:00-22:30"], "mercredi": ["11:00-22:30"], "jeudi": ["11:00-22:30"],
+  "vendredi": ["11:00-23:00"], "samedi": ["11:00-23:00"], "dimanche": ["11:00-22:30"]
+ },
+ "polices": 10
+}
