@@ -1,0 +1,107 @@
+{
+ "slug": "aux-3-balais-charleville",
+ "famille": "restaurant",
+ "nom": "Aux 3 Balais",
+ "activite": "Restaurant de cuisine belge et française",
+ "description": "Aux 3 Balais, restaurant de cuisine belge et française au 24 rue du Petit-Bois à Charleville-Mézières : cuisine faite maison avec des produits locaux, burgers, grillades, planches à partager et desserts gourmands. Options végétariennes, sans gluten et halal. Horaires et accès.",
+ "ville": "Charleville-Mézières",
+ "adresse": "24 rue du Petit-Bois",
+ "cp_ville": "08000 Charleville-Mézières",
+ "maps_dest": "49.7729342,4.723312",
+ "tel": "+33760270808",
+ "tel_affiche": "07 60 27 08 08",
+ "email": "aux3balais@gmail.com",
+ "note": "4,5",
+ "avis": 681,
+ "couleurs": {
+  "principale": "#6a4a2e",
+  "accent": "#efe7da"
+ },
+ "logo": "logo",
+ "hero": "salle",
+ "hero_alt": "La salle aux murs sombres et planches de bois, tables hautes en bois de palette, tabourets clairs, petites ardoises et jardinières de fleurs suspendues",
+ "hero_pos": "50% 55%",
+ "accroche": "Cuisine belge et française à Charleville-Mézières",
+ "titre_lignes": [
+  "Aux 3 Balais"
+ ],
+ "slogan": "Une cuisine faite maison avec des produits locaux, des plats généreux à partager, et des desserts pour les gourmands.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Une cuisine belge et française, traditionnelle et faite maison.",
+ "offre": [
+  {
+   "titre": "Les burgers",
+   "texte": "Servis avec des frites, sous un fromage fondu au chalumeau.",
+   "prix": ""
+  },
+  {
+   "titre": "Les grillades",
+   "texte": "Viandes et gambas grillées, frites, salade et sauce verte.",
+   "prix": ""
+  },
+  {
+   "titre": "Les planches à partager",
+   "texte": "Fromage gratiné, toasts, rondelles d'oignon, tomates et salade, pour toute la table.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts et les glaces",
+   "texte": "Gourmands et généreux, avec beaucoup de chantilly.",
+   "prix": ""
+  },
+  {
+   "titre": "Pour tous",
+   "texte": "Des options végétariennes, sans gluten et halal.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "À emporter et événements",
+  "texte": "Nos plats se commandent aussi à emporter. Nous organisons vos événements : contactez-nous pour en parler."
+ },
+ "photos": [
+  {
+   "img": "gambas",
+   "alt": "Des gambas grillées au citron vert, frites, salade et une coupelle de sauce verte, sur une planche ronde en bois"
+  },
+  {
+   "img": "burger",
+   "alt": "Un burger sous un cercle de fromage fondu au chalumeau, avec un panier de frites, sur une ardoise"
+  },
+  {
+   "img": "planche",
+   "alt": "Une planche à partager : fromage gratiné, toasts, rondelles d'oignon, tomates cerises, salade et parmesan"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue du Petit-Bois",
+  "texte": "Des tables hautes en bois de palette, des fleurs suspendues, et une ambiance faite pour venir en famille ou entre amis. Service en terrasse, climatisation et Wi-Fi.",
+  "img": "dessert",
+  "alt": "Un dessert gourmand : moelleux au chocolat, glace, chantilly, fraises et éclats de noisettes, dans un bol bleu devant des fougères"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "mercredi": [],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 2
+}
