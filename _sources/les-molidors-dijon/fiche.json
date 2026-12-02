@@ -1,0 +1,109 @@
+{
+ "slug": "les-molidors-dijon",
+ "famille": "restaurant",
+ "nom": "Les Molidors",
+ "activite": "Bar-restaurant, cuisine française traditionnelle",
+ "description": "Les Molidors, bar-restaurant au 24 rue Constant Pierrot à Dijon : cuisine française traditionnelle et faite maison, petit-déjeuner, déjeuner en semaine, terrasse fleurie et plats à emporter. Horaires et accès.",
+ "ville": "Dijon",
+ "adresse": "24 rue Constant Pierrot",
+ "cp_ville": "21000 Dijon",
+ "maps_dest": "47.3153351,5.0615528",
+ "tel": "+33380654240",
+ "tel_affiche": "03 80 65 42 40",
+ "email": "lesmolidors@gmail.com",
+ "note": "4,5",
+ "avis": 139,
+ "couleurs": {
+  "principale": "#9a2b22",
+  "accent": "#f3ead8"
+ },
+ "hero": "tourte",
+ "hero_alt": "Une tourte dorée à la croûte rayée, sortie du four, posée sur le plan de travail en inox à côté de quatre oignons",
+ "hero_pos": "40% 50%",
+ "accroche": "Bar-restaurant à Dijon",
+ "titre_lignes": [
+  "Les Molidors"
+ ],
+ "slogan": "Une cuisine française traditionnelle et faite maison, du petit-déjeuner au déjeuner. Le midi, du lundi au vendredi : pensez à réserver.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Une cuisine maison, traditionnelle, qui suit les saisons.",
+ "offre": [
+  {
+   "titre": "Les plats mijotés",
+   "texte": "Comme notre souris d'agneau confite et ses flageolets.",
+   "prix": ""
+  },
+  {
+   "titre": "Les tourtes et les gratins",
+   "texte": "Sortis du four, gratinés au fromage.",
+   "prix": ""
+  },
+  {
+   "titre": "Les assiettes à partager",
+   "texte": "Charcuterie, fromages et crudités.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts maison",
+   "texte": "Tarte au citron meringuée, profiteroles, et les gâteaux du jour.",
+   "prix": ""
+  },
+  {
+   "titre": "Le petit-déjeuner",
+   "texte": "Dès 8 h, au bar, avec un café ou un thé.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "À emporter",
+  "texte": "Pas envie de cuisiner ? Nos plats se commandent aussi à emporter. Appelez-nous au 03 80 65 42 40."
+ },
+ "photos": [
+  {
+   "img": "souris",
+   "alt": "Une souris d'agneau laquée posée sur des flageolets, dans une grande assiette creuse blanche"
+  },
+  {
+   "img": "terrasse",
+   "alt": "La terrasse sous un auvent vert : tables claires, chaises vertes et grands bacs de plantes fleuries"
+  },
+  {
+   "img": "tarte",
+   "alt": "Une part de tarte au citron meringuée, meringue dorée, sur une assiette grise"
+  },
+  {
+   "img": "gratins",
+   "alt": "Des gratins au fromage fondu, lardons et pommes de terre, tout juste sortis du four dans leurs plats blancs"
+  }
+ ],
+ "bloc2": {
+  "titre": "La terrasse",
+  "texte": "Aux beaux jours, la terrasse fleurie sous l'auvent vert, au coin de la rue. Titres-restaurant et chèques vacances acceptés.",
+  "img": "terrasse",
+  "alt": "La terrasse sous un auvent vert : tables claires, chaises vertes et grands bacs de plantes fleuries"
+ },
+ "horaires": {
+  "lundi": [
+   "08:00-15:00",
+   "17:30-21:30"
+  ],
+  "mardi": [
+   "08:00-15:00",
+   "17:30-21:30"
+  ],
+  "mercredi": [
+   "08:00-15:00"
+  ],
+  "jeudi": [
+   "08:00-15:00",
+   "17:30-21:30"
+  ],
+  "vendredi": [
+   "08:00-15:00",
+   "17:30-21:30"
+  ],
+  "samedi": [],
+  "dimanche": []
+ },
+ "polices": 8
+}
