@@ -1,0 +1,106 @@
+{
+ "slug": "lassiette-parlante-epinal",
+ "famille": "restaurant",
+ "nom": "L'assiette parlante",
+ "activite": "Restaurant de cuisine maison et de saison, traiteur",
+ "description": "L'assiette parlante, restaurant au 4 rue Jean François Pellet à Épinal : cuisine faite maison avec un maximum de produits locaux, ardoise de la semaine qui suit les saisons, une entrée et un plat végétariens chaque semaine, service traiteur et privatisation. Horaires et accès.",
+ "ville": "Épinal",
+ "adresse": "4 rue Jean François Pellet",
+ "cp_ville": "88000 Épinal",
+ "maps_dest": "48.1744949,6.4509342",
+ "tel": "+33676215117",
+ "tel_affiche": "06 76 21 51 17",
+ "email": "lassietteparlante@gmail.com",
+ "note": "4,8",
+ "avis": 204,
+ "couleurs": {
+  "principale": "#2e4a6b",
+  "accent": "#f6e7a8"
+ },
+ "logo": "logo",
+ "hero": "escalope",
+ "hero_alt": "Une escalope panée sur des pâtes au parmesan, un œuf mollet coupé en deux, dans une assiette à motifs bleus sur une table en bois, devant un tableau coloré et des orchidées",
+ "hero_pos": "50% 70%",
+ "accroche": "Cuisine maison et de saison à Épinal",
+ "titre_lignes": [
+  "L'assiette",
+  "parlante"
+ ],
+ "slogan": "Une cuisine faite maison, avec un maximum de produits locaux, et une ardoise qui change chaque semaine avec les saisons.",
+ "offre_titre": "L'ardoise",
+ "offre_intro": "Elle change chaque semaine. Voici ce qu'on y trouve.",
+ "offre": [
+  {
+   "titre": "Les entrées",
+   "texte": "Œufs mimosa, tomate farcie au riz et aux petits pois, entrées de saison.",
+   "prix": ""
+  },
+  {
+   "titre": "Les plats",
+   "texte": "Escalope panée et pâtes au parmesan, burger maison et pommes de terre rôties, plats du terroir et régionaux.",
+   "prix": ""
+  },
+  {
+   "titre": "Le végétarien",
+   "texte": "Chaque semaine, une entrée et un plat végétariens.",
+   "prix": ""
+  },
+  {
+   "titre": "Le traiteur",
+   "texte": "Un repas de famille, la flemme de cuisiner ? On vous mijote un bon petit plat, et on vous prête même nos marmites.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Privatisez l'assiette",
+  "texte": "Le lieu se privatise pour vos repas et vos événements. Le jeudi soir d'été, nous sommes ouverts pour le marché du terroir, et le vendredi soir pour les concerts."
+ },
+ "photos": [
+  {
+   "img": "tomate",
+   "alt": "Une tomate farcie surmontée de crème aux herbes et de cresson, sur un riz aux petits pois et aux épinards, dans une assiette verte"
+  },
+  {
+   "img": "oeufs",
+   "alt": "Des œufs mimosa à la crème orangée, ciboulette et salade, dans une assiette ancienne à fleurs sur une table jaune"
+  },
+  {
+   "img": "burger",
+   "alt": "Un burger au poulet croustillant, chou, guacamole et sauce orangée, pommes de terre rôties et persil, devant les murs colorés de la salle"
+  },
+  {
+   "img": "tofu",
+   "alt": "Des tranches panées au sésame noir et blanc, perles de sauce orangée et pousses, sur une assiette à motifs bleus, à côté d'un téléphone rose à cadran"
+  }
+ ],
+ "bloc2": {
+  "titre": "L'histoire de l'assiette",
+  "texte": "Après dix ans d'expérience dans l'hôtellerie-restauration, c'était à notre tour de nous lancer, avec le chef de cuisine : un petit rêve qui se réalise. Une salle aux couleurs vives, des tableaux, de la vaisselle à fleurs et une terrasse.",
+  "img": "burger",
+  "alt": "La salle aux murs colorés, derrière un burger maison"
+ },
+ "horaires": {
+  "lundi": [
+   "10:00-15:00"
+  ],
+  "mardi": [
+   "10:00-15:00"
+  ],
+  "mercredi": [
+   "10:00-15:00"
+  ],
+  "jeudi": [
+   "10:00-15:00",
+   "18:00-22:00"
+  ],
+  "vendredi": [
+   "10:00-15:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "19:00-23:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 12
+}

@@ -1,0 +1,37 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "bodoni-moda",
+   "variable": true
+  },
+  {
+   "key": "texte",
+   "family": "jost",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "10:00-15:00"
+  ],
+  "mardi": [
+   "10:00-15:00"
+  ],
+  "mercredi": [
+   "10:00-15:00"
+  ],
+  "jeudi": [
+   "10:00-15:00",
+   "18:00-22:00"
+  ],
+  "vendredi": [
+   "10:00-15:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "19:00-23:00"
+  ],
+  "dimanche": []
+ }
+}
