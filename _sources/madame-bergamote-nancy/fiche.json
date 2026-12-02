@@ -1,0 +1,55 @@
+{
+ "slug": "madame-bergamote-nancy",
+ "famille": "restaurant",
+ "nom": "Madame Bergamote",
+ "activite": "Café, brunch et salon de thé, tout fait maison",
+ "description": "Madame Bergamote, café, brunch et salon de thé au 3 Grande Rue à Nancy, près de la place Stanislas : petit-déjeuner, brunch, déjeuner de saison et pâtisseries du jour, 100 % fait maison avec des produits locaux. Horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "3 Grande Rue",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6945281,6.181529",
+ "tel": "+33974081990",
+ "tel_affiche": "09 74 08 19 90",
+ "email": "madame.bergamote54@gmail.com",
+ "facebook": "https://www.facebook.com/people/Madame-Bergamote-Nancy/100087182653093/",
+ "instagram": "https://www.instagram.com/madame.bergamote.nancy/",
+ "note": "4,6",
+ "avis": 292,
+ "couleurs": {"principale": "#25573f", "accent": "#e4ede3"},
+ "logo": "logo",
+ "hero": "tarte",
+ "hero_alt": "Une tartelette en forme de fleur, pétales de meringue et cœur doré, parsemée de bleuets, sur une assiette ancienne posée sur une table en bois",
+ "hero_pos": "50% 50%",
+ "accroche": "Café, brunch et salon de thé à Nancy",
+ "titre_lignes": ["Madame", "Bergamote"],
+ "slogan": "Un café pas comme les autres, ouvert toute la journée : un café le matin, un déjeuner de saison le midi, un goûter ou un apéro en fin d'après-midi. Tout est fait maison.",
+ "offre_titre": "Au fil de la journée",
+ "offre_intro": "Une carte très courte et simple, avec des produits locaux, en circuit court et de saison.",
+ "offre": [
+  {"titre": "Petit-déjeuner et brunch", "texte": "Œufs, pain, fromage, granola, pancakes : du mercredi au samedi le matin, et le dimanche jusqu'à 14 h 30.", "prix": ""},
+  {"titre": "Déjeuner", "texte": "Une carte courte, cuisinée avec des produits frais et de saison, du mercredi au samedi.", "prix": ""},
+  {"titre": "Pâtisseries du jour", "texte": "Faites maison, toute la journée, sur place ou à emporter.", "prix": ""},
+  {"titre": "Thés, cafés et latte", "texte": "Pour accompagner un goûter, ou pour travailler au calme en terrasse ou en salle.", "prix": ""},
+  {"titre": "Jus bios, cocktails et bières locales", "texte": "Pour un apéro en fin d'après-midi.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Fait maison, et responsable",
+  "texte": "Nos plats sont 100 % faits maison, avec 100 % de produits frais. Notre principale valeur : l'écoresponsabilité."
+ },
+ "photos": [
+  {"img": "oeufs", "alt": "Une assiette d'œufs au plat, pleurotes et patate douce rôtis, salade, fromage et pain, avec un latte et un jus rouge"},
+  {"img": "table", "alt": "Vue du dessus d'une table de brunch : pancakes au chocolat et noisettes, bols de granola, salades et houmous de carotte"},
+  {"img": "granola", "alt": "Deux œufs à la coque avec pain grillé, fromage et beurre, et un bol de granola, poire et purée d'amande"}
+ ],
+ "bloc2": {
+  "titre": "À deux pas de la place Stanislas",
+  "texte": "Un lieu convivial et de partage, avec une terrasse, une salle accessible aux personnes à mobilité réduite et le Wi-Fi. Nous accueillons aussi vos événements privés.",
+  "img": "salle",
+  "alt": "La salle claire, tables en bois et fauteuils en rotin, une suspension en forme de fleur et le comptoir au fond"
+ },
+ "horaires": {
+  "lundi": [], "mardi": [],
+  "mercredi": ["09:00-18:00"], "jeudi": ["09:00-18:00"], "vendredi": ["09:00-18:00"], "samedi": ["09:00-18:00"], "dimanche": ["09:00-18:00"]
+ },
+ "polices": 0
+}
