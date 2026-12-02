@@ -1,0 +1,105 @@
+{
+ "slug": "a-la-chaume-de-mon-pere-gerardmer",
+ "famille": "restaurant",
+ "nom": "A la Chaume de mon Père",
+ "activite": "Restaurant gastronomique, menus surprises",
+ "description": "A la Chaume de mon Père, restaurant gastronomique au 23 bis boulevard Kelsch à Gérardmer : cuisine maison inspirée et instinctive, produits frais et locaux, menus surprises et accords mets et vins. 18 couverts en salle, 10 en terrasse. Bons cadeaux. Horaires et accès.",
+ "ville": "Gérardmer",
+ "adresse": "23 bis boulevard Kelsch",
+ "cp_ville": "88400 Gérardmer",
+ "maps_dest": "48.0724403,6.8759383",
+ "tel": "+33329632755",
+ "tel_affiche": "03 29 63 27 55",
+ "email": "cocotte.contact88@gmail.com",
+ "note": "4,7",
+ "avis": 922,
+ "couleurs": {
+  "principale": "#1c1c1c",
+  "accent": "#e9a33a"
+ },
+ "hero": "merlu",
+ "hero_alt": "Une pièce blanche en croûte de noisettes, cerises rôties sur un jus sombre et un biscuit vert, dans une grande assiette blanche sur fond noir",
+ "hero_pos": "60% 40%",
+ "accroche": "Restaurant gastronomique à Gérardmer",
+ "titre_lignes": [
+  "A la Chaume",
+  "de mon Père"
+ ],
+ "slogan": "Il n'y a pas d'amour plus sincère que l'amour pour la nourriture. Une cuisine maison, inspirée et instinctive, de produits frais et locaux.",
+ "offre_titre": "Les menus surprises",
+ "offre_intro": "Ici, on se laisse guider : le chef compose le menu, vous le découvrez à table.",
+ "offre": [
+  {
+   "titre": "Le menu à l'aveugle",
+   "texte": "Le chef Mathias Millot compose le menu ; vous découvrez les plats à table.",
+   "prix": ""
+  },
+  {
+   "titre": "Les accords mets et vins",
+   "texte": "Un vin choisi pour chaque assiette.",
+   "prix": ""
+  },
+  {
+   "titre": "Les produits",
+   "texte": "Frais et locaux, travaillés maison.",
+   "prix": ""
+  },
+  {
+   "titre": "Les bons cadeaux",
+   "texte": "Pour offrir à quelqu'un la découverte de nos menus surprises.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Une petite maison",
+  "texte": "Nous accueillons au maximum 18 personnes en salle et 10 en terrasse : pensez à réserver."
+ },
+ "photos": [
+  {
+   "img": "foiegras",
+   "alt": "Un foie gras sur une ardoise, baguette dorée, compotée, perles rouges et jaunes, sur une assiette noire"
+  },
+  {
+   "img": "tomate",
+   "alt": "Une soupe de tomate orangée, une feuille croustillante, une quenelle blanche et des pluches d'herbes, dans une assiette blanche sur fond noir"
+  },
+  {
+   "img": "dessert",
+   "alt": "Deux quenelles de glace vanille, biscuit vert, myrtilles, crémeux et éclats de noisettes, sur une assiette grise"
+  },
+  {
+   "img": "table",
+   "alt": "Une table dressée : set tressé, rondin de bois, serviette noire brodée « A la Chaume de mon Père », verres à vin"
+  }
+ ],
+ "bloc2": {
+  "titre": "Boulevard Kelsch",
+  "texte": "À quelques mètres du centre-ville de Gérardmer, une salle chaleureuse et une terrasse fleurie. Le restaurant a fait l'objet d'un article dans Femme Actuelle et sur le site de Gault&Millau.",
+  "img": "facade",
+  "alt": "La devanture au store orange « A la Chaume de mon Père », la terrasse en bois, des fleurs blanches et un réverbère"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "12:00-13:30",
+   "19:00-20:00"
+  ],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-20:00"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-20:00"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-20:00"
+  ],
+  "dimanche": [
+   "12:00-15:00"
+  ]
+ },
+ "polices": 0
+}
