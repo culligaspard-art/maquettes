@@ -1,0 +1,54 @@
+{
+ "slug": "saveurs-et-felicite-troyes",
+ "famille": "restaurant",
+ "nom": "Saveurs et Félicité",
+ "activite": "Restaurant traditionnel et salon de thé",
+ "description": "Saveurs et Félicité, petit restaurant traditionnel et salon de thé au 15 rue Georges Clemenceau à Troyes : cuisine française de produits frais locaux, andouillette à la Chablisienne, pâtes fraîches, pâtisseries maison et thés d'exception. Service continu. Horaires et accès.",
+ "ville": "Troyes",
+ "adresse": "15 rue Georges Clemenceau",
+ "cp_ville": "10000 Troyes",
+ "maps_dest": "48.2986166,4.0771089",
+ "tel": "+33682026844",
+ "tel_affiche": "06 82 02 68 44",
+ "email": "saveursetfelicite@gmail.com",
+ "note": "4,8",
+ "avis": 215,
+ "couleurs": {"principale": "#2f5a4a", "accent": "#f2e6e0"},
+ "hero": "salle",
+ "hero_alt": "La salle : banquette et chaises rouges, plantes suspendues sur des étagères en bois, l'arche en briques, l'horloge et les ardoises du jour",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant et salon de thé à Troyes",
+ "titre_lignes": ["Saveurs", "et Félicité"],
+ "slogan": "Un petit restaurant traditionnel de cuisine française, faite exclusivement de produits frais locaux. Un lieu de détente et de calme, dans un cadre verdoyant, ouvert en continu.",
+ "offre_titre": "La carte",
+ "offre_intro": "Ce que nous servons, du déjeuner au goûter.",
+ "offre": [
+  {"titre": "L'andouillette à la Chablisienne", "texte": "Notre spécialité, avec l'andouillette 5A de Troyes.", "prix": ""},
+  {"titre": "Les pâtes fraîches", "texte": "Tagliatelles au gorgonzola ou au chaource, ou au saumon fumé.", "prix": ""},
+  {"titre": "Les salades", "texte": "Salade de nos campagnes, salade de gésiers, salade végétarienne.", "prix": ""},
+  {"titre": "Les plats", "texte": "Le club sandwich, et les plats du jour à l'ardoise.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Île flottante, crème brûlée à l'orange, gâteau au chocolat. Toutes nos pâtisseries sont faites maison.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Côté salon de thé",
+  "texte": "Un café de qualité, une carte des thés très étoffée, dont des thés importés du Japon, de Taïwan et de Corée, et nos pâtisseries du jour, pour le petit-déjeuner ou le goûter."
+ },
+ "photos": [
+  {"img": "andouillette", "alt": "L'andouillette nappée de sauce à la moutarde à l'ancienne, frites et tomate, sur une assiette blanche"},
+  {"img": "pates", "alt": "Des tagliatelles fraîches au saumon fumé et à l'aneth, dans une grande assiette creuse blanche"},
+  {"img": "tatin", "alt": "Une tarte renversée aux pommes et à l'ananas, caramélisée, sur une assiette bleu clair"}
+ ],
+ "bloc2": {
+  "titre": "Rue Georges Clemenceau",
+  "texte": "Côté banquette, côté verrière, côté bar : une salle accessible, climatisée, avec le Wi-Fi, et les animaux sont bienvenus. Le soir, nous vous recevons sur réservation à partir de 4 personnes, et la salle se privatise pour vos occasions.",
+  "img": "facade",
+  "alt": "La devanture le soir : enseigne lumineuse Saveurs et Félicité, porte ouverte sur la salle verte et vitrines décorées"
+ },
+ "horaires": {
+  "lundi": [], "mardi": [],
+  "mercredi": ["11:30-19:00"], "jeudi": ["11:30-19:00"],
+  "vendredi": ["11:30-21:00"], "samedi": ["11:30-21:00"],
+  "dimanche": ["11:30-15:00"]
+ },
+ "polices": 9
+}
