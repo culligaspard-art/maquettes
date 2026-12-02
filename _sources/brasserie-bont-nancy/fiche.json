@@ -1,0 +1,51 @@
+{
+ "slug": "brasserie-bont-nancy",
+ "famille": "restaurant",
+ "nom": "Brasserie Bon't",
+ "activite": "Brasserie traditionnelle, produits frais du marché",
+ "description": "Brasserie Bon't, au 90 rue Charles III à Nancy : une cuisine traditionnelle avec des produits frais, une carte adaptée au gré du marché et un plat veggie. Le midi en semaine, sur place ou à emporter. Horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "90 rue Charles III",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6888778,6.192047",
+ "tel": "+33356580118",
+ "tel_affiche": "03 56 58 01 18",
+ "email": "brasseriebont@gmail.com",
+ "note": "4,9",
+ "avis": 213,
+ "couleurs": {"principale": "#4d7a2a", "accent": "#f3ecdc"},
+ "hero": "boeuf",
+ "hero_alt": "Des pièces de viande rouge saisies et tranchées, asperge, poivrons, courgette rôtie et brocoli, avec un bol de frites",
+ "hero_pos": "50% 60%",
+ "accroche": "Brasserie au cœur de Nancy",
+ "titre_lignes": ["Brasserie", "Bon't"],
+ "slogan": "Le plaisir de faire plaisir. Une cuisine du moment avec des produits frais, dans un cadre convivial en plein centre de Nancy.",
+ "offre_titre": "La carte",
+ "offre_intro": "Une carte traditionnelle, adaptée au gré des retours de marché. La carte du jour est à l'ardoise.",
+ "offre": [
+  {"titre": "Une cuisine du moment", "texte": "Des plats traditionnels préparés avec des produits frais, qui changent avec le marché.", "prix": ""},
+  {"titre": "Un plat veggie", "texte": "Toujours un plat végétarien à la carte.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Comme notre tarte au citron meringuée.", "prix": ""},
+  {"titre": "À emporter", "texte": "Nos plats se commandent aussi pour être emportés. Titres-restaurant acceptés.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Pour vos événements",
+  "texte": "Nous accueillons vos événements privés. Appelez-nous pour en parler."
+ },
+ "photos": [
+  {"img": "saumon", "alt": "Un pavé de saumon à la peau grillée sur des tagliatelles, chou-fleur violet, carottes et une sauce à part"},
+  {"img": "chevre", "alt": "Un feuilleté au fromage de chèvre doré, salade de mâche, tomates confites, copeaux de parmesan et pignons"},
+  {"img": "tournedos", "alt": "Des médaillons de viande nappés de fromage fondu et de sauce, carottes, poireaux et champignon rôti"}
+ ],
+ "bloc2": {
+  "titre": "À la brasserie",
+  "texte": "Une salle lumineuse, des banquettes et une grande table d'hôtes en marbre, le bar et son ardoise. On vous accueille avec plaisir et convivialité. Wi-Fi gratuit, animaux bienvenus.",
+  "img": "salle",
+  "alt": "La salle de la brasserie, chaises en cuir marron, banquette, grande table en marbre et le bar au fond"
+ },
+ "horaires": {
+  "lundi": ["09:00-14:00"], "mardi": ["09:00-14:00"], "mercredi": ["09:00-14:00"], "jeudi": ["09:00-14:00"], "vendredi": ["09:00-14:00"],
+  "samedi": [], "dimanche": []
+ },
+ "polices": 1
+}
