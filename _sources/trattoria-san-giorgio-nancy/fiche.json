@@ -1,0 +1,52 @@
+{
+ "slug": "trattoria-san-giorgio-nancy",
+ "famille": "restaurant",
+ "nom": "Trattoria San Giorgio",
+ "activite": "Trattoria italienne : antipasti, pasta et pizza",
+ "description": "Trattoria San Giorgio, au 85 rue Saint-Georges à Nancy : antipasti, pâtes et pizzas cuites au four, plat du jour, sur place ou à emporter. Horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "85 rue Saint-Georges",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6923076,6.1868735",
+ "tel": "+33383474843",
+ "tel_affiche": "03 83 47 48 43",
+ "email": "trattoria.tsg@gmail.com",
+ "note": "4,6",
+ "avis": 710,
+ "couleurs": {"principale": "#22375a", "accent": "#e9dcc0"},
+ "hero": "pizza",
+ "hero_alt": "Une pizza blanche vue du dessus : saumon en dés au sésame, mozzarella, oignon rouge mariné, aneth, sur une ardoise ronde",
+ "hero_pos": "50% 50%",
+ "accroche": "Trattoria italienne à Nancy",
+ "titre_lignes": ["Trattoria", "San Giorgio"],
+ "slogan": "Antipasti, pasta et pizza, sur place ou à emporter, rue Saint-Georges.",
+ "offre_titre": "À la trattoria",
+ "offre_intro": "Ce qu'on trouve à l'ardoise, devant la porte et en salle.",
+ "offre": [
+  {"titre": "Pizza", "texte": "Cuites au four, sous les yeux de la salle.", "prix": ""},
+  {"titre": "Pasta", "texte": "Comme nos spaghetti di casa, tomates séchées et parmesan.", "prix": ""},
+  {"titre": "Antipasti", "texte": "Pour commencer, ou pour partager.", "prix": ""},
+  {"titre": "Le plat du jour", "texte": "À l'ardoise, le midi. Par exemple : polpette (veau, bœuf, porc).", "prix": ""},
+  {"titre": "À emporter", "texte": "Toute la carte se commande aussi à emporter.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Le plat du jour",
+  "texte": "Chaque midi, un plat à l'ardoise. Appelez-nous pour connaître celui du jour."
+ },
+ "photos": [
+  {"img": "four", "alt": "Le pizzaiolo enfourne une pizza à la pelle dans le grand four en inox"},
+  {"img": "pasta", "alt": "Des pâtes fraîches aux asperges vertes, tomates séchées, copeaux de parmesan et ciboulette, dans une assiette à fleurs bleues"},
+  {"img": "ardoise", "alt": "L'ardoise du plat du jour devant la salle aux arches bleues et aux colonnes dorées"}
+ ],
+ "bloc2": {
+  "titre": "La salle",
+  "texte": "Des arches bleues et des colonnes dorées, un comptoir en bois clair, des tables hautes près des fenêtres et le four au fond.",
+  "img": "salle",
+  "alt": "La salle : comptoir en bois clair, vitrine, tabourets en bois, arches bleues et colonnes dorées"
+ },
+ "horaires": {
+  "lundi": ["12:00-14:00", "19:00-22:00"], "mardi": ["12:00-14:00", "19:00-22:00"], "mercredi": ["12:00-14:00", "19:00-22:00"], "jeudi": ["12:00-14:00", "19:00-22:00"],
+  "vendredi": ["12:00-14:00", "19:00-22:30"], "samedi": ["12:00-14:00", "19:00-22:30"], "dimanche": []
+ },
+ "polices": 12
+}
