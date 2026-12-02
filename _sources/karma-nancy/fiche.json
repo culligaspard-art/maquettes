@@ -1,0 +1,53 @@
+{
+ "slug": "karma-nancy",
+ "famille": "restaurant",
+ "nom": "Restaurant Karma",
+ "activite": "Cuisine népalaise et tibétaine",
+ "description": "Restaurant Karma, cuisine népalaise et tibétaine au 53 rue de la Hache à Nancy, près de la place Stanislas : thali, momos, tingmo, currys, plats végétariens, véganes et viande halal. Sur place ou à emporter. Horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "53 rue de la Hache",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6878438,6.1826251",
+ "tel": "+33982551044",
+ "tel_affiche": "09 82 55 10 44",
+ "email": "karmamur@gmail.com",
+ "note": "4,9",
+ "avis": 659,
+ "couleurs": {"principale": "#7a2e22", "accent": "#efe3c8"},
+ "hero": "thali",
+ "hero_alt": "Un thali népalais sur un plateau en laiton : riz, dal, curry de viande, chou-fleur aux haricots verts, légumes sautés, pickles et papadum",
+ "hero_pos": "50% 45%",
+ "accroche": "Cuisine népalaise et tibétaine à Nancy",
+ "titre_lignes": ["Karma"],
+ "slogan": "Un voyage au cœur de l'Himalaya, entre traditions népalaises et saveurs tibétaines, au centre de Nancy.",
+ "offre_titre": "La carte",
+ "offre_intro": "Des spécialités traditionnelles de l'Himalaya, préparées avec des ingrédients choisis pour leur qualité et leur fraîcheur.",
+ "offre": [
+  {"titre": "Le thali", "texte": "Le plateau népalais : riz, dal, curry, légumes et pickles.", "prix": ""},
+  {"titre": "Les momos", "texte": "Les raviolis de l'Himalaya, à la vapeur.", "prix": ""},
+  {"titre": "Le tingmo", "texte": "Le pain vapeur tibétain, avec un sauté de viande et de poivrons, ou une soupe de nouilles.", "prix": ""},
+  {"titre": "Les currys et les plats mijotés", "texte": "Pour les amateurs de recettes épicées.", "prix": ""},
+  {"titre": "Végétarien, végan et halal", "texte": "Des plats végétariens et véganes, et une sélection de plats à base de viande halal.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "À emporter",
+  "texte": "Toutes nos spécialités se commandent aussi à emporter. Appelez-nous au 09 82 55 10 44."
+ },
+ "photos": [
+  {"img": "tingmo", "alt": "Trois tingmos, pains vapeur tibétains en spirale, un sauté de bœuf aux poivrons, deux sauces et une salade"},
+  {"img": "porc", "alt": "Des tranches de porc croustillantes aux épices, tomate, oignon rouge, ciboule et coriandre"},
+  {"img": "soupe", "alt": "Une soupe de nouilles au bœuf et aux champignons noirs, deux pains vapeur tingmo et une sauce, sur une assiette blanche"}
+ ],
+ "bloc2": {
+  "titre": "Rue de la Hache",
+  "texte": "À deux pas de la place Stanislas, une salle chaleureuse ornée de tentures et de tapis tigres tibétains, pour un moment de partage et d'évasion.",
+  "img": "salle",
+  "alt": "La salle aux nappes orangées et chaises brunes, des tentures tibétaines colorées, des tapis tigres et un bouddha au mur"
+ },
+ "horaires": {
+  "lundi": ["11:30-14:30", "18:30-22:30"], "mardi": ["11:30-14:30", "18:30-22:30"], "mercredi": ["11:30-14:30", "18:30-22:30"],
+  "jeudi": ["11:30-14:30", "18:30-22:30"], "vendredi": ["11:30-14:30", "18:30-22:30"], "samedi": ["11:30-14:30", "18:30-22:30"],
+  "dimanche": []
+ },
+ "polices": 5
+}
