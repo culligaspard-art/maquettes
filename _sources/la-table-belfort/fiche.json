@@ -1,0 +1,52 @@
+{
+ "slug": "la-table-belfort",
+ "famille": "restaurant",
+ "nom": "La Table",
+ "activite": "Restaurant brasserie, bistronomie",
+ "description": "La Table, restaurant brasserie au 16 rue Maurice et Louis de Broglie, au cœur du Techn'hom à Belfort : formule du jour, carte de produits faits maison, sandwichs et salades à emporter, et l'After Work du jeudi soir. Horaires et accès.",
+ "ville": "Belfort",
+ "adresse": "16 rue Maurice et Louis de Broglie",
+ "cp_ville": "90000 Belfort",
+ "maps_dest": "47.6456687,6.8433019",
+ "tel": "+33339034949",
+ "tel_affiche": "03 39 03 49 49",
+ "email": "latable.belfort@gmail.com",
+ "note": "4,2",
+ "avis": 83,
+ "couleurs": {"principale": "#c8202c", "accent": "#f2ece6"},
+ "hero": "salle",
+ "hero_alt": "La salle : bar en arc de cercle sous un plafond à lattes, murs rouges, niches éclairées, cuisine ouverte et chaises orange",
+ "hero_pos": "40% 55%",
+ "accroche": "Restaurant brasserie au Techn'hom, Belfort",
+ "titre_lignes": ["La Table"],
+ "slogan": "Des plats frais et de qualité, faits maison, au cœur du Techn'hom. Et dès les beaux jours, la terrasse.",
+ "offre_titre": "À La Table",
+ "offre_intro": "Le midi en semaine, sur place ou à emporter.",
+ "offre": [
+  {"titre": "La formule du jour", "texte": "Chaque midi, en semaine.", "prix": "dès 10,90 €"},
+  {"titre": "La carte", "texte": "Des produits faits maison, dont des spécialités végétariennes.", "prix": ""},
+  {"titre": "Sandwichs, salades et paninis", "texte": "Un large choix, sur place ou à emporter.", "prix": ""},
+  {"titre": "L'After Work du jeudi", "texte": "Dès 17 h : boissons, cocktails, planches du terroir et de la mer. De 17 h 30 à 18 h 30, les boissons sont à moitié prix.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Pour vos événements",
+  "texte": "Nous proposons aussi nos services pour vos événements privés. Appelez-nous au 03 39 03 49 49."
+ },
+ "photos": [
+  {"img": "canard", "alt": "Le chef nappe de sauce une cuisse de canard rôtie, servie avec une galette dorée et des haricots verts au lard"},
+  {"img": "salade", "alt": "Une entrée fraîche dans une assiette creuse : avocat garni de crevettes, radis, carottes, tomate cerise et concombre"},
+  {"img": "terrasse", "alt": "La terrasse en bois le long du bâtiment en briques, chaises rouges et noires, sous le soleil"}
+ ],
+ "bloc2": {
+  "titre": "La terrasse",
+  "texte": "Au plein centre du technopôle d'affaires Techn'hom, une terrasse en bois le long du bâtiment en briques, pour déjeuner dehors dès les beaux jours.",
+  "img": "terrasse",
+  "alt": "La terrasse en bois le long du bâtiment en briques"
+ },
+ "horaires": {
+  "lundi": ["11:45-14:30"], "mardi": ["11:45-14:30"], "mercredi": ["11:45-14:30"],
+  "jeudi": ["11:45-14:30", "17:00-22:00"], "vendredi": ["11:45-14:30"],
+  "samedi": [], "dimanche": []
+ },
+ "polices": 13
+}
