@@ -1,0 +1,53 @@
+{
+ "slug": "le-pichet-les-ayvelles",
+ "famille": "restaurant",
+ "nom": "Le Pichet",
+ "activite": "Restaurant traditionnel, produits locaux",
+ "description": "Le Pichet, restaurant traditionnel au 33 rue de Sedan aux Ayvelles, près de Charleville-Mézières : cuisine maison aux produits locaux, viande de la ferme voisine, fromage ardennais, bières artisanales et vins de petits vignerons. Horaires et accès.",
+ "ville": "Les Ayvelles",
+ "adresse": "33 rue de Sedan",
+ "cp_ville": "08000 Les Ayvelles",
+ "maps_dest": "49.7232272,4.7561706",
+ "tel": "+33324570758",
+ "tel_affiche": "03 24 57 07 58",
+ "email": "lepichet.lesayvelles@gmail.com",
+ "note": "4,6",
+ "avis": 428,
+ "couleurs": {"principale": "#2f4a5e", "accent": "#efe4cf"},
+ "hero": "salle",
+ "hero_alt": "La salle aux murs de pierre et aux poutres, cheminée blanche, chaises de velours bleu, rouge et ocre, et petites lampes sur les tables",
+ "hero_pos": "50% 45%",
+ "accroche": "Restaurant traditionnel aux Ayvelles",
+ "titre_lignes": ["Le Pichet"],
+ "slogan": "Des produits locaux soigneusement choisis, une cuisine traditionnelle aux saveurs un tantinet créatives, et une atmosphère chaleureuse, en salle comme en terrasse.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Une cuisine maison élaborée avec des produits locaux : viande de la ferme et pain du boulanger voisins, fromage ardennais.",
+ "offre": [
+  {"titre": "Joue de porc à la bière trappiste d'Orval", "texte": "Écrasé de pommes de terre, carottes glacées.", "prix": ""},
+  {"titre": "Les planches", "texte": "Charcuterie et fromages, 100 % locaux.", "prix": ""},
+  {"titre": "Les plats du moment", "texte": "Une inspiration plus ou moins classique, des cuissons et des dressages soignés.", "prix": ""},
+  {"titre": "Les bières", "texte": "Une belle sélection de bières artisanales locales.", "prix": ""},
+  {"titre": "Les vins", "texte": "Des vins de petits vignerons, et de grands classiques.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Privatisation",
+  "texte": "Le Pichet se privatise pour vos événements et vos repas d'affaires. Appelez-nous pour en parler."
+ },
+ "photos": [
+  {"img": "arche", "alt": "Une arche en pierre ouvre sur une petite salle : cheminée, mur de briques et de pierre, table pour deux et fauteuils de velours vert"},
+  {"img": "facade", "alt": "La façade : maison en pierre jaune aux volets bleus, l'enseigne Le Pichet et la véranda du restaurant traditionnel"}
+ ],
+ "bloc2": {
+  "titre": "Une histoire de famille",
+  "texte": "Après des études en hôtellerie-restauration, Jimmy est passé en cuisine ; sa maman, Carine, accueille en salle. Un lieu plein de cachet, entre pierres et bois d'époque et décoration moderne épurée.",
+  "img": "arche",
+  "alt": "L'arche en pierre et la petite salle à la cheminée"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": ["10:00-14:00", "19:00-22:00"], "mercredi": ["10:00-14:00", "19:00-22:00"], "jeudi": ["10:00-14:00", "19:00-22:00"],
+  "vendredi": ["10:00-14:00", "19:00-22:00"], "samedi": ["10:00-14:00", "19:00-22:00"],
+  "dimanche": ["10:00-14:00"]
+ },
+ "polices": 7
+}
