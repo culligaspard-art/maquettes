@@ -1,0 +1,123 @@
+{
+ "slug": "lart-de-vivre-ventron",
+ "famille": "restaurant",
+ "nom": "L'Art de vivre",
+ "activite": "Restaurant de cuisine vosgienne et française",
+ "description": "L'Art de vivre, restaurant au 9 route de Remiremont à Ventron, au cœur des Vosges : salade vosgienne, munstiflette, haché vosgien, pinsa, fondues et entrecôte maturée, dans une ambiance familiale. Cave à vins, salon, traiteur et réceptions. Carte avec prix, horaires et accès.",
+ "ville": "Ventron",
+ "adresse": "9 route de Remiremont",
+ "cp_ville": "88310 Ventron",
+ "maps_dest": "47.9409294,6.8682641",
+ "tel": "+33329241863",
+ "tel_affiche": "03 29 24 18 63",
+ "email": "lartdevivre88310@gmail.com",
+ "note": "4,6",
+ "avis": 411,
+ "couleurs": {
+  "principale": "#1e6b70",
+  "accent": "#f2e2c4"
+ },
+ "hero": "salle",
+ "hero_alt": "La grande salle sous les poutres peintes bleu canard, tables dressées de sets gris, fauteuils en cuir, fleurs rouges et tableaux colorés",
+ "hero_pos": "50% 40%",
+ "accroche": "Restaurant au cœur des Vosges, à Ventron",
+ "titre_lignes": [
+  "L'Art",
+  "de vivre"
+ ],
+ "slogan": "Au cœur des Vosges, L'Art de vivre vous accueille avec grand plaisir dans une ambiance familiale et conviviale.",
+ "offre_titre": "La carte",
+ "offre_intro": "Un extrait de notre carte, avec les prix. Le menu du jour, le midi en semaine.",
+ "offre": [
+  {
+   "titre": "Menu du jour",
+   "texte": "Le midi, du lundi au vendredi.",
+   "prix": "15,50 €"
+  },
+  {
+   "titre": "Salade vosgienne",
+   "texte": "Salade verte, pommes de terre grenailles, tomates, croûtons, lard, crème fraîche, œuf poché, tomme. Grande ou petite.",
+   "prix": "16 € / 12 €"
+  },
+  {
+   "titre": "Charcuteries et fromages",
+   "texte": "À partager pour l'apéritif, ou en entrée.",
+   "prix": "10 €"
+  },
+  {
+   "titre": "Munstiflette",
+   "texte": "Pommes de terre, lardons, munster, salade verte. Possibilité végétarienne.",
+   "prix": "18 €"
+  },
+  {
+   "titre": "Haché gourmand vosgien",
+   "texte": "Steak haché, lard, pommes de terre, munster, œuf poché.",
+   "prix": "18 €"
+  },
+  {
+   "titre": "Poêlée de spätzle",
+   "texte": "Lard, munster, salade verte. Possibilité végétarienne.",
+   "prix": "16 €"
+  },
+  {
+   "titre": "Linguine carbonara",
+   "texte": "",
+   "prix": "15 €"
+  },
+  {
+   "titre": "Entrecôte de bœuf maturée, 320 g",
+   "texte": "Frites maison et salade verte, sauce au choix.",
+   "prix": "28 €"
+  }
+ ],
+ "encart": {
+  "titre": "Notre cave",
+  "texte": "Choisissez vous-même votre bouteille de vin dans notre cave. N'hésitez pas si vous avez besoin de conseils."
+ },
+ "photos": [
+  {
+   "img": "cave",
+   "alt": "La cave à vins : casiers en bois clair, un tonneau habillé de lierre et une rangée de bouteilles en grès"
+  },
+  {
+   "img": "salon",
+   "alt": "Le salon : canapés Chesterfield en cuir, coussins jaunes et rouges, table basse fleurie et guirlandes lumineuses"
+  },
+  {
+   "img": "tableau",
+   "alt": "Une table pour deux sous un grand tableau aux couleurs vives, devant un mur en lambris de bois clair"
+  }
+ ],
+ "bloc2": {
+  "titre": "Un cadre chaleureux",
+  "texte": "Une grande salle sous les poutres bleues, un salon pour l'apéritif, et la cave. Parking, accès pour les personnes à mobilité réduite, service traiteur, événements privés et réceptions de mariage. Les animaux sont bienvenus.",
+  "img": "salle2",
+  "alt": "La salle et le bar en bois clair, poutres bleu canard, rideaux rouges et coquelicots sur les tables"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-13:45"
+  ],
+  "mardi": [
+   "12:00-13:45"
+  ],
+  "mercredi": [
+   "12:00-13:45"
+  ],
+  "jeudi": [
+   "12:00-13:45"
+  ],
+  "vendredi": [
+   "12:00-13:45",
+   "19:00-20:45"
+  ],
+  "samedi": [
+   "12:00-13:45",
+   "19:00-20:45"
+  ],
+  "dimanche": [
+   "12:00-13:45"
+  ]
+ },
+ "polices": 9
+}
