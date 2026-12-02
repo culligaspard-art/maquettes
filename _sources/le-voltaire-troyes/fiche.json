@@ -1,0 +1,52 @@
+{
+ "slug": "le-voltaire-troyes",
+ "famille": "restaurant",
+ "nom": "Le Voltaire",
+ "activite": "Bar-brasserie, cuisine traditionnelle",
+ "description": "Le Voltaire, bar-brasserie au 1 rue Chalmel à Troyes : une restauration traditionnelle avec des produits frais, une cour intérieure privée, la vente à emporter et des repas privés sur demande. Horaires et accès.",
+ "ville": "Troyes",
+ "adresse": "1 rue Chalmel",
+ "cp_ville": "10000 Troyes",
+ "maps_dest": "48.2949762,4.064349",
+ "tel": "+33325750361",
+ "tel_affiche": "03 25 75 03 61",
+ "email": "levoltaire.troyes@gmail.com",
+ "note": "4,5",
+ "avis": 139,
+ "couleurs": {"principale": "#1f3346", "accent": "#efe6d6"},
+ "hero": "plat",
+ "hero_alt": "Une assiette de sauté de veau aux champignons, carottes et panais, posée sur une table en bois où est peint « le Voltaire »",
+ "hero_pos": "50% 40%",
+ "accroche": "Bar-brasserie à Troyes",
+ "titre_lignes": ["Le Voltaire"],
+ "slogan": "Une restauration traditionnelle avec des produits frais, et une cour intérieure privée pour passer un bon moment entre amis.",
+ "offre_titre": "À la brasserie",
+ "offre_intro": "Une cuisine traditionnelle, faite avec des produits frais, le midi en semaine.",
+ "offre": [
+  {"titre": "Le plat du jour", "texte": "Une cuisine de brasserie traditionnelle, avec des produits frais.", "prix": ""},
+  {"titre": "Les salades", "texte": "Comme notre salade de courgettes en rubans, feta, tomates et pommes.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Tarte Tatin, cannelés et douceurs du moment.", "prix": ""},
+  {"titre": "Le bar", "texte": "Dès 8 h 30, pour un café, ou un verre dans la cour.", "prix": ""},
+  {"titre": "À emporter", "texte": "Nos plats se commandent aussi à emporter. Titres-restaurant acceptés.", "prix": ""}
+ ],
+ "encart": {
+  "titre": "Repas privés",
+  "texte": "Sur demande, nous organisons vos repas privés. Appelez-nous pour en parler."
+ },
+ "photos": [
+  {"img": "tatin", "alt": "Une grande tarte Tatin aux pommes caramélisées, sortie du moule"},
+  {"img": "caneles", "alt": "Un plateau de cannelés dorés sur la table en bois peinte « le Voltaire »"},
+  {"img": "salade", "alt": "Une salade de courgettes en rubans, dés de feta et de pomme, tomates cerises et salade, sur la table « le Voltaire »"}
+ ],
+ "bloc2": {
+  "titre": "La cour intérieure",
+  "texte": "Raphaël a repris les rênes de ce bar-brasserie troyen pour continuer d'écrire son histoire. Derrière la salle, une cour privée sous la vigne et les roses, avec ses banquettes, pour les beaux jours.",
+  "img": "cour",
+  "alt": "La cour intérieure : auvent blanc, banquettes bleues sur palettes, tables en terrasse, rosier grimpant et vigne"
+ },
+ "horaires": {
+  "lundi": ["08:30-14:30"], "mardi": ["08:30-14:30"], "mercredi": ["08:30-14:30"], "jeudi": ["08:30-14:30"], "vendredi": ["08:30-14:30"],
+  "samedi": [], "dimanche": []
+ },
+ "polices": 11
+}

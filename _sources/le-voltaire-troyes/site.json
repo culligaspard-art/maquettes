@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "shippori-mincho",
+   "weight": 600
+  },
+  {
+   "key": "texte",
+   "family": "albert-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "08:30-14:30"
+  ],
+  "mardi": [
+   "08:30-14:30"
+  ],
+  "mercredi": [
+   "08:30-14:30"
+  ],
+  "jeudi": [
+   "08:30-14:30"
+  ],
+  "vendredi": [
+   "08:30-14:30"
+  ],
+  "samedi": [],
+  "dimanche": []
+ }
+}
