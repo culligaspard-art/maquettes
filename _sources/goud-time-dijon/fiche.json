@@ -1,0 +1,108 @@
+{
+ "slug": "goud-time-dijon",
+ "famille": "restaurant",
+ "nom": "Goû'd Time",
+ "activite": "Bar à couscous, cuisine marocaine et méditerranéenne",
+ "description": "Goû'd Time, bar à couscous et cuisine traditionnelle marocaine au 18 boulevard de Verdun à Dijon, quartier de l'Auditorium : couscous, tajines, pastilla, bricks, soupe et msemen. Terrasse, à emporter, livraison. Horaires et réservation.",
+ "ville": "Dijon",
+ "adresse": "18 boulevard de Verdun",
+ "cp_ville": "21000 Dijon",
+ "maps_dest": "47.3280856,5.053483",
+ "tel": "+33613834897",
+ "tel_affiche": "06 13 83 48 97",
+ "email": "goudtime21@gmail.com",
+ "note": "4,7",
+ "avis": 80,
+ "couleurs": {
+  "principale": "#1e5a73",
+  "accent": "#f0c033"
+ },
+ "hero": "couscous",
+ "hero_alt": "Un couscous en dôme, au poulet, aux pois chiches, à la courge, aux carottes, aux courgettes et aux navets, sur un plat bleu, posé sur une table en mosaïque",
+ "hero_pos": "50% 52%",
+ "accroche": "Bar à couscous dans le quartier de l'Auditorium, à Dijon",
+ "titre_lignes": [
+  "Goû'd",
+  "Time"
+ ],
+ "slogan": "Un voyage gustatif vers le Maroc, entre mosaïques, tajines et services à thé, dans la plus pure tradition méditerranéenne.",
+ "offre_titre": "À la carte",
+ "offre_intro": "La cuisine traditionnelle marocaine, sur place ou à emporter.",
+ "offre": [
+  {
+   "titre": "Les couscous",
+   "texte": "Légumes, pois chiches, poulet, merguez ou boulettes, avec leur bouillon à part. Une formule existe pour les groupes.",
+   "prix": ""
+  },
+  {
+   "titre": "Les tajines",
+   "texte": "Comme ce tajine aux pruneaux et au sésame, ou le poisson aux olives et au citron.",
+   "prix": ""
+  },
+  {
+   "titre": "Pastilla, bricks et msemen",
+   "texte": "",
+   "prix": ""
+  },
+  {
+   "titre": "La soupe et les douceurs",
+   "texte": "La soupe, et pour finir un gâteau aux amandes et quelques quartiers d'orange.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Sur place ou chez vous",
+  "texte": "En salle, en terrasse, à emporter ou en livraison. Nous accueillons aussi vos événements privés."
+ },
+ "photos": [
+  {
+   "img": "tajine",
+   "alt": "Un tajine de viande aux pruneaux, aux abricots et au sésame, dans son plat en terre"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture « Goû'd Time, bar à couscous, cuisine méditerranéenne », et sa terrasse aux tables et chaises jaunes sur le trottoir"
+  },
+  {
+   "img": "assiette",
+   "alt": "Une assiette de couscous au poulet, à la merguez et aux boulettes, avec son bouillon, sur une table en mosaïque"
+  },
+  {
+   "img": "poisson",
+   "alt": "Un tajine de poisson aux olives, aux tomates et aux pommes de terre, avec une rondelle de citron"
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "11:30-14:00",
+   "18:30-22:00"
+  ],
+  "mardi": [
+   "11:30-14:00",
+   "18:30-22:00"
+  ],
+  "mercredi": [
+   "11:30-14:00",
+   "18:30-22:00"
+  ],
+  "jeudi": [
+   "11:30-14:00",
+   "18:30-22:00"
+  ],
+  "vendredi": [
+   "18:30-22:00"
+  ],
+  "samedi": [
+   "11:30-14:00",
+   "18:30-22:30"
+  ],
+  "dimanche": []
+ },
+ "polices": 9,
+ "bloc2": {
+  "titre": "Boulevard de Verdun",
+  "texte": "Face à l'Opéra de Dijon, une salle aux tables en mosaïque, et une terrasse aux chaises jaunes sur le boulevard. Accessible aux personnes à mobilité réduite.",
+  "img": "facade",
+  "alt": "La devanture « Goû'd Time, bar à couscous, cuisine méditerranéenne », et sa terrasse aux tables et chaises jaunes sur le trottoir"
+ }
+}
