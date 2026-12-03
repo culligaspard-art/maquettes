@@ -1,0 +1,102 @@
+{
+ "slug": "cafe-canard-lyon",
+ "famille": "restaurant",
+ "nom": "Café Canard",
+ "activite": "Restaurant, cuisine faite maison et bar",
+ "description": "Café Canard, restaurant au 288 rue Vendôme à Lyon (3e) : cuisine française faite maison, assiettes de saison, fromages, tapas, vins et cocktails. Déjeuner du jeudi au dimanche, soirée du mardi au samedi. Horaires et réservation.",
+ "ville": "Lyon",
+ "adresse": "288 rue Vendôme",
+ "cp_ville": "69003 Lyon",
+ "maps_dest": "45.7544616,4.8476579",
+ "tel": "+33472317439",
+ "tel_affiche": "04 72 31 74 39",
+ "email": "cafecanardlyon@gmail.com",
+ "note": "4,7",
+ "avis": 59,
+ "couleurs": {
+  "principale": "#24395a",
+  "accent": "#e8662d"
+ },
+ "hero": "haricots",
+ "hero_alt": "Des haricots verts aux cerises et aux fraises, des fleurs de capucine orange et jaunes, dans une assiette bleue",
+ "hero_pos": "40% 45%",
+ "accroche": "Restaurant et bar dans le 3e, à Lyon",
+ "titre_lignes": [
+  "Café",
+  "Canard"
+ ],
+ "slogan": "Une cuisine française faite maison, au fil des saisons, et de quoi trinquer : nos vins, nos cocktails et nos tapas.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Des assiettes qui changent avec le marché.",
+ "offre": [
+  {
+   "titre": "La cuisine maison",
+   "texte": "Des plats français riches en traditions, et quelques assiettes plus voyageuses.",
+   "prix": ""
+  },
+  {
+   "titre": "Les fromages et les tapas",
+   "texte": "À partager autour d'un verre.",
+   "prix": ""
+  },
+  {
+   "titre": "Le vin et les cocktails",
+   "texte": "Notre bon vin et nos cocktails fruités.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Pour finir le repas, ou le temps d'une pause.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Midi et soir",
+  "texte": "Le déjeuner du jeudi au dimanche, la soirée du mardi au samedi, jusqu'à une heure du matin."
+ },
+ "photos": [
+  {
+   "img": "calamars",
+   "alt": "Des calamars panés sur un coulis de betterave, des points de sauce orangée, des noisettes et des pousses de cerfeuil"
+  },
+  {
+   "img": "tartare",
+   "alt": "Un tartare surmonté d'une paille de pommes de terre frites et de roquette, dans une assiette blanche au liseré doré"
+  },
+  {
+   "img": "cepes",
+   "alt": "Des cèpes fraîchement cueillis, encore terreux, sur un plan de travail"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "18:00-01:00"
+  ],
+  "mercredi": [
+   "18:00-01:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "18:00-01:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "18:00-00:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "18:00-01:00"
+  ],
+  "dimanche": [
+   "12:00-14:00"
+  ]
+ },
+ "polices": 4,
+ "bloc2": {
+  "titre": "Rue Vendôme",
+  "texte": "Dans le 3e arrondissement, une salle climatisée et accessible aux personnes à mobilité réduite, le Wi-Fi gratuit. On y vient déjeuner, ou passer la soirée.",
+  "img": "cepes",
+  "alt": "Des cèpes fraîchement cueillis, encore terreux, sur un plan de travail"
+ }
+}
