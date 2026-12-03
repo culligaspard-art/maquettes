@@ -1,0 +1,104 @@
+{
+ "slug": "triptik-nancy",
+ "famille": "restaurant",
+ "nom": "Triptik",
+ "activite": "Restaurant et bar à cocktails",
+ "description": "Triptik, restaurant et bar à cocktails au 2 rue des Carmes à Nancy : pièces de viande d'exception, ardoise du midi, carte du soir et cocktails, dans deux espaces décorés et un bar à l'ambiance new-yorkaise. Horaires et réservation.",
+ "ville": "Nancy",
+ "adresse": "2 rue des Carmes",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6922096,6.1798297",
+ "tel": "+33608022753",
+ "tel_affiche": "06 08 02 27 53",
+ "email": "triptiknancy3@gmail.com",
+ "note": "4,5",
+ "avis": 303,
+ "couleurs": {
+  "principale": "#1c2a3a",
+  "accent": "#c8893c"
+ },
+ "hero": "cote",
+ "hero_alt": "Une côte de bœuf grillée, tranchée sur son os, dans un plat noir",
+ "hero_pos": "55% 55%",
+ "accroche": "Restaurant et bar, rue des Carmes à Nancy",
+ "titre_lignes": [
+  "Triptik"
+ ],
+ "slogan": "Des pièces de viande d'exception, une cuisine de saison et un bar à cocktails, dans une ambiance festive.",
+ "offre_titre": "À la carte",
+ "offre_intro": "L'ardoise du midi, la carte du soir et nos cocktails.",
+ "offre": [
+  {
+   "titre": "Les viandes",
+   "texte": "Des pièces d'exception, comme cette côte de bœuf grillée et tranchée.",
+   "prix": ""
+  },
+  {
+   "titre": "Les entrées",
+   "texte": "Comme la burrata aux tomates anciennes et au bœuf séché, ou le saumon mariné à la betterave.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Comme ce gâteau aux fruits rouges et sa crème au citron vert.",
+   "prix": ""
+  },
+  {
+   "titre": "Les cocktails",
+   "texte": "Vos classiques préférés, ou de nouvelles découvertes au bar.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Midi et soir",
+  "texte": "L'ardoise du midi du mardi au vendredi, et le soir du mardi au samedi, jusqu'à minuit ou 1 h 30 en fin de semaine."
+ },
+ "photos": [
+  {
+   "img": "burrata",
+   "alt": "Une burrata posée sur des tranches de tomates anciennes, avec des roses de bœuf séché, des oignons rouges et des oignons frits"
+  },
+  {
+   "img": "gravlax",
+   "alt": "Du saumon mariné à la betterave, des radis, de la betterave jaune et de la roquette, dans une assiette bleu-vert"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un gâteau aux fruits rouges, framboises, mûres et fraises, sur des volutes de crème, avec des zestes de citron vert"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux tables en bois clair, aux chaises de velours gris et aux banquettes orangées, devant de grandes vitrines"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "18:00-00:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "18:00-00:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "18:00-01:30"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "18:00-01:30"
+  ],
+  "samedi": [
+   "18:00-01:30"
+  ],
+  "dimanche": []
+ },
+ "polices": 16,
+ "bloc2": {
+  "titre": "Rue des Carmes",
+  "texte": "Deux espaces joliment décorés pour le repas, et un bar à l'ambiance chaleureuse et new-yorkaise, pour un cocktail avant ou après le dîner.",
+  "img": "salle",
+  "alt": "La salle aux tables en bois clair, aux chaises de velours gris et aux banquettes orangées, devant de grandes vitrines"
+ }
+}
