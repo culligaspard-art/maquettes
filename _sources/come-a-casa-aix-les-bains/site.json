@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "young-serif",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "karla",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "19:00-00:00"
+  ],
+  "jeudi": [
+   "19:00-00:00"
+  ],
+  "vendredi": [
+   "19:00-00:00"
+  ],
+  "samedi": [
+   "19:00-00:00"
+  ],
+  "dimanche": [
+   "19:00-00:00"
+  ]
+ }
+}

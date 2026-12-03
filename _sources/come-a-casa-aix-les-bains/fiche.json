@@ -1,0 +1,101 @@
+{
+ "slug": "come-a-casa-aix-les-bains",
+ "famille": "restaurant",
+ "nom": "Come a Casa",
+ "activite": "Burger bar et pizzeria",
+ "description": "Come a Casa, burger bar et pizzeria au 27 avenue Charles de Gaulle à Aix-les-Bains : burgers, pizzas, salades et desserts faits maison. Du mercredi au dimanche, de 19 h à minuit. Terrasse, à emporter, livraison.",
+ "ville": "Aix-les-Bains",
+ "adresse": "27 avenue Charles de Gaulle",
+ "cp_ville": "73100 Aix-les-Bains",
+ "maps_dest": "45.6879496,5.9109474",
+ "tel": "+33479348245",
+ "tel_affiche": "04 79 34 82 45",
+ "email": "comeacasa20@gmail.com",
+ "note": "4,4",
+ "avis": 650,
+ "couleurs": {
+  "principale": "#26394a",
+  "accent": "#e0a84a"
+ },
+ "hero": "burger",
+ "hero_alt": "Un burger au pain brioché au sésame, au cheddar, à la tomate et à la salade, avec ses frites maison et une salade au vinaigre balsamique",
+ "hero_pos": "55% 45%",
+ "accroche": "Burger bar et pizzeria, avenue Charles de Gaulle",
+ "titre_lignes": [
+  "Come",
+  "a Casa"
+ ],
+ "slogan": "Des burgers, des pizzas et de quoi trinquer, le soir, comme à la maison.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Le soir, du mercredi au dimanche.",
+ "offre": [
+  {
+   "titre": "Les burgers",
+   "texte": "Pain brioché au sésame, cheddar, tomate et salade, avec leurs frites maison.",
+   "prix": ""
+  },
+  {
+   "titre": "Les pizzas",
+   "texte": "Une pâte dorée, comme celle-ci à la viande, aux oignons et à l'œuf.",
+   "prix": ""
+  },
+  {
+   "titre": "Les salades",
+   "texte": "Comme la salade César, ou celle à la burrata et au jambon cru.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Comme la tarte au citron revisitée : biscuit au beurre, mousse citron et meringue.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Sur place ou chez vous",
+  "texte": "En salle, en terrasse, à emporter ou en livraison. Nous accueillons aussi vos événements privés, et vos animaux sont les bienvenus."
+ },
+ "photos": [
+  {
+   "img": "burrata",
+   "alt": "Une pizza allongée sur une planche en bois, garnie de viande séchée, de tomates cerises, de roquette, de copeaux de parmesan et d'une burrata"
+  },
+  {
+   "img": "pizza",
+   "alt": "Une pizza à la sauce tomate, à la viande hachée, aux oignons et à l'œuf, sur un plateau blanc"
+  },
+  {
+   "img": "salade",
+   "alt": "Une salade composée avec une burrata, du jambon cru, des oignons rouges, du concombre et un filet de balsamique"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade le soir, sous l'enseigne lumineuse « Pizzeria », avec les panneaux « Burger Bar Come a Casa » et la salle éclairée"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "19:00-00:00"
+  ],
+  "jeudi": [
+   "19:00-00:00"
+  ],
+  "vendredi": [
+   "19:00-00:00"
+  ],
+  "samedi": [
+   "19:00-00:00"
+  ],
+  "dimanche": [
+   "19:00-00:00"
+  ]
+ },
+ "polices": 1,
+ "bloc2": {
+  "titre": "Avenue Charles de Gaulle",
+  "texte": "Une salle claire, une terrasse sur l'avenue, la climatisation et un accès pour les personnes à mobilité réduite.",
+  "img": "facade",
+  "alt": "La façade le soir, sous l'enseigne lumineuse « Pizzeria », avec les panneaux « Burger Bar Come a Casa » et la salle éclairée"
+ }
+}
