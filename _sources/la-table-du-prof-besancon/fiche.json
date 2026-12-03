@@ -1,0 +1,110 @@
+{
+ "slug": "la-table-du-prof-besancon",
+ "famille": "restaurant",
+ "nom": "La Table du Prof",
+ "activite": "Restaurant-grill, cuisine traditionnelle",
+ "description": "La Table du Prof, restaurant-grill au 34 rue de la Madeleine à Besançon : cuisine traditionnelle faite maison, burgers, gratins, salades. Midi en semaine et tous les soirs, sur place ou à emporter. Horaires et réservation.",
+ "ville": "Besançon",
+ "adresse": "34 rue de la Madeleine",
+ "cp_ville": "25000 Besançon",
+ "maps_dest": "47.2410062,6.0180396",
+ "tel": "+33369316339",
+ "tel_affiche": "03 69 31 63 39",
+ "email": "latableduprofbykdd@gmail.com",
+ "note": "4,5",
+ "avis": 375,
+ "couleurs": {
+  "principale": "#2a2624",
+  "accent": "#c49a45"
+ },
+ "hero": "burger",
+ "hero_alt": "Un burger au pain brioché aux graines, piqué d'un petit drapeau français, avec sa salade tomate concombre et trois ramequins de sauce, sur une nappe noire aux feuilles de ginkgo dorées",
+ "hero_pos": "60% 40%",
+ "accroche": "Restaurant-grill dans le quartier Battant, à Besançon",
+ "titre_lignes": [
+  "La Table",
+  "du Prof"
+ ],
+ "slogan": "Une cuisine traditionnelle faite maison, des burgers et des gratins, à déguster sur place ou à emporter.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Des assiettes généreuses, dressées avec soin.",
+ "offre": [
+  {
+   "titre": "Les burgers",
+   "texte": "Pain brioché aux graines, salade, tomate et concombre, et les sauces à côté.",
+   "prix": ""
+  },
+  {
+   "titre": "Les gratins",
+   "texte": "Comme ce gratin au saumon, servi avec ses légumes croquants.",
+   "prix": ""
+  },
+  {
+   "titre": "Les roulés et les tartines",
+   "texte": "Dorés au four, avec leur salade de saison.",
+   "prix": ""
+  },
+  {
+   "titre": "Les salades",
+   "texte": "Jeunes pousses, tomate et concombre, et quelques pétales de rose.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Tous les soirs",
+  "texte": "Le midi du lundi au vendredi, et tous les soirs de la semaine jusqu'à 23 h. Nos plats se commandent aussi à emporter."
+ },
+ "photos": [
+  {
+   "img": "gratin",
+   "alt": "Un gratin de pommes de terre au saumon dans un plat blanc, des bâtonnets de légumes et deux traits de sauce rouge"
+  },
+  {
+   "img": "wraps",
+   "alt": "Des roulés dorés au four, des tartines de fromage fondu et des salades, alignés sur le passe"
+  },
+  {
+   "img": "salades",
+   "alt": "Trois assiettes de jeunes pousses, de concombre et de tomate, décorées de pétales de rose et de points de sauce"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux murs de pierre et aux poutres sombres, avec des guirlandes lumineuses, des boules à facettes et des tables noires dressées de sets rouges"
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "mardi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "mercredi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "jeudi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "vendredi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "samedi": [
+   "18:00-23:00"
+  ],
+  "dimanche": [
+   "18:00-23:00"
+  ]
+ },
+ "polices": 13,
+ "bloc2": {
+  "titre": "Rue de la Madeleine",
+  "texte": "Des murs de pierre, des poutres, des guirlandes lumineuses et des boules à facettes : une salle chaleureuse, climatisée, où l'on vient en famille, entre collègues ou entre amis.",
+  "img": "salle",
+  "alt": "La salle aux murs de pierre et aux poutres sombres, avec des guirlandes lumineuses, des boules à facettes et des tables noires dressées de sets rouges"
+ }
+}
