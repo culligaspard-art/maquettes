@@ -1,0 +1,44 @@
+{
+ "slug": "la-matelote-belleville",
+ "famille": "restaurant",
+ "nom": "La Matelote",
+ "activite": "Restaurant traditionnel, grenouilles et spécialités du Beaujolais",
+ "description": "La Matelote, restaurant au 6 avenue du Port à Belleville-en-Beaujolais, en bord de Saône : grenouilles, andouillette de chez Braillon, ris de veau, tête de veau le vendredi midi et menu grenouilles à volonté le vendredi soir. Groupes et réceptions. Horaires et accès.",
+ "ville": "Belleville-en-Beaujolais",
+ "adresse": "6 avenue du Port",
+ "cp_ville": "69220 Belleville-en-Beaujolais",
+ "maps_dest": "46.103405,4.760294",
+ "tel": "+33474663729",
+ "tel_affiche": "04 74 66 37 29",
+ "email": "restaurantlamatelote69@gmail.com",
+ "note": "4,6",
+ "avis": 1248,
+ "couleurs": {"principale": "#1d2a3a", "accent": "#d6336c"},
+ "hero": "dorade",
+ "hero_alt": "Un filet de dorade à la peau dorée sur une purée de carotte, une sauce brune, des légumes en julienne et une tomate cerise, dans une assiette grise",
+ "hero_pos": "40% 45%",
+ "accroche": "Restaurant au bord de la Saône, à Belleville-en-Beaujolais",
+ "titre_lignes": ["La Matelote"],
+ "slogan": "Une cuisine traditionnelle et gourmande, de la grenouille à l'entrecôte : les spécialités du Beaujolais et des bords de Saône.",
+ "offre_titre": "À notre table",
+ "offre_intro": "Nous vous accueillons du lundi au samedi à midi, et le vendredi et le samedi soir.",
+ "offre": [
+  {"titre": "Les grenouilles à volonté", "texte": "Le vendredi soir : entrée du jour, grenouilles à volonté et gratin dauphinois, dessert.", "prix": "40 € par personne"},
+  {"titre": "La tête de veau", "texte": "Le vendredi midi, la traditionnelle tête de veau.", "prix": ""},
+  {"titre": "Les spécialités", "texte": "L'andouillette de chez Braillon, les ris de veau, l'entrecôte.", "prix": ""},
+  {"titre": "Le mâchon et les formules", "texte": "Le casse-croûte et les mâchons, puis nos formules du midi.", "prix": ""}
+ ],
+ "encart": {"titre": "Groupes et réceptions", "texte": "Repas d'affaires, réunions de famille, groupes à partir de 20 personnes. Le restaurant se privatise le soir pour un mariage ou un cocktail d'entreprise."},
+ "photos": [
+  {"img": "bisque", "alt": "Des crevettes sautées dans une soupe orangée, une tuile noire, des pousses et une pensée violette, dans une assiette creuse noire"},
+  {"img": "salade", "alt": "Une salade de crevettes et de pommes de terre sautées, une tranche de betterave, un quartier de citron et une tuile noire"},
+  {"img": "foiegras", "alt": "Une tranche de foie gras, des toasts dorés, un chutney orange, des tomates cerises et un ruban de carotte sur une assiette noire"},
+  {"img": "terrasse", "alt": "La terrasse couverte vue à travers des lauriers-roses en fleurs, une table dressée et des chaises noires"}
+ ],
+ "bloc2": {"titre": "Au bord de la Saône", "texte": "Nous sommes à cinq minutes de la sortie d'autoroute de Belleville-en-Beaujolais, au carrefour de la Bresse, du Beaujolais, de Lyon et de Mâcon. La famille Ravier et toute son équipe vous accueillent.", "img": "pergola", "alt": "La terrasse sous sa pergola en bois, les tables dressées derrière les plantes vertes"},
+ "horaires": {
+  "lundi": ["09:00-15:00"], "mardi": ["09:00-15:00"], "mercredi": ["09:00-15:00"], "jeudi": ["09:00-15:00"],
+  "vendredi": ["09:00-15:00", "19:00-23:00"], "samedi": ["09:00-15:00", "19:00-23:00"], "dimanche": []
+ },
+ "polices": 1
+}
