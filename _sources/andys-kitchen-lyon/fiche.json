@@ -1,0 +1,101 @@
+{
+ "slug": "andys-kitchen-lyon",
+ "famille": "restaurant",
+ "nom": "Andy's Kitchen",
+ "activite": "Cuisine végétarienne, bowls, bagels et jus",
+ "description": "Andy's Kitchen, cantine végétarienne au 130 cours Lafayette à Lyon (3e) : veggie bowls, bagels, soupe du jour, jus pressés et desserts faits maison, sur place ou à emporter. Du lundi au vendredi, 8h30-14h.",
+ "ville": "Lyon",
+ "adresse": "130 cours Lafayette",
+ "cp_ville": "69003 Lyon",
+ "maps_dest": "45.7635335,4.8527162",
+ "tel": "+33950490630",
+ "tel_affiche": "09 50 49 06 30",
+ "email": "andyskitchenlyon@gmail.com",
+ "note": "4,9",
+ "avis": 210,
+ "couleurs": {
+  "principale": "#1f5560",
+  "accent": "#e2a52f"
+ },
+ "hero": "bowl",
+ "hero_alt": "Un veggie bowl de légumes rôtis, chou-fleur, brocoli, poivron, carotte violette et pomme de terre, avec un houmous rose, du guacamole et des graines de sésame noir",
+ "hero_pos": "50% 50%",
+ "accroche": "Cantine végétarienne, cours Lafayette à Lyon",
+ "titre_lignes": [
+  "Andy's",
+  "Kitchen"
+ ],
+ "slogan": "Des veggie bowls, des bagels et des jus pressés, faits maison, pour un déjeuner sain et gourmand.",
+ "offre_titre": "Au menu",
+ "offre_intro": "Une ardoise courte, qui change avec les jours.",
+ "offre": [
+  {
+   "titre": "Les veggie bowls",
+   "texte": "Des légumes rôtis, un houmous, du guacamole et des graines.",
+   "prix": ""
+  },
+  {
+   "titre": "Les bagels",
+   "texte": "Garnis de crudités et de pousses, avec leur cornichon.",
+   "prix": ""
+  },
+  {
+   "titre": "La soupe du jour",
+   "texte": "Servie dans son bol émaillé.",
+   "prix": ""
+  },
+  {
+   "titre": "Les jus et les desserts",
+   "texte": "Des jus pressés, un smoothie vert, un muffin ou le cookie du jour.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Sur place ou à emporter",
+  "texte": "Du lundi au vendredi, de 8h30 à 14h. Tout se prépare aussi à emporter."
+ },
+ "photos": [
+  {
+   "img": "bagel",
+   "alt": "Un bagel aux graines garni de crudités et de pousses, un cornichon et un bol de soupe émaillé bleu, sur un plateau en bambou"
+  },
+  {
+   "img": "comptoir",
+   "alt": "Le comptoir devant un mur de carreaux bleus, les ardoises du menu, la vitrine et le pressoir à jus, sous des ampoules suspendues"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle étroite, avec sa banquette aux coussins jaunes, ses tables rondes noires et ses suspensions géométriques"
+  },
+  {
+   "img": "devanture",
+   "alt": "La devanture bleu canard « Andy's Kitchen », avec en vitrine Juice bar, Veggie bowls et Tasty bagels"
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "08:30-14:00"
+  ],
+  "mardi": [
+   "08:30-14:00"
+  ],
+  "mercredi": [
+   "08:30-14:00"
+  ],
+  "jeudi": [
+   "08:30-14:00"
+  ],
+  "vendredi": [
+   "08:30-14:00"
+  ],
+  "samedi": [],
+  "dimanche": []
+ },
+ "polices": 18,
+ "bloc2": {
+  "titre": "Cours Lafayette",
+  "texte": "Une petite salle aux carreaux bleus et aux coussins jaunes, un comptoir où l'on presse les jus, et une vitrine sur le cours Lafayette.",
+  "img": "devanture",
+  "alt": "La devanture bleu canard « Andy's Kitchen », avec en vitrine Juice bar, Veggie bowls et Tasty bagels"
+ }
+}

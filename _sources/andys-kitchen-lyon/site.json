@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "righteous",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "nunito",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "08:30-14:00"
+  ],
+  "mardi": [
+   "08:30-14:00"
+  ],
+  "mercredi": [
+   "08:30-14:00"
+  ],
+  "jeudi": [
+   "08:30-14:00"
+  ],
+  "vendredi": [
+   "08:30-14:00"
+  ],
+  "samedi": [],
+  "dimanche": []
+ }
+}
