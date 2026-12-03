@@ -1,0 +1,38 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "bricolage-grotesque",
+   "variable": true
+  },
+  {
+   "key": "texte",
+   "family": "literata",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "11:30-14:00",
+   "19:00-21:00"
+  ],
+  "mercredi": [
+   "11:30-14:00",
+   "19:00-21:00"
+  ],
+  "jeudi": [
+   "11:30-14:00",
+   "19:00-21:00"
+  ],
+  "vendredi": [
+   "11:30-14:00",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "11:30-14:00",
+   "19:00-21:30"
+  ],
+  "dimanche": []
+ }
+}

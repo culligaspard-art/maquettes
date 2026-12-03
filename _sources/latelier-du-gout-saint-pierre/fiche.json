@@ -1,0 +1,45 @@
+{
+ "slug": "latelier-du-gout-saint-pierre",
+ "famille": "restaurant",
+ "nom": "L'Atelier du Goût",
+ "activite": "Burgers gourmets, tacos, grillades et salades",
+ "description": "L'Atelier du Goût, restaurant au 17 rue de Paris à Saint-Pierre-le-Moûtier : burgers gourmets à la viande charolaise, tacos, grillades, salades fraîcheur et menu enfant. Sur place ou à emporter, parking gratuit. Horaires et réservation.",
+ "ville": "Saint-Pierre-le-Moûtier",
+ "adresse": "17 rue de Paris",
+ "cp_ville": "58240 Saint-Pierre-le-Moûtier",
+ "maps_dest": "46.7902644,3.1188171",
+ "tel": "+33980482674",
+ "tel_affiche": "09 80 48 26 74",
+ "email": "latelierdugout58@gmail.com",
+ "note": "4,7",
+ "avis": 211,
+ "couleurs": {"principale": "#2b2a28", "accent": "#d0622f"},
+ "hero": "salle",
+ "hero_alt": "La salle du restaurant : tables en bois, chaises crème, mur orange brique et lampes suspendues, un mur végétal au premier plan",
+ "hero_pos": "50% 55%",
+ "accroche": "Restaurant à Saint-Pierre-le-Moûtier",
+ "titre_lignes": ["L'Atelier", "du Goût"],
+ "slogan": "Une cuisine généreuse et authentique, faite avec passion. Pour nous, la restauration rapide mérite une vraie identité culinaire.",
+ "offre_titre": "Une carte pour toutes les envies",
+ "offre_intro": "Amateur de classiques revisités ou en quête de saveurs intenses, l'atelier a la recette qu'il vous faut.",
+ "offre": [
+  {"titre": "Les burgers gourmets", "texte": "Des pains moelleux, une viande charolaise et des sauces maison.", "prix": ""},
+  {"titre": "Les tacos", "texte": "La recette généreuse qui ne déçoit jamais.", "prix": ""},
+  {"titre": "Les grillades", "texte": "Pour les amoureux du vrai goût, des viandes saisies à la perfection.", "prix": ""},
+  {"titre": "Les salades fraîcheur", "texte": "Des compositions croquantes et colorées, pour une pause légère mais gourmande.", "prix": ""},
+  {"titre": "Le menu enfant", "texte": "Une formule adaptée aux plus petits, préparée avec soin.", "prix": ""}
+ ],
+ "encart": {"titre": "Sur place ou à emporter", "texte": "Réservez une table ou commandez à emporter. Parking gratuit, salle accessible aux personnes à mobilité réduite."},
+ "photos": [
+  {"img": "burger", "alt": "Un burger au pain rouge parsemé de graines, des frites dorées et une salade verte aux tomates, dans une assiette bleu nuit"},
+  {"img": "cesar", "alt": "Une salade César : poulet pané en tranches, croûtons, copeaux de parmesan, tomates cerises et concombre"},
+  {"img": "fromages", "alt": "Une assiette de fromages, une rondelle de chèvre et une salade aux noisettes, filet de vinaigre balsamique"},
+  {"img": "terrine", "alt": "Une tranche de terrine maison et une salade verte aux tomates, sauce moutarde et balsamique"}
+ ],
+ "bloc2": {"titre": "Rue de Paris", "texte": "Garez-vous sur nos places de parking gratuites : il est recommandé de réserver une table. Mariage, anniversaire ou fête de famille, parlons-en.", "img": "salle", "alt": "La salle aux murs orange et aux lampes suspendues, tables dressées"},
+ "horaires": {
+  "lundi": [], "mardi": ["11:30-14:00", "19:00-21:00"], "mercredi": ["11:30-14:00", "19:00-21:00"], "jeudi": ["11:30-14:00", "19:00-21:00"],
+  "vendredi": ["11:30-14:00", "19:00-21:30"], "samedi": ["11:30-14:00", "19:00-21:30"], "dimanche": []
+ },
+ "polices": 15
+}
