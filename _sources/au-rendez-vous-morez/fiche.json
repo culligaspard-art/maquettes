@@ -1,0 +1,44 @@
+{
+ "slug": "au-rendez-vous-morez",
+ "famille": "restaurant",
+ "nom": "Au Rendez-vous",
+ "activite": "Taperia, spécialités françaises et espagnoles",
+ "description": "Au Rendez-vous, restaurant et taperia au 152 rue de la République à Morez (Hauts de Bienne) : spécialités françaises et espagnoles faites maison, paellas, tapas, poissons frais et viandes de saison. Réservation et horaires.",
+ "ville": "Morez",
+ "adresse": "152 rue de la République",
+ "cp_ville": "39400 Hauts de Bienne",
+ "maps_dest": "46.5175539,6.0240833",
+ "tel": "+33384601566",
+ "tel_affiche": "03 84 60 15 66",
+ "email": "aurendezvous.morez@gmail.com",
+ "note": "4,6",
+ "avis": 333,
+ "couleurs": {"principale": "#5e1f2d", "accent": "#e3a52a"},
+ "hero": "paella",
+ "hero_alt": "Une grande poêle de fruits de mer : langoustines, palourdes, moules, crevettes et poisson grillé",
+ "hero_pos": "50% 45%",
+ "accroche": "Taperia et restaurant à Morez",
+ "titre_lignes": ["Au", "Rendez-vous"],
+ "slogan": "Spécialités françaises et espagnoles, faites maison avec des produits frais : nos paellas, nos tapas, nos poissons frais et nos viandes selon la saison.",
+ "offre_titre": "Notre cuisine",
+ "offre_intro": "Une carte de cuisine traditionnelle française, et nos mets espagnols.",
+ "offre": [
+  {"titre": "Les paellas", "texte": "Notre spécialité, à déguster sur place ou à commander.", "prix": ""},
+  {"titre": "Les tapas", "texte": "Pensées pour le partage, entre amis ou en famille, à l'heure de l'apéro.", "prix": ""},
+  {"titre": "Les poissons frais", "texte": "Selon l'arrivage et la saison.", "prix": ""},
+  {"titre": "Les viandes", "texte": "Des viandes de qualité, qui varient selon la saison.", "prix": ""}
+ ],
+ "encart": {"titre": "Tapas à emporter", "texte": "Nos tapas se commandent aussi à emporter, de 10 h 30 à 12 h et de 17 h 30 à 19 h, pour ne pas gêner le service."},
+ "photos": [
+  {"img": "moules", "alt": "Du poisson et des moules dans une sauce tomate, des poivrons, des épinards et des frites"},
+  {"img": "darne", "alt": "Une darne de poisson nappée de tomates, d'oignons et de poivrons, entourée de pommes de terre sautées, dans un plat en terre cuite"},
+  {"img": "saumon", "alt": "Un pavé de saumon dans une sauce crémeuse, des lamelles de pomme, des carottes et des courgettes"},
+  {"img": "filet", "alt": "Un filet de poisson blanc, une sauce au beurre et des petits dés de légumes, des carottes et des courgettes"}
+ ],
+ "bloc2": {"titre": "Rue de la République", "texte": "Au cœur de Morez, notre devanture bordeaux vous attend : réservez pour passer un moment convivial, ou appelez-nous pour vos commandes.", "img": "facade", "alt": "L'enseigne « Au rendez-vous » en lettres blanches sur la devanture bordeaux, avec son horloge"},
+ "horaires": {
+  "lundi": [], "mardi": ["09:30-14:30", "17:30-21:30"], "mercredi": ["09:30-14:30", "17:30-21:30"], "jeudi": ["09:30-14:30", "17:30-21:30"],
+  "vendredi": ["09:30-14:30", "17:30-22:00"], "samedi": ["09:30-14:30", "17:00-22:00"], "dimanche": []
+ },
+ "polices": 16
+}
