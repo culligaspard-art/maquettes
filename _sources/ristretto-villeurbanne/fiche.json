@@ -1,0 +1,104 @@
+{
+ "slug": "ristretto-villeurbanne",
+ "famille": "restaurant",
+ "nom": "Ristretto",
+ "activite": "Pizzeria et cuisine italienne",
+ "description": "Ristretto, pizzeria et cuisine italienne au 2 rue Descartes à Villeurbanne : pizzas cuites au feu de bois, pâtes, tiramisu, options halal. Midi et soir du mardi au vendredi, le samedi soir. Horaires et réservation.",
+ "ville": "Villeurbanne",
+ "adresse": "2 rue Descartes",
+ "cp_ville": "69100 Villeurbanne",
+ "maps_dest": "45.7761369,4.8720235",
+ "tel": "+33983379000",
+ "tel_affiche": "09 83 37 90 00",
+ "email": "ristretto.it@gmail.com",
+ "note": "4,4",
+ "avis": 366,
+ "couleurs": {
+  "principale": "#6f2418",
+  "accent": "#e59a3a"
+ },
+ "hero": "burrata",
+ "hero_alt": "Une pizza à la burrata, au jambon cru, à la roquette, aux copeaux de fromage et aux tomates cerises, avec un filet de vinaigre balsamique, sur une nappe à carreaux rouges",
+ "hero_pos": "50% 88%",
+ "accroche": "Pizzeria et cuisine italienne à Villeurbanne",
+ "titre_lignes": [
+  "Ristretto"
+ ],
+ "slogan": "Des pizzas cuites au feu de bois dans notre four en briques, des pâtes et un tiramisu pour finir.",
+ "offre_titre": "À la carte",
+ "offre_intro": "La cuisine italienne, le midi et le soir.",
+ "offre": [
+  {
+   "titre": "Les pizzas",
+   "texte": "Cuites au feu de bois, dans notre four en briques.",
+   "prix": ""
+  },
+  {
+   "titre": "La burrata",
+   "texte": "Jambon cru, roquette, copeaux de fromage et tomates cerises, autour d'une burrata.",
+   "prix": ""
+  },
+  {
+   "titre": "Les pâtes",
+   "texte": "Comme nos spaghetti aux palourdes et aux tomates cerises.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Dont notre tiramisu.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Pour tous les régimes",
+  "texte": "Nous nous adaptons à tous les régimes alimentaires et proposons un large choix d'options halal."
+ },
+ "photos": [
+  {
+   "img": "table",
+   "alt": "Trois pizzas, des ravioles aux champignons et des spaghetti aux crevettes, vus du dessus sur une table tressée"
+  },
+  {
+   "img": "vongole",
+   "alt": "Des spaghetti aux palourdes, aux tomates cerises et au persil, dans une assiette carrée noire"
+  },
+  {
+   "img": "four",
+   "alt": "Le four à pizza en briques, sous l'enseigne « Authentic Italian Cuisine », deux pizzas en train de cuire"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux nappes blanches, avec une banquette, un mur en bois et un mur végétal fleuri"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 2,
+ "bloc2": {
+  "titre": "Rue Descartes",
+  "texte": "Une salle aux nappes blanches, un mur de bois et de fleurs, et le four en briques où cuisent nos pizzas.",
+  "img": "salle",
+  "alt": "La salle aux nappes blanches, avec une banquette, un mur en bois et un mur végétal fleuri"
+ }
+}
