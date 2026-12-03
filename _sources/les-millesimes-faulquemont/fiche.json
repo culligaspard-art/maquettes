@@ -1,0 +1,44 @@
+{
+ "slug": "les-millesimes-faulquemont",
+ "famille": "restaurant",
+ "nom": "Les miLLésimes",
+ "activite": "Restaurant, cuisine française moderne et cave",
+ "description": "Les miLLésimes, restaurant au 3 place Monroe à Faulquemont : la cuisine du chef Lionel et les vins du sommelier Loïc, de vrais produits et de bonnes bouteilles, vignobles français et étrangers. Foie gras maison pour les fêtes. Horaires et réservation.",
+ "ville": "Faulquemont",
+ "adresse": "3 place Monroe",
+ "cp_ville": "57380 Faulquemont",
+ "maps_dest": "49.040421,6.5991756",
+ "tel": "+33973381211",
+ "tel_affiche": "09 73 38 12 11",
+ "email": "restaurantlesmillesimes@gmail.com",
+ "note": "4,9",
+ "avis": 272,
+ "couleurs": {"principale": "#5b1a2c", "accent": "#c9a35a"},
+ "hero": "raie",
+ "hero_alt": "Un pressé d'aile de raie façon grenobloise, câpres et oignon brûlé, une glace jaune et une purée verte, dans une assiette creuse au bord bleu",
+ "hero_pos": "40% 45%",
+ "accroche": "Restaurant et cave à Faulquemont",
+ "titre_lignes": ["Les", "miLLésimes"],
+ "slogan": "De la vraie cuisine avec de vrais produits, du goût et qui donne envie, le tout accompagné de bonnes bouteilles.",
+ "offre_titre": "Deux passions, une maison",
+ "offre_intro": "Lionel en cuisine, Loïc en salle : nés la même année, ils ont ouvert leur restaurant. Deux L majuscules, un pour chacun.",
+ "offre": [
+  {"titre": "La cuisine de Lionel", "texte": "Un chef débordant d'idées, qui vous fera craquer pour ses petits plats.", "prix": ""},
+  {"titre": "La cave de Loïc", "texte": "Le sommelier vous emmène à la découverte des vignobles français et étrangers.", "prix": ""},
+  {"titre": "Au fil des assiettes", "texte": "Pressé d'aile de raie façon grenobloise, glace pommes de terre au safran des Payoux. Trompe-l'œil fraises et bergamote.", "prix": ""},
+  {"titre": "Le foie gras maison", "texte": "Pour Noël et le Nouvel An, pensez à réserver votre foie gras.", "prix": ""}
+ ],
+ "encart": {"titre": "On parle de nous", "texte": "L'émission « Recettes gourmandes » sur Moselle TV, le Petit Futé 2026 et le magazine C'est demain."},
+ "photos": [
+  {"img": "fraises", "alt": "Un trompe-l'œil fraises et bergamote : deux dômes roses, des fraises, des points de crème et un carré de chocolat « les miLLésimes »"},
+  {"img": "plateau", "alt": "Un plateau de bouchées : gaspacho concombre coco curry en verrines noires, falafels et crème d'avocat"},
+  {"img": "table", "alt": "Une table ronde dressée, sets beiges, verres à vin et serviettes blanches, chaises en tissu taupe"},
+  {"img": "tonneau", "alt": "Sur un tonneau, un cadre de bouchons « Bienvenue aux miLLésimes » et une caisse en bois décorée de feuilles de vigne"}
+ ],
+ "bloc2": {"titre": "Place Monroe", "texte": "Un restaurant où c'est bon, où l'ambiance est chaleureuse et l'accueil convivial. Lionel et Loïc vous souhaitent de passer un excellent moment aux miLLésimes.", "img": "tonneau", "alt": "Le cadre de bouchons « Bienvenue aux miLLésimes » posé sur un tonneau"},
+ "horaires": {
+  "lundi": ["12:00-13:30", "19:00-20:30"], "mardi": [], "mercredi": [], "jeudi": ["12:00-13:30", "19:00-20:30"],
+  "vendredi": ["12:00-13:30", "19:00-20:30"], "samedi": ["12:00-13:30", "19:00-20:30"], "dimanche": ["12:00-13:30"]
+ },
+ "polices": 17
+}
