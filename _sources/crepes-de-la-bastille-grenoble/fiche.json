@@ -1,0 +1,105 @@
+{
+ "slug": "crepes-de-la-bastille-grenoble",
+ "famille": "restaurant",
+ "nom": "Crêpes de la Bastille",
+ "activite": "Crêperie, galettes et crêpes",
+ "description": "Crêpes de la Bastille, crêperie au 91 rue Saint-Laurent à Grenoble : la tradition bretonne et la créativité, galettes et crêpes végétariennes, véganes, à la viande ou au poisson, desserts faits maison et cocktails. Horaires et réservation.",
+ "ville": "Grenoble",
+ "adresse": "91 rue Saint-Laurent",
+ "cp_ville": "38000 Grenoble",
+ "maps_dest": "45.1953739,5.729468",
+ "tel": "+33476423685",
+ "tel_affiche": "04 76 42 36 85",
+ "email": "crepesbastille@gmail.com",
+ "note": "4,9",
+ "avis": 185,
+ "couleurs": {
+  "principale": "#2f4a3e",
+  "accent": "#e0a23a"
+ },
+ "hero": "complete",
+ "hero_alt": "Une galette complète pliée en carré, l'œuf au centre, du poulet effiloché et des brins de romarin, sur une assiette blanche posée sur une table en bois",
+ "hero_pos": "45% 50%",
+ "accroche": "Crêperie à Grenoble, rue Saint-Laurent",
+ "titre_lignes": [
+  "Crêpes",
+  "de la Bastille"
+ ],
+ "slogan": "Ici, la tradition bretonne rencontre la créativité, dans une ambiance chaleureuse.",
+ "offre_titre": "Notre carte",
+ "offre_intro": "Notre menu s'adapte à tous les régimes.",
+ "offre": [
+  {
+   "titre": "Les galettes",
+   "texte": "Végétariennes, véganes, à la viande ou au poisson.",
+   "prix": ""
+  },
+  {
+   "titre": "Les crêpes sucrées",
+   "texte": "Caramel, chocolat, coulis de fruits rouges et chantilly.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts maison",
+   "texte": "Comme notre medovik, le gâteau au miel.",
+   "prix": ""
+  },
+  {
+   "titre": "Les cocktails",
+   "texte": "Pour accompagner le repas, ou pour l'apéritif.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "On parle de nous",
+  "texte": "Recommandés par Restaurant Guru, et un article du magazine Beaux Quartiers sur notre aventure gourmande au cœur de Grenoble."
+ },
+ "photos": [
+  {
+   "img": "galette",
+   "alt": "Une galette de sarrasin aux légumes confits, olives noires, tomates cerises jaunes et rouges, pignons et salade frisée"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux rayures vert sauge, chaises en velours moutarde et bleu-vert, lampes suspendues et poutres blanches"
+  },
+  {
+   "img": "burrata",
+   "alt": "Une salade à la burrata, jambon cru, olives, tomates cerises et croûtons, filet de balsamique, dans une assiette bleu turquoise"
+  },
+  {
+   "img": "caramel",
+   "alt": "Une crêpe au caramel et à la banane, deux quartiers d'orange, dans une assiette bleu clair"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Saint-Laurent",
+  "texte": "Une salle aux rayures vert sauge, sous les poutres blanches. Terrasse, climatisation, Wi-Fi gratuit, accès aux personnes à mobilité réduite ; les animaux sont les bienvenus. Sur place, à emporter ou en livraison.",
+  "img": "salle",
+  "alt": "La salle aux rayures vert sauge, chaises en velours moutarde et bleu-vert, lampes suspendues et poutres blanches"
+ },
+ "horaires": {
+  "lundi": [
+   "18:30-22:30"
+  ],
+  "mardi": [
+   "18:30-22:30"
+  ],
+  "mercredi": [
+   "18:30-22:30"
+  ],
+  "jeudi": [
+   "18:30-22:30"
+  ],
+  "vendredi": [
+   "11:30-22:30"
+  ],
+  "samedi": [
+   "11:30-22:30"
+  ],
+  "dimanche": [
+   "11:30-22:30"
+  ]
+ },
+ "polices": 8
+}

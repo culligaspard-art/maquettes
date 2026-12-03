@@ -1,0 +1,37 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "abril-fatface",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "source-sans-3",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "18:30-22:30"
+  ],
+  "mardi": [
+   "18:30-22:30"
+  ],
+  "mercredi": [
+   "18:30-22:30"
+  ],
+  "jeudi": [
+   "18:30-22:30"
+  ],
+  "vendredi": [
+   "11:30-22:30"
+  ],
+  "samedi": [
+   "11:30-22:30"
+  ],
+  "dimanche": [
+   "11:30-22:30"
+  ]
+ }
+}
