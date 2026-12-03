@@ -1,0 +1,112 @@
+{
+ "slug": "pizza-signature-nancy",
+ "famille": "restaurant",
+ "nom": "Pizza Signature",
+ "activite": "Pizzeria, cuisson au feu de bois",
+ "description": "Pizza Signature, pizzeria au 5 rue Saint-Dizier à Nancy, à deux pas de la place Stanislas : pizzas cuites au feu de bois, pâte maison qui prend le temps de lever, produits locaux et fromages labellisés. Horaires et accès.",
+ "ville": "Nancy",
+ "adresse": "5 rue Saint-Dizier",
+ "cp_ville": "54000 Nancy",
+ "maps_dest": "48.6922761,6.1815325",
+ "tel": "+33383231212",
+ "tel_affiche": "03 83 23 12 12",
+ "email": "alconcept.54000@gmail.com",
+ "note": "4,6",
+ "avis": 5903,
+ "couleurs": {
+  "principale": "#123a35",
+  "accent": "#e08a4c"
+ },
+ "hero": "pizza",
+ "hero_alt": "Une pizza au chorizo, olives noires et oignon rouge, la pâte dorée au feu de bois, sur une table en bois clair",
+ "hero_pos": "45% 50%",
+ "accroche": "Pizzeria au feu de bois, près de la place Stanislas",
+ "titre_lignes": [
+  "Pizza",
+  "Signature"
+ ],
+ "slogan": "Le goût juste, le geste vrai, la chaleur du feu de bois. Une ode aux terroirs français et à l'amour des produits authentiques.",
+ "offre_titre": "Notre promesse",
+ "offre_intro": "Une carte qui allie créativité et tradition, servie dans un cadre chaleureux où chaque détail compte.",
+ "offre": [
+  {
+   "titre": "La cuisson au feu de bois",
+   "texte": "Elle sublime chaque saveur de nos pizzas.",
+   "prix": ""
+  },
+  {
+   "titre": "La pâte maison",
+   "texte": "Elle prend le temps de lever, pour une texture légère et savoureuse.",
+   "prix": ""
+  },
+  {
+   "titre": "Les produits",
+   "texte": "Des produits locaux et des fromages labellisés, soigneusement sélectionnés.",
+   "prix": ""
+  },
+  {
+   "titre": "Les assiettes",
+   "texte": "Salades généreuses, burrata, tartines gratinées servies avec leur salade.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "À deux pas de Stanislas",
+  "texte": "Installés au cœur de Nancy, rue Saint-Dizier, nous vous accueillons tous les jours, midi et soir."
+ },
+ "photos": [
+  {
+   "img": "burrata",
+   "alt": "Une burrata entière sur du jambon cru, des copeaux de parmesan, des oignons frits et un filet de balsamique, dans une grande assiette creuse"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux murs vert sombre, une banquette de velours, des chaises orange et grises, l'escalier et les ampoules suspendues"
+  },
+  {
+   "img": "saumon",
+   "alt": "Une salade de saumon, tomates cerises et oignon rouge, nappée de balsamique, dans une assiette blanche"
+  },
+  {
+   "img": "tartine",
+   "alt": "Une tartine gratinée au saumon, tomates cerises et roquette sur une ardoise, un bol de salade derrière"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Saint-Dizier",
+  "texte": "Un cadre chaleureux : banquette de velours vert, chaises colorées et lumières suspendues. Sur nos murs, ce qui nous tient à cœur : le fait maison, les produits frais, la cuisson au feu de bois.",
+  "img": "salle",
+  "alt": "La salle aux murs vert sombre, une banquette de velours, des chaises orange et grises, l'escalier et les ampoules suspendues"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "mardi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "samedi": [
+   "12:00-14:30",
+   "18:30-22:30"
+  ],
+  "dimanche": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ]
+ },
+ "polices": 14
+}
