@@ -1,0 +1,105 @@
+{
+ "slug": "momo-maisonnette-aix-les-bains",
+ "famille": "restaurant",
+ "nom": "MoMo Maisonnette",
+ "activite": "Cuisine vietnamienne faite maison, à emporter",
+ "description": "MoMo Maisonnette, premier restaurant vietnamien d'Aix-les-Bains, au 24 avenue de Saint-Simond : bò bún, poké bowl vietnamien, nouilles sautées, plateaux à partager, faits maison avec des produits bio ou locaux. À emporter ou en livraison.",
+ "ville": "Aix-les-Bains",
+ "adresse": "24 avenue de Saint-Simond",
+ "cp_ville": "73100 Aix-les-Bains",
+ "maps_dest": "45.6974887,5.9122521",
+ "tel": "+33762924570",
+ "tel_affiche": "07 62 92 45 70",
+ "email": "momomaisonnette.alb@gmail.com",
+ "note": "4,7",
+ "avis": 121,
+ "couleurs": {
+  "principale": "#2b2a26",
+  "accent": "#f2b81f"
+ },
+ "hero": "plateau",
+ "hero_alt": "Un plateau à partager : nems, raviolis vapeur, rouleaux de printemps, wraps, riz sauté, brocolis, chou-fleur et brochettes au sésame",
+ "hero_pos": "50% 50%",
+ "accroche": "Le premier restaurant vietnamien d'Aix-les-Bains",
+ "titre_lignes": [
+  "MoMo",
+  "Maisonnette"
+ ],
+ "slogan": "Une cuisine asiatique « fastgood », 100 % faite maison, avec des produits bio et locaux, à emporter ou livrée chez vous.",
+ "offre_titre": "Au menu",
+ "offre_intro": "Des plats faits maison, à emporter ou en livraison.",
+ "offre": [
+  {
+   "titre": "Le bò bún",
+   "texte": "Notre classique vietnamien.",
+   "prix": ""
+  },
+  {
+   "titre": "Le poké bowl vietnamien",
+   "texte": "Riz, légumes croquants et herbes fraîches.",
+   "prix": ""
+  },
+  {
+   "titre": "Les nouilles et le riz sautés",
+   "texte": "Avec leurs légumes et leurs éclats d'algue.",
+   "prix": ""
+  },
+  {
+   "titre": "Les plateaux à partager",
+   "texte": "Nems, raviolis, rouleaux de printemps et brochettes, composés à la demande.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Pour tous",
+  "texte": "Options vegan et halal. Notre cuisine peut être sans gluten et sans lactose : dites-le-nous à la commande. Nos emballages sont compostables ou biodégradables."
+ },
+ "photos": [
+  {
+   "img": "pho",
+   "alt": "Un bol de nouilles de riz au bœuf, aux pousses de soja, à la coriandre et à l'oignon, avec son bouillon aux boulettes et sa sauce à part"
+  },
+  {
+   "img": "poulet",
+   "alt": "Une cuisse de poulet laquée au sésame, sur du riz, avec une salade de carotte, de chou et de menthe"
+  },
+  {
+   "img": "riz",
+   "alt": "Un bol de riz sauté aux légumes, aux dés de saucisse et aux éclats d'algue"
+  },
+  {
+   "img": "vitrine",
+   "alt": "La vitrine jaune de MoMo Maisonnette, le soir, avec les mots vietnamien, fait maison, poké bowl, bio et local écrits sur la vitre"
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "18:30-22:00"
+  ],
+  "mardi": [],
+  "mercredi": [
+   "18:30-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "samedi": [
+   "18:30-22:00"
+  ],
+  "dimanche": [
+   "18:30-22:00"
+  ]
+ },
+ "polices": 15,
+ "bloc2": {
+  "titre": "Avenue de Saint-Simond",
+  "texte": "Notre petite boutique jaune ouvre sa vitrine le soir, et le midi en fin de semaine. On passe prendre sa commande, ou on se la fait livrer par Uber Eats.",
+  "img": "vitrine",
+  "alt": "La vitrine jaune de MoMo Maisonnette, le soir, avec les mots vietnamien, fait maison, poké bowl, bio et local écrits sur la vitre"
+ }
+}
