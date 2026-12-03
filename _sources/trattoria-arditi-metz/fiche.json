@@ -1,0 +1,111 @@
+{
+ "slug": "trattoria-arditi-metz",
+ "famille": "restaurant",
+ "nom": "Trattoria Arditi",
+ "activite": "Cuisine italienne faite maison",
+ "description": "Trattoria Arditi, cuisine italienne au 15 rue Taison à Metz : pâtes artisanales réalisées chaque matin, pizzas contemporaines, plats della nonna en version raffinée, produits de qualité, locaux et d'Italie. Horaires et réservation.",
+ "ville": "Metz",
+ "adresse": "15 rue Taison",
+ "cp_ville": "57000 Metz",
+ "maps_dest": "49.1190889,6.1775173",
+ "tel": "+33354447246",
+ "tel_affiche": "03 54 44 72 46",
+ "email": "info.trattoria.arditi@gmail.com",
+ "note": "4,7",
+ "avis": 436,
+ "couleurs": {
+  "principale": "#1e4d3a",
+  "accent": "#d4a33b"
+ },
+ "hero": "burrata",
+ "hero_alt": "Une burrata entière sur des tranches de tomate, olives noires, pistaches, roquette et une grande feuille de basilic, dans une assiette noire",
+ "hero_pos": "50% 45%",
+ "accroche": "Cuisine italienne à Metz",
+ "titre_lignes": [
+  "Trattoria",
+  "Arditi"
+ ],
+ "slogan": "Sicile, Naples, Florence… à Metz. Une gastronomie au bon goût de soleil, entièrement faite maison.",
+ "offre_titre": "Une carte d'inspiration italienne",
+ "offre_intro": "Basée sur la convivialité et le partage, avec ses influences modernes, entièrement travaillée à base de produits bruts.",
+ "offre": [
+  {
+   "titre": "Les pâtes artisanales",
+   "texte": "Réalisées chaque matin.",
+   "prix": ""
+  },
+  {
+   "titre": "Les pizzas contemporaines",
+   "texte": "Goûteuses, pour la tablée ou pour soi.",
+   "prix": ""
+  },
+  {
+   "titre": "Les plats della nonna",
+   "texte": "Les recettes de famille, en version raffinée.",
+   "prix": ""
+  },
+  {
+   "titre": "Les produits",
+   "texte": "De qualité, locaux et en provenance d'Italie.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Le chef et ses valeurs",
+  "texte": "« Élevé au sein d'une famille de cuisiniers, j'ai grandi à travers les arômes qui émanaient des casseroles. » Mot d'ordre : qualité."
+ },
+ "photos": [
+  {
+   "img": "tagliatelles",
+   "alt": "Des tagliatelles fraîches aux crevettes et tomates cerises rôties, pousses de petits pois, sur une assiette noire"
+  },
+  {
+   "img": "terrasse",
+   "alt": "Les tables nappées de blanc en terrasse sur la rue pavée, verres et serviettes brodées Trattoria Arditi, un petit bouquet de fleurs"
+  },
+  {
+   "img": "boeuf",
+   "alt": "Des tranches de bœuf, une sauce au jus, des champignons, des bâtonnets de polenta grillée et des pétales de fleurs"
+  },
+  {
+   "img": "kiwi",
+   "alt": "Un sablé garni de kiwi frais, crème verte et fleurs roses, dans une grande assiette blanche"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Taison",
+  "texte": "L'intérieur est élégant, mais c'est dans l'assiette qu'a lieu la magie. Aux beaux jours, nos tables s'installent dans la rue pavée.",
+  "img": "terrasse",
+  "alt": "Les tables nappées de blanc en terrasse sur la rue pavée, verres et serviettes brodées Trattoria Arditi, un petit bouquet de fleurs"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "mardi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "mercredi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "dimanche": [
+   "12:00-13:30"
+  ]
+ },
+ "polices": 11
+}
