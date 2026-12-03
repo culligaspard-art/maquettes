@@ -1,0 +1,44 @@
+{
+ "slug": "alristo-epernay",
+ "famille": "restaurant",
+ "nom": "Al'Risto",
+ "activite": "Restaurant italien et français, pizzas artisanales",
+ "description": "Al'Risto, restaurant italien et français dans la zone des Forges à Épernay : pâtes, pizzas artisanales, plats et desserts faits maison. Terrasse, parking gratuit, sur place ou à emporter. Horaires et réservation.",
+ "ville": "Épernay",
+ "adresse": "6 rue des Joncs, zone des Forges",
+ "cp_ville": "51200 Épernay",
+ "maps_dest": "49.0262043,3.9502461",
+ "tel": "+33352850050",
+ "tel_affiche": "03 52 85 00 50",
+ "email": "alristo.dm@gmail.com",
+ "note": "4,4",
+ "avis": 209,
+ "couleurs": {"principale": "#1f3a5c", "accent": "#e8417a"},
+ "hero": "pizza",
+ "hero_alt": "Une pizza au pesto, jambon cru, burrata, basilic et tomates cerises, sur une table de carreaux de ciment bleus",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant italien et français à Épernay",
+ "titre_lignes": ["Al'Risto"],
+ "slogan": "La cuisine française et italienne maison, qui rime avec générosité et créativité.",
+ "offre_titre": "Chez Al'Risto",
+ "offre_intro": "Pizzas artisanales, plats savoureux, desserts gourmands : tout est fait maison.",
+ "offre": [
+  {"titre": "Les pizzas artisanales", "texte": "Préparées avec passion, à partir d'ingrédients de qualité.", "prix": ""},
+  {"titre": "Les pâtes", "texte": "La cuisine italienne maison, comme nos tagliatelles au homard.", "prix": ""},
+  {"titre": "Les plats", "texte": "Des plats savoureux de cuisine française, faits maison.", "prix": ""},
+  {"titre": "Les desserts", "texte": "Des desserts gourmands pour finir le repas.", "prix": ""}
+ ],
+ "encart": {"titre": "Sur place ou à emporter", "texte": "Une ambiance conviviale, un service attentionné, une terrasse agréable et un parking gratuit."},
+ "photos": [
+  {"img": "homard", "alt": "Des tagliatelles dans une sauce orangée, un homard entier décortiqué et ses pinces, dans une assiette mouchetée"},
+  {"img": "tomates", "alt": "Une burrata au milieu de tomates cerises de toutes les couleurs, de fleurs violettes et d'herbes, dans un bol bleu"},
+  {"img": "veau", "alt": "Une côte grillée tranchée, des pleurotes sautés, des tomates cerises rôties, dans une assiette mouchetée"},
+  {"img": "bar", "alt": "Le comptoir en bois clair, des verres suspendus, deux tables hautes et des tabourets en velours bleu"}
+ ],
+ "bloc2": {"titre": "Zone des Forges", "texte": "Restaurant à Épernay, rue des Joncs : garez-vous sur notre parking gratuit, profitez de la terrasse aux beaux jours.", "img": "bar", "alt": "Le bar d'Al'Risto, ses verres suspendus et ses tabourets bleus"},
+ "horaires": {
+  "lundi": [], "mardi": ["12:00-14:00", "19:00-21:00"], "mercredi": ["12:00-14:00", "19:00-21:00"], "jeudi": ["12:00-14:00"],
+  "vendredi": ["12:00-14:00", "19:00-21:30"], "samedi": ["12:00-14:00", "19:00-21:30"], "dimanche": []
+ },
+ "polices": 19
+}
