@@ -1,0 +1,104 @@
+{
+ "slug": "moon-restaurant-villeurbanne",
+ "famille": "restaurant",
+ "nom": "Moon Restaurant",
+ "activite": "Restaurant de cuisine française moderne",
+ "description": "Moon Restaurant, cuisine française moderne au 2 avenue Salvador Allende à Villeurbanne (centre commercial des Samouraïs) : terrasse, bar rooftop, événements privés, à emporter. Horaires et réservation.",
+ "ville": "Villeurbanne",
+ "adresse": "2 avenue Salvador Allende",
+ "cp_ville": "69100 Villeurbanne",
+ "tel": "+33609013040",
+ "tel_affiche": "06 09 01 30 40",
+ "email": "moonrestaurantlyon@gmail.com",
+ "note": "4,9",
+ "avis": 724,
+ "accroche": "Cuisine française moderne à Villeurbanne",
+ "horaires": {
+  "lundi": [
+   "12:00-14:00"
+  ],
+  "mardi": [
+   "12:00-14:00"
+  ],
+  "mercredi": [
+   "12:00-14:00"
+  ],
+  "jeudi": [
+   "12:00-14:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "18:30-22:00"
+  ],
+  "samedi": [
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ },
+ "maps_dest": "45.7760821,4.8624895",
+ "couleurs": {
+  "principale": "#1d2433",
+  "accent": "#d8b25a"
+ },
+ "hero": "fondant",
+ "hero_alt": "Un fondant au chocolat surmonté d'une boule de glace à la vanille, d'une tuile et d'un physalis, avec des groseilles, une myrtille, une étoile de carambole et un trait de coulis de framboise",
+ "hero_pos": "50% 45%",
+ "titre_lignes": [
+  "Moon",
+  "Restaurant"
+ ],
+ "slogan": "Des assiettes dressées avec soin, du velouté au fondant au chocolat, à deux pas de Lyon.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Une cuisine française moderne, qui suit les saisons.",
+ "offre": [
+  {
+   "titre": "Les entrées",
+   "texte": "Comme ce velouté vert, son œuf poché, ses croûtons et ses lamelles de champignon.",
+   "prix": ""
+  },
+  {
+   "titre": "Les poissons",
+   "texte": "Comme le dos de cabillaud nacré, son écrasé de pommes de terre à l'huile d'olive et la sauce hollandaise du chef.",
+   "prix": ""
+  },
+  {
+   "titre": "Les burgers",
+   "texte": "Comme celui-ci, surmonté d'une tranche de foie gras, avec ses frites.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Comme le fondant au chocolat, sa glace à la vanille et son physalis.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Le midi en semaine",
+  "texte": "Le déjeuner du lundi au vendredi, et le dîner le vendredi et le samedi soir. Nos plats existent aussi à emporter."
+ },
+ "photos": [
+  {
+   "img": "poisson",
+   "alt": "Un filet de poisson poêlé sur une sauce au beurre, avec des œufs de poisson, un pétale de radis violet et des pommes de terre"
+  },
+  {
+   "img": "veloute",
+   "alt": "Un velouté vert dans une assiette noire, avec un œuf poché poivré, des croûtons, des pétales d'oignon rouge et une lamelle de champignon"
+  },
+  {
+   "img": "burger",
+   "alt": "Un burger au pain sésame surmonté d'une tranche de foie gras et de baies roses, avec des frites dans leur cornet"
+  },
+  {
+   "img": "facade",
+   "alt": "La terrasse devant la devanture « Moon Restaurant », ses tables et ses fauteuils en rotin"
+  }
+ ],
+ "polices": 12,
+ "bloc2": {
+  "titre": "Avenue Salvador Allende",
+  "texte": "Au centre commercial des Samouraïs : une terrasse, un bar en rooftop, la climatisation, un parking en libre-service et un accès pour les personnes à mobilité réduite. Nous accueillons aussi vos événements privés.",
+  "img": "facade",
+  "alt": "La terrasse devant la devanture « Moon Restaurant », ses tables et ses fauteuils en rotin"
+ }
+}
