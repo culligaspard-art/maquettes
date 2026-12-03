@@ -1,0 +1,108 @@
+{
+ "slug": "dar-les-bains-besancon",
+ "famille": "restaurant",
+ "nom": "Dar Les Bains",
+ "activite": "Restaurant traditionnel marocain",
+ "description": "Dar Les Bains, restaurant traditionnel marocain au 4 rue Proudhon à Besançon : couscous et tajines, terrasse couverte, salles privatives à l'étage, plats à emporter et service traiteur. Horaires et réservation par téléphone.",
+ "ville": "Besançon",
+ "adresse": "4 rue Proudhon",
+ "cp_ville": "25000 Besançon",
+ "maps_dest": "47.2382752,6.0282456",
+ "tel": "+33381585368",
+ "tel_affiche": "03 81 58 53 68",
+ "email": "sarlmochelha@gmail.com",
+ "note": "4,6",
+ "avis": 190,
+ "accroche": "Restaurant traditionnel marocain au cœur de Besançon",
+ "titre_lignes": [
+  "Dar",
+  "Les Bains"
+ ],
+ "offre_titre": "La table",
+ "offre": [
+  {
+   "titre": "Les couscous",
+   "texte": "Le grand classique de la maison, à partager ou à emporter.",
+   "prix": ""
+  },
+  {
+   "titre": "Les tajines",
+   "texte": "Mijotés dans leur plat en terre, avec leurs légumes et leurs olives.",
+   "prix": ""
+  },
+  {
+   "titre": "À emporter et en livraison",
+   "texte": "Nos couscous et nos tajines à emporter, avec des tarifs préférentiels, ou livrés midi et soir par Deliveroo et Uber Eats.",
+   "prix": ""
+  },
+  {
+   "titre": "Le service traiteur",
+   "texte": "Habitués aux grands événements, nous nous adaptons à vos besoins.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Réservation par téléphone",
+  "texte": "Pour éviter les doublons, les réservations se font uniquement par téléphone, au 03 81 58 53 68."
+ },
+ "horaires": {
+  "lundi": [
+   "19:00-22:30"
+  ],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-22:30"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-22:30"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-22:30"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-23:00"
+  ],
+  "dimanche": []
+ },
+ "couleurs": {
+  "principale": "#2b2a3d",
+  "accent": "#c08a3e"
+ },
+ "hero": "facade",
+ "hero_alt": "La façade du restaurant le soir, sous l'enseigne des Bains Douches, avec son store noir « Restaurant Dar Les Bains », sa guirlande lumineuse et ses tables en mosaïque",
+ "hero_pos": "55% 45%",
+ "slogan": "Couscous, tajines et assiettes à partager, sous l'enseigne des anciens Bains Douches, rue Proudhon.",
+ "offre_intro": "La cuisine marocaine traditionnelle, sur place, à emporter ou en livraison.",
+ "photos": [
+  {
+   "img": "tajine",
+   "alt": "Un tajine de légumes, de pommes de terre et d'olives, parsemé de persil, sur un plateau en métal ciselé"
+  },
+  {
+   "img": "planche",
+   "alt": "Une planche à partager sur une table en rotin : chips de maïs, olives, chorizo, brochettes, beignets et petits pots de salades, entre des photophores dorés"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un sorbet au citron vert dans une coupe à pied, avec une rondelle de citron vert et une feuille de menthe, sur un comptoir en marbre"
+  },
+  {
+   "img": "terrasse",
+   "alt": "La terrasse couverte sur la rue Proudhon, avec ses tables dressées, ses fauteuils noirs et ses jardinières fleuries"
+  }
+ ],
+ "polices": 6,
+ "bloc2": {
+  "titre": "Rue Proudhon",
+  "texte": "Une terrasse couverte sur la rue Proudhon, et à l'étage deux salles privatives, l'une jusqu'à 12 personnes, l'autre pour 6.",
+  "img": "terrasse",
+  "alt": "La terrasse couverte sur la rue Proudhon, avec ses tables dressées, ses fauteuils noirs et ses jardinières fleuries"
+ }
+}
