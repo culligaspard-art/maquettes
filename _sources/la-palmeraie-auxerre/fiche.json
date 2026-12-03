@@ -1,0 +1,109 @@
+{
+ "slug": "la-palmeraie-auxerre",
+ "famille": "restaurant",
+ "nom": "La Palmeraie",
+ "activite": "Restaurant de cuisine traditionnelle algérienne",
+ "description": "La Palmeraie, restaurant de cuisine traditionnelle algérienne au 2 rue René Schaeffer à Auxerre depuis 2006 : couscous, tajines, grillades, plats à emporter et traiteur. Restaurant halal, fermé le mardi. Horaires et réservation.",
+ "ville": "Auxerre",
+ "adresse": "2 rue René Schaeffer",
+ "cp_ville": "89000 Auxerre",
+ "maps_dest": "47.7947642,3.5687274",
+ "tel": "+33386521008",
+ "tel_affiche": "03 86 52 10 08",
+ "email": "lapalmeraie.aux@gmail.com",
+ "note": "4,7",
+ "avis": 277,
+ "couleurs": {
+  "principale": "#2f5f86",
+  "accent": "#d9893a"
+ },
+ "hero": "facade",
+ "hero_alt": "La façade bleue du restaurant La Palmeraie, au coin de la rue, avec son fronton au palmier, ses enseignes « Restaurant » et l'ardoise couscous, tajines, grillades",
+ "hero_pos": "40% 40%",
+ "accroche": "Cuisine traditionnelle algérienne au cœur d'Auxerre",
+ "titre_lignes": [
+  "La",
+  "Palmeraie"
+ ],
+ "slogan": "Depuis 2006, nous cuisinons avec passion et dans la tradition algérienne : couscous, tajines et grillades, avec nos épices.",
+ "offre_titre": "La table",
+ "offre_intro": "Un restaurant halal, au cadre chaleureux et convivial.",
+ "offre": [
+  {
+   "titre": "Les couscous",
+   "texte": "Semoule, légumes, pois chiches et merguez.",
+   "prix": ""
+  },
+  {
+   "titre": "Les tajines",
+   "texte": "Mijotés avec leurs carottes, leurs pommes de terre et leurs olives.",
+   "prix": ""
+  },
+  {
+   "titre": "Les grillades",
+   "texte": "Brochettes de bœuf et de poulet, merguez, frites et salade.",
+   "prix": ""
+  },
+  {
+   "titre": "À emporter et traiteur",
+   "texte": "Nous préparons aussi vos plats à emporter, et vos repas pour vos événements.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Repos le mardi",
+  "texte": "Le mardi est notre jour de repos ; les autres jours, nous vous accueillons midi et soir. Réservation au 03 86 52 10 08 ou au 06 61 01 72 77."
+ },
+ "photos": [
+  {
+   "img": "couscous",
+   "alt": "Un couscous aux légumes, carottes, courgettes, poireaux et pois chiches, avec deux merguez, dans un plat blanc et bleu"
+  },
+  {
+   "img": "tajine",
+   "alt": "Un tajine fumant de poulet, de carottes, de pommes de terre et d'olives vertes, parsemé de persil et de sésame"
+  },
+  {
+   "img": "grillades",
+   "alt": "Une assiette de grillades : brochettes de bœuf et de poulet, une merguez, des frites et une salade"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux tables en bois sombre, aux assiettes à motifs et aux murs de faïence bleue, éclairée par de grandes fenêtres"
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "mardi": [],
+  "mercredi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "jeudi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "vendredi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "samedi": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ],
+  "dimanche": [
+   "12:00-14:30",
+   "18:30-22:00"
+  ]
+ },
+ "polices": 5,
+ "bloc2": {
+  "titre": "Rue René Schaeffer",
+  "texte": "En plein cœur du centre-ville, une salle aux faïences bleues et aux grandes fenêtres, pour un dîner en famille, un déjeuner d'affaires ou une soirée entre amis.",
+  "img": "salle",
+  "alt": "La salle aux tables en bois sombre, aux assiettes à motifs et aux murs de faïence bleue, éclairée par de grandes fenêtres"
+ }
+}
