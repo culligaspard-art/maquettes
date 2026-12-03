@@ -1,0 +1,100 @@
+{
+ "slug": "gaston-hotdoguerie-dijon",
+ "famille": "restaurant",
+ "nom": "Gaston",
+ "activite": "Hot-doguerie, pâtisserie, thé et café",
+ "description": "Gaston, hot-doguerie, pâtisserie, salon de thé et café au 26 rue Musette à Dijon : hot-dogs, salades, sandwichs, pâtisseries, viennoiseries et cocktails, sur place ou à emporter. Du mardi au samedi. Horaires et réservation.",
+ "ville": "Dijon",
+ "adresse": "26 rue Musette",
+ "cp_ville": "21000 Dijon",
+ "maps_dest": "47.3230016,5.0389492",
+ "tel": "+33380359155",
+ "tel_affiche": "03 80 35 91 55",
+ "email": "sas-gaston-hotdoguerie@orange.fr",
+ "note": "4,9",
+ "avis": 68,
+ "couleurs": {
+  "principale": "#2e2b28",
+  "accent": "#f0b323"
+ },
+ "hero": "millefeuille",
+ "hero_alt": "Un millefeuille aux framboises et à la crème, coiffé d'une boule de sorbet et d'un biscuit en forme de teckel, sur un coulis de framboise",
+ "hero_pos": "50% 4%",
+ "accroche": "Hot-doguerie, pâtisserie, thé et café, rue Musette à Dijon",
+ "titre_lignes": [
+  "Gaston"
+ ],
+ "slogan": "Des hot-dogs, des pâtisseries et un bon café, du petit-déjeuner au thé de l'après-midi.",
+ "offre_titre": "Au comptoir",
+ "offre_intro": "Du petit-déjeuner au thé de l'après-midi.",
+ "offre": [
+  {
+   "titre": "Les hot-dogs",
+   "texte": "Notre spécialité, avec des options végétariennes et végétaliennes.",
+   "prix": ""
+  },
+  {
+   "titre": "Le bar à salades et les sandwichs",
+   "texte": "Pour un déjeuner rapide, sur place ou à emporter.",
+   "prix": ""
+  },
+  {
+   "titre": "Les pâtisseries",
+   "texte": "Millefeuille aux framboises, entremets au chocolat, longues tartes aux fruits en vitrine.",
+   "prix": ""
+  },
+  {
+   "titre": "Viennoiseries, thé et café",
+   "texte": "Croissants aux amandes, cookies, et de quoi boire, jusqu'aux cocktails.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Un teckel en biscuit",
+  "texte": "Il se pose sur nos desserts. Et les vrais chiens sont, eux aussi, les bienvenus chez nous."
+ },
+ "photos": [
+  {
+   "img": "vitrine",
+   "alt": "La vitrine des pâtisseries : longues tartes aux fruits rouges, au café, aux fruits exotiques et au chocolat"
+  },
+  {
+   "img": "viennoiseries",
+   "alt": "Des cookies, des croissants aux amandes, des feuilletés et des brioches sur les étagères de la vitrine"
+  },
+  {
+   "img": "chocolat",
+   "alt": "Un entremets au chocolat sur une crème anglaise, avec des éclats de noisettes caramélisées et un biscuit en forme de teckel"
+  },
+  {
+   "img": "devanture",
+   "alt": "La devanture jaune et la terrasse aux chaises blanches, devant le comptoir orange"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "08:00-18:00"
+  ],
+  "mercredi": [
+   "08:00-18:00"
+  ],
+  "jeudi": [
+   "08:00-18:00"
+  ],
+  "vendredi": [
+   "08:00-19:00"
+  ],
+  "samedi": [
+   "08:00-19:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 0,
+ "bloc2": {
+  "titre": "Rue Musette",
+  "texte": "Une devanture jaune, un comptoir orange, une petite terrasse, la climatisation et le Wi-Fi : on y vient pour le petit-déjeuner, le déjeuner ou le thé.",
+  "img": "devanture",
+  "alt": "La devanture jaune et la terrasse aux chaises blanches, devant le comptoir orange"
+ }
+}
