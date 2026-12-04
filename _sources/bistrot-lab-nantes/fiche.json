@@ -1,0 +1,120 @@
+{
+ "slug": "bistrot-lab-nantes",
+ "famille": "restaurant",
+ "nom": "Bistrot Lab",
+ "activite": "Bistrot gourmand",
+ "polices": 15,
+ "initiales": "BL",
+ "description": "Bistrot Lab, bistrot gourmand au 1 place Catinat à Nantes : cuisine française et saveurs du voyage, de saison et en circuits courts. Café, déjeuner, apéro et dîner.",
+ "ville": "Nantes",
+ "adresse": "1 place Catinat",
+ "cp_ville": "44100 Nantes",
+ "maps_dest": "47.2121903,-1.5728165",
+ "tel": "+33780650792",
+ "tel_affiche": "07 80 65 07 92",
+ "email": "bistrotlabnantes@gmail.com",
+ "note": "4,9",
+ "avis": 66,
+ "couleurs": {
+  "principale": "#15204a",
+  "accent": "#f27a5e"
+ },
+ "hero": "poisson-sauce",
+ "hero_alt": "Un pavé de poisson blanc sur une crème safranée, petits légumes en dés et pousses",
+ "hero_pos": "50% 45%",
+ "accroche": "Bistrot gourmand, place Catinat à Nantes",
+ "titre_lignes": [
+  "Bistrot",
+  "Lab"
+ ],
+ "slogan": "Un bistrot gourmand où se mêlent cuisine française et saveurs du voyage, attentif aux saisons et aux circuits courts.",
+ "offre_titre": "Du matin au dîner",
+ "offre_intro": "Le BL, c'est le café le matin, la saison du bistrot le midi, les grignottes à l'apéro, et le dîner.",
+ "offre": [
+  {
+   "titre": "Le café du matin",
+   "texte": "Dès 10h, du lundi au vendredi.",
+   "prix": ""
+  },
+  {
+   "titre": "La saison du bistrot",
+   "texte": "Le midi, une cuisine de saison et de circuits courts.",
+   "prix": ""
+  },
+  {
+   "titre": "Les grignottes du bistrot",
+   "texte": "À l'apéro, des petites choses à partager sur la planche.",
+   "prix": ""
+  },
+  {
+   "titre": "Le dîner",
+   "texte": "Le jeudi et le vendredi soir.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Notre parti pris",
+  "texte": "Être attentifs aux saisons et aux circuits courts pour leur donner tout leur sens dans l'assiette : une manière toute naturelle de préserver l'essentiel."
+ },
+ "photos": [
+  {
+   "img": "poisson-lentilles",
+   "alt": "Un filet de poisson sur des lentilles noires, salsa de mangue et salade croquante"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle du Bistrot Lab : comptoir en bois clair, ardoises, banquettes et murs bleu nuit"
+  },
+  {
+   "img": "tataki",
+   "alt": "Un tataki de thon en croûte de sésame, crème et purée de carotte"
+  },
+  {
+   "img": "grignottes",
+   "alt": "Une planche à partager : jambon cru, tenders, sauces et tartinables"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un dessert au chocolat, sorbet framboise, framboises et pistaches",
+   "pos": "50% 40%"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade bleu nuit du Bistrot Lab et son store corail, sur la place Catinat"
+  }
+ ],
+ "bloc2": {
+  "titre": "Place Catinat",
+  "texte": "Une salle de bois clair et de bleu nuit, un comptoir, des banquettes, et une terrasse sur la place. Le Wi-Fi est gratuit et les animaux sont les bienvenus.",
+  "faits": [
+   {
+    "k": "Paiement",
+    "v": "Carte, espèces, sans contact et titres-restaurant"
+   },
+   {
+    "k": "Accès",
+    "v": "Accessible aux personnes à mobilité réduite"
+   }
+  ]
+ },
+ "horaires": {
+  "lundi": [
+   "10:00-15:00"
+  ],
+  "mardi": [
+   "10:00-15:00"
+  ],
+  "mercredi": [
+   "10:00-15:00"
+  ],
+  "jeudi": [
+   "10:00-15:00",
+   "18:00-21:30"
+  ],
+  "vendredi": [
+   "10:00-21:30"
+  ],
+  "samedi": [],
+  "dimanche": []
+ }
+}
