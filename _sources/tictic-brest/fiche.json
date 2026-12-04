@@ -1,0 +1,132 @@
+{
+ "slug": "tictic-brest",
+ "famille": "restaurant",
+ "nom": "TicTic",
+ "activite": "Restaurant et cantine",
+ "polices": 13,
+ "initiales": "T",
+ "description": "TicTic, cantine du midi et restaurant du soir au 31 rue Émile Zola à Brest : produits locaux, frais et cuisinés, plats du jour, casse-croûtes, salades, à emporter.",
+ "ville": "Brest",
+ "adresse": "31 rue Émile Zola",
+ "cp_ville": "29200 Brest",
+ "maps_dest": "48.3858017,-4.4893853",
+ "tel": "+33298441756",
+ "tel_affiche": "02 98 44 17 56",
+ "email": "ticticreservation@gmail.com",
+ "note": "4,9",
+ "avis": 167,
+ "couleurs": {
+  "principale": "#3f4954",
+  "accent": "#e9a23b"
+ },
+ "hero": "vitrine",
+ "hero_alt": "La vitrine du midi : casse-croûtes en baguette sur leurs planches et salades en bols",
+ "hero_pos": "50% 50%",
+ "accroche": "Cantine du midi et restaurant du soir, rue Émile Zola à Brest",
+ "titre_lignes": [
+  "TicTic"
+ ],
+ "slogan": "Frais, local, cuisiné : des produits bruts, frais, et biologiques dès que possible, avec des influences du Japon au Mexique.",
+ "offre_titre": "Le midi, le soir",
+ "offre_intro": "La moitié de notre carte est végétarienne, et le menu change au fil des saisons.",
+ "offre": [
+  {
+   "titre": "Les plats du jour",
+   "texte": "Le midi, du lundi au samedi, faits maison.",
+   "prix": ""
+  },
+  {
+   "titre": "Casse-croûtes et salades",
+   "texte": "Sandwichs toastés et salades, sur place ou à emporter.",
+   "prix": ""
+  },
+  {
+   "titre": "Les soupes",
+   "texte": "Comme la soupe de pois cassés aux épices grillées.",
+   "prix": ""
+  },
+  {
+   "titre": "Le soir",
+   "texte": "Du jeudi au samedi, une carte courte : entrée, plat, dessert.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Faits maison, comme nos cookies.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Moins de déchets",
+  "texte": "Nous nous engageons à limiter nos déchets : compostage, recyclage, et une diminution drastique du plastique."
+ },
+ "photos": [
+  {
+   "img": "casse-croute",
+   "alt": "Un casse-croûte en baguette, concombre, poivron grillé et fromage frais, sur une assiette à fleurs"
+  },
+  {
+   "img": "salle-soir",
+   "alt": "La salle le soir : grandes tables en bois, lampes posées et cadres au mur"
+  },
+  {
+   "img": "plat",
+   "alt": "Un plat du jour : légumes rôtis, raisins secs, amandes effilées et persil sur semoule"
+  },
+  {
+   "img": "bol",
+   "alt": "Un bol à emporter : poulet, carottes râpées, coriandre, cacahuètes et oignon nouveau"
+  },
+  {
+   "img": "cookies",
+   "alt": "Des cookies aux pépites de chocolat sur une planche en bois",
+   "pos": "50% 60%"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture grise de TicTic et son enseigne en triangles blancs"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Émile Zola",
+  "texte": "Une salle de bois et de gris clair sous des suspensions en papier, des guirlandes lumineuses et des livres de cuisine au mur. Réservation possible, privatisation sur demande.",
+  "faits": [
+   {
+    "k": "Groupes",
+    "v": "Repas de groupe ou d'entreprise, service traiteur"
+   },
+   {
+    "k": "Paiement",
+    "v": "Carte, espèces, chèques, titres-restaurant et chèques vacances"
+   },
+   {
+    "k": "Accès",
+    "v": "Accessible aux personnes à mobilité réduite, Wi-Fi gratuit"
+   }
+  ]
+ },
+ "horaires": {
+  "lundi": [
+   "11:00-15:00"
+  ],
+  "mardi": [
+   "11:00-15:00"
+  ],
+  "mercredi": [
+   "11:00-15:00"
+  ],
+  "jeudi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ }
+}

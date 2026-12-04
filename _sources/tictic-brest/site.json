@@ -1,0 +1,38 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "league-spartan",
+   "variable": true
+  },
+  {
+   "key": "texte",
+   "family": "source-serif-4",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "11:00-15:00"
+  ],
+  "mardi": [
+   "11:00-15:00"
+  ],
+  "mercredi": [
+   "11:00-15:00"
+  ],
+  "jeudi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "11:00-15:00",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ }
+}
