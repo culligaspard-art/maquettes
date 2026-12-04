@@ -1,0 +1,124 @@
+{
+ "slug": "la-cuisine-de-comptoir-poitiers",
+ "famille": "restaurant",
+ "nom": "La Cuisine de Comptoir",
+ "activite": "Restaurant local et locavore",
+ "polices": 24,
+ "description": "La Cuisine de Comptoir, restaurant local et locavore au 92 avenue du Plateau des Glières à Poitiers : burgers artisanaux, côte de bœuf de notre boucher, plats de saison et bières artisanales, avec plus de vingt producteurs locaux. Horaires et réservation.",
+ "ville": "Poitiers",
+ "adresse": "92 avenue du Plateau des Glières",
+ "cp_ville": "86000 Poitiers",
+ "maps_dest": "46.6032301,0.323394",
+ "tel": "+33549300676",
+ "tel_affiche": "05 49 30 06 76",
+ "email": "lacuisinedecomptoir@gmail.com",
+ "note": "4,5",
+ "avis": 1504,
+ "couleurs": {
+  "principale": "#221f1f",
+  "accent": "#c8a26a"
+ },
+ "logo": "logo",
+ "hero": "burger",
+ "hero_alt": "Un burger au pain doré, fromage fondu et pousses de salade, sur une ardoise où l'on a écrit « Oh bacon bacon bacon »",
+ "hero_pos": "55% 45%",
+ "accroche": "Restaurant local et locavore à Poitiers",
+ "titre_lignes": [
+  "La Cuisine",
+  "de Comptoir"
+ ],
+ "slogan": "Spécialiste du burger et des plats de saison, avec plus d'une vingtaine de producteurs locaux. Vive le fait maison !",
+ "offre_titre": "Au comptoir",
+ "offre_intro": "Une cuisine simple, à partir de produits frais et locaux, pour tous les goûts.",
+ "offre": [
+  {
+   "titre": "Les burgers artisanaux",
+   "texte": "Notre spécialité, et ils sont bien fat.",
+   "prix": ""
+  },
+  {
+   "titre": "La côte de bœuf",
+   "texte": "Racée, sélectionnée par notre boucher, Laurent Point.",
+   "prix": ""
+  },
+  {
+   "titre": "Les plats de saison",
+   "texte": "Poulpe snacké, légumes, pousses et fleurs, selon le marché.",
+   "prix": ""
+  },
+  {
+   "titre": "Végétarien, viande ou poisson",
+   "texte": "Une cuisine aux goûts de tous.",
+   "prix": ""
+  },
+  {
+   "titre": "Les desserts",
+   "texte": "Pêche et chantilly, fraises et meringues, faits maison.",
+   "prix": ""
+  },
+  {
+   "titre": "Bières artisanales et vins",
+   "texte": "Les vins sont choisis par notre sommelier.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Six bières achetées, la septième offerte",
+  "texte": "C'est écrit sur l'ardoise, au pied de notre mur de pierre."
+ },
+ "photos": [
+  {
+   "img": "poulpe",
+   "alt": "Du poulpe snacké sur une purée, mâche, radis, pensée et trait de sauce à la mangue, dans une assiette rainurée"
+  },
+  {
+   "img": "cote",
+   "alt": "Une côte de bœuf crue de 386 grammes, posée sur une ardoise"
+  },
+  {
+   "img": "peche",
+   "alt": "Un dessert à la pêche rôtie, crème brûlée, chantilly rose, tuiles et menthe"
+  },
+  {
+   "img": "fraises",
+   "alt": "Un dessert aux fraises, meringues, mûre, myrtilles et pensée, dans une barquette en bois"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un dessert aux crèmes, sorbet et meringues, avec une plaque en chocolat au nom de La Cuisine de Comptoir"
+  },
+  {
+   "img": "enseigne",
+   "alt": "Le logo rond de La Cuisine de Comptoir, Poitiers"
+  }
+ ],
+ "bloc2": {
+  "titre": "Avenue du Plateau des Glières",
+  "texte": "Un endroit convivial, autour de vrais produits d'artisans. Terrasse, climatisation, parking, Wi-Fi et accès pour les personnes à mobilité réduite. Nos plats se prennent aussi à emporter ou en livraison, et nous faisons traiteur.",
+  "img": "enseigne"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "mercredi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "dimanche": []
+ }
+}
