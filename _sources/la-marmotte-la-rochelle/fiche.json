@@ -1,0 +1,146 @@
+{
+ "slug": "la-marmotte-la-rochelle",
+ "famille": "restaurant",
+ "nom": "La Marmotte",
+ "activite": "Spécialités savoyardes",
+ "polices": 26,
+ "description": "La Marmotte, restaurant de spécialités savoyardes au 26 rue Admyrauld à La Rochelle, près de la Grosse Horloge : raclettes, fondues, tartiflette, croziflette et Vacherin, de septembre à avril. Horaires et réservation.",
+ "ville": "La Rochelle",
+ "adresse": "26 rue Admyrauld",
+ "cp_ville": "17000 La Rochelle",
+ "maps_dest": "46.1585879,-1.154677",
+ "tel": "+33546518275",
+ "tel_affiche": "05 46 51 82 75",
+ "email": "lamarmottelr@gmail.com",
+ "note": "4,5",
+ "avis": 743,
+ "instagram": "https://instagram.com/lamarmotte_lr",
+ "couleurs": {
+  "principale": "#2a1d14",
+  "accent": "#c8102e"
+ },
+ "hero": "fondue",
+ "hero_alt": "Vue de dessus : un caquelon de fondue savoyarde, du pain, des cornichons et une planche de jambon cru et de saucisson",
+ "hero_pos": "60% 50%",
+ "accroche": "Spécialités savoyardes, près de la Grosse Horloge",
+ "titre_lignes": [
+  "La Marmotte"
+ ],
+ "slogan": "La Savoie à La Rochelle : raclettes, fondues et tartiflettes, avec de vrais produits venus de Savoie.",
+ "offre_titre": "Les spécialités",
+ "offre_intro": "Fromages et charcuteries venus directement de Savoie. Raclettes à volonté, fondues pour deux personnes minimum.",
+ "offre": [
+  {
+   "titre": "Raclette Le Mouflon",
+   "texte": "Pommes de terre, cornichons et fromage à volonté, jambon de Savoie, rosette et noix de jambon.",
+   "prix": "25 € / pers."
+  },
+  {
+   "titre": "Raclette Le Chamois",
+   "texte": "Pommes de terre, cornichons et fromage à volonté, viande séchée, rosette et noix de jambon.",
+   "prix": "26 € / pers."
+  },
+  {
+   "titre": "Raclette L'Edelweiss",
+   "texte": "Pommes de terre, cornichons et fromage à volonté, salade aux noix et légumes de saison.",
+   "prix": "23 € / pers."
+  },
+  {
+   "titre": "Fondue savoyarde",
+   "texte": "Le mélange d'Emmental, de Comté, d'Abondance et de vin blanc de Savoie, avec pain, pommes de terre et charcuterie.",
+   "prix": "22 € / pers."
+  },
+  {
+   "titre": "Fondue forestière",
+   "texte": "La savoyarde, aux champignons.",
+   "prix": "23 € / pers."
+  },
+  {
+   "titre": "La Bourguignonne",
+   "texte": "Viande de bœuf coupée en cubes, sauces maison, pommes de terre et salade verte.",
+   "prix": "23 € / pers."
+  },
+  {
+   "titre": "Le Vacherin Mont d'Or",
+   "texte": "Cuit au four, avec pommes de terre et salade verte.",
+   "prix": "28 €"
+  },
+  {
+   "titre": "La Tartiflette",
+   "texte": "Reblochon, lardons, oignons, pommes de terre, salade verte.",
+   "prix": "17 €"
+  },
+  {
+   "titre": "La Croziflette",
+   "texte": "Avec des crozets, les pâtes savoyardes.",
+   "prix": "18 €"
+  },
+  {
+   "titre": "Tarte aux myrtilles et fondue au chocolat",
+   "texte": "Nos desserts maison, la fondue pour deux minimum.",
+   "prix": "8 €"
+  }
+ ],
+ "encart": {
+  "titre": "De septembre à avril",
+  "texte": "La Marmotte vous accueille pendant les mois froids. Réservez par téléphone au 05 46 51 82 75."
+ },
+ "photos": [
+  {
+   "img": "raclette",
+   "alt": "Une demi-meule de raclette qui fond sur des pommes de terre, sous l'appareil traditionnel"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle de La Marmotte, ses poutres rouges, ses chaises en bois sculptées en cœur et son bar en rondins",
+   "pos": "50% 55%"
+  },
+  {
+   "img": "burger",
+   "alt": "Un burger, des pommes de terre grenaille rôties et une salade verte, sur une assiette en bois"
+  },
+  {
+   "img": "salle2",
+   "alt": "Les tables en bois et les chaises de chalet sous les poutres rouges",
+   "pos": "50% 60%"
+  },
+  {
+   "img": "banquette",
+   "alt": "La banquette aux coussins rayés et les tables dressées d'assiettes en bois"
+  },
+  {
+   "img": "planche",
+   "alt": "Une planche de saucisson et de jambon cru de Savoie"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Admyrauld",
+  "texte": "À deux pas de la Grosse Horloge, dans le centre historique, un cadre de chalet : poutres rouges, chaises sculptées et bar en rondins. En couple, en famille ou entre amis. Les animaux sont les bienvenus.",
+  "img": "salle"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "19:00-21:30"
+  ],
+  "mercredi": [
+   "19:00-21:30"
+  ],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": [
+   "12:00-14:00",
+   "19:00-21:30"
+  ]
+ }
+}
