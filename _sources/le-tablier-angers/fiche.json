@@ -1,0 +1,119 @@
+{
+ "slug": "le-tablier-angers",
+ "famille": "restaurant",
+ "nom": "Le Tablier",
+ "activite": "Restaurant du midi",
+ "description": "Le Tablier, restaurant au 2 rue Bigot à Angers : déjeuner du lundi au vendredi, ardoise du jour, desserts maison, à emporter, en livraison et traiteur. Horaires et accès.",
+ "ville": "Angers",
+ "adresse": "2 rue Bigot",
+ "cp_ville": "49100 Angers",
+ "maps_dest": "47.4810078,-0.561986",
+ "tel": "+33241484064",
+ "tel_affiche": "02 41 48 40 64",
+ "email": "resto.letablier@gmail.com",
+ "note": "4,8",
+ "avis": 299,
+ "couleurs": {
+  "principale": "#2f4a2a",
+  "accent": "#e3b512"
+ },
+ "logo": "logo",
+ "hero": "oeuf",
+ "hero_alt": "Un œuf parfait sur une poêlée de champignons et un pesto d'herbes, dans une assiette turquoise",
+ "hero_pos": "60% 55%",
+ "accroche": "Restaurant du midi, rue Bigot à Angers",
+ "titre_lignes": [
+  "Le Tablier"
+ ],
+ "slogan": "Le déjeuner du lundi au vendredi, avec l'ardoise du jour.",
+ "offre_titre": "L'ardoise",
+ "offre_intro": "Elle change souvent. Un jour, on y lisait :",
+ "offre": [
+  {
+   "titre": "La soupe, le feuilleté aux champignons, la salade céleri, pommes et noix",
+   "texte": "Pour commencer.",
+   "prix": ""
+  },
+  {
+   "titre": "Filet mignon sauce moutarde",
+   "texte": "Pommes grenailles.",
+   "prix": ""
+  },
+  {
+   "titre": "Pavé de merlu",
+   "texte": "Sauce au chou rouge, nouilles japonaises.",
+   "prix": ""
+  },
+  {
+   "titre": "Dahl de lentilles",
+   "texte": "Patates douces, carottes et chèvre.",
+   "prix": ""
+  },
+  {
+   "titre": "Assiette de fromages",
+   "texte": "",
+   "prix": ""
+  },
+  {
+   "titre": "Tarte pommes et pistache, panna cotta à la vanille, café gourmand",
+   "texte": "Pour finir.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "À emporter, livré ou en traiteur",
+  "texte": "Nos plats se prennent aussi à emporter ou se font livrer, et nous proposons un service traiteur pour vos événements."
+ },
+ "photos": [
+  {
+   "img": "plat",
+   "alt": "Une pièce de viande rôtie et ses pommes grenailles persillées, dans une assiette turquoise, avec un verre de vin rouge"
+  },
+  {
+   "img": "creme-brulee",
+   "alt": "Une crème brûlée flambée dans sa cassolette en terre cuite",
+   "pos": "60% 40%"
+  },
+  {
+   "img": "pain",
+   "alt": "Une miche de pain croustillante et une baguette sur une planche, devant le mur vert"
+  },
+  {
+   "img": "cheesecake",
+   "alt": "Une part de cheesecake sur son biscuit, saupoudrée de miettes de biscuit"
+  },
+  {
+   "img": "appliques",
+   "alt": "Des appliques dorées à globes blancs et des cadres sur le mur de la salle"
+  },
+  {
+   "img": "logo",
+   "alt": "Le logo du Tablier : un verre et une bouteille dans un cercle doré sur fond vert"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Bigot",
+  "texte": "Un mur vert, des appliques dorées et une terrasse. Wi-Fi gratuit, accès pour les personnes à mobilité réduite, et vos animaux sont les bienvenus. Le restaurant se privatise pour vos événements.",
+  "img": "appliques"
+ },
+ "horaires": {
+  "lundi": [
+   "11:45-14:00"
+  ],
+  "mardi": [
+   "11:45-14:00"
+  ],
+  "mercredi": [
+   "11:45-14:00"
+  ],
+  "jeudi": [
+   "11:45-14:00"
+  ],
+  "vendredi": [
+   "11:45-14:00"
+  ],
+  "samedi": [],
+  "dimanche": []
+ },
+ "polices": 20
+}

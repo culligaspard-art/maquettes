@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "playfair-display",
+   "variable": true
+  },
+  {
+   "key": "texte",
+   "family": "mulish",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [
+   "11:45-14:00"
+  ],
+  "mardi": [
+   "11:45-14:00"
+  ],
+  "mercredi": [
+   "11:45-14:00"
+  ],
+  "jeudi": [
+   "11:45-14:00"
+  ],
+  "vendredi": [
+   "11:45-14:00"
+  ],
+  "samedi": [],
+  "dimanche": []
+ }
+}
