@@ -1,0 +1,120 @@
+{
+ "slug": "les-concessions-rouen",
+ "famille": "restaurant",
+ "nom": "Les Concessions",
+ "activite": "Restaurant asiatique",
+ "polices": 11,
+ "description": "Les Concessions, restaurant asiatique au 150 rue Eau de Robec à Rouen : gyozas, okonomiyaki, pho, yakitori, riz sautés et cuisine végétarienne, dans un lieu atypique. Horaires et réservation.",
+ "ville": "Rouen",
+ "adresse": "150 rue Eau de Robec",
+ "cp_ville": "76000 Rouen",
+ "maps_dest": "49.4414876,1.1013928",
+ "tel": "+33982582491",
+ "tel_affiche": "09 82 58 24 91",
+ "email": "lesconcessions@gmail.com",
+ "note": "4,6",
+ "avis": 369,
+ "instagram": "https://www.instagram.com/lesconcessions",
+ "couleurs": {
+  "principale": "#15233a",
+  "accent": "#e8b04a"
+ },
+ "hero": "riz",
+ "hero_alt": "Deux assiettes de riz garni d'un œuf au plat : bœuf haché aux herbes et haricots verts, edamame, tomate, concombre et carottes",
+ "hero_pos": "50% 60%",
+ "accroche": "Restaurant asiatique, rue Eau de Robec à Rouen",
+ "titre_lignes": [
+  "Les",
+  "Concessions"
+ ],
+ "slogan": "Un restaurant atypique dans un lieu romantique, rue Eau de Robec : des recettes asiatiques savoureuses et fraîchement préparées.",
+ "offre_titre": "La cuisine",
+ "offre_intro": "Des recettes savoureuses et fraîchement préparées, et une cuisine végétarienne.",
+ "offre": [
+  {
+   "titre": "Gyozas",
+   "texte": "Grillés en galette dentelle, avec leur sauce.",
+   "prix": ""
+  },
+  {
+   "titre": "Riz et œuf au plat",
+   "texte": "Bœuf haché aux herbes, poulet sauce, edamame, tomate et concombre.",
+   "prix": ""
+  },
+  {
+   "titre": "Pho",
+   "texte": "Le bouillon, les herbes, les pousses de soja et les cacahuètes.",
+   "prix": ""
+  },
+  {
+   "titre": "Okonomiyaki",
+   "texte": "La crêpe japonaise, garnie et gratinée.",
+   "prix": ""
+  },
+  {
+   "titre": "Végétarien",
+   "texte": "Une alimentation saine et gourmande, pour tous.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Vos événements privés",
+  "texte": "Nous accueillons aussi vos événements privés. Réservez par téléphone ou écrivez-nous."
+ },
+ "photos": [
+  {
+   "img": "gyozas",
+   "alt": "Des gyozas grillés en galette dentelle sur une ardoise, et leur sauce"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle, ses fauteuils en velours vert, ses tables rouges et le bar devant la fresque des ruelles",
+   "pos": "50% 50%"
+  },
+  {
+   "img": "lampe",
+   "alt": "Des gyozas, un verre et une rose, sous une lampe de banquier verte"
+  },
+  {
+   "img": "soupe",
+   "alt": "Un bol de pho aux herbes, pousses de soja et cacahuètes, vu de dessus"
+  },
+  {
+   "img": "fenetre",
+   "alt": "Deux assiettes de riz et œuf au plat sur une table en bois, près de la fenêtre"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade à colombages des Concessions et sa terrasse aux chaises rouges sous la neige"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Eau de Robec",
+  "texte": "Une façade à colombages, des fauteuils en velours vert, une fresque de ruelles asiatiques derrière le bar, et une terrasse. Le restaurant se privatise pour vos événements.",
+  "img": "fresque"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-14:30",
+   "19:00-22:30"
+  ],
+  "mercredi": [
+   "12:00-14:30",
+   "19:00-22:30"
+  ],
+  "jeudi": [
+   "12:00-14:30",
+   "19:00-22:30"
+  ],
+  "vendredi": [
+   "12:00-14:30",
+   "19:00-23:00"
+  ],
+  "samedi": [
+   "12:00-14:30",
+   "19:00-23:00"
+  ],
+  "dimanche": []
+ }
+}
