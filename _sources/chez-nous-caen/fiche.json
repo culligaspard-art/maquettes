@@ -1,0 +1,117 @@
+{
+ "slug": "chez-nous-caen",
+ "famille": "patisserie",
+ "nom": "Chez Nous",
+ "nom_plaque": "Chez Nous",
+ "ruban": "café, cantine, brunch",
+ "activite": "Coffee shop, cantine et brunch",
+ "description": "Chez Nous, coffee shop au 28 rue Saint-Pierre à Caen : café, pâtisseries et gourmandises faites maison, plat salé le midi, brunch le week-end, sur place ou à emporter. Horaires et accès.",
+ "ville": "Caen",
+ "adresse": "28 rue Saint-Pierre",
+ "cp_ville": "14000 Caen",
+ "maps_dest": "49.1837617,-0.3626843",
+ "tel": "+33683315710",
+ "tel_affiche": "06 83 31 57 10",
+ "email": "contact.cheznouscafe@gmail.com",
+ "note": "4,8",
+ "avis": 443,
+ "instagram": "https://www.instagram.com/chez.nous.cafe/",
+ "couleurs": {
+  "principale": "#3f5a3c",
+  "accent": "#f2b8b5"
+ },
+ "hero": "brioche",
+ "hero_alt": "Une brioche perdue dorée, nappée de chocolat et de brownie émietté, sur une assiette mouchetée de bleu",
+ "hero_pos": "50% 45%",
+ "accroche": "Coffee shop, cantine et brunch, rue Saint-Pierre à Caen",
+ "titre_lignes": [
+  "Chez Nous"
+ ],
+ "slogan": "Un bon café, une pâtisserie maison, un plat salé le midi, et le brunch le week-end.",
+ "offre_titre": "Au comptoir",
+ "offre_intro": "Les boissons et les gourmandises, sucrées comme salées, sont faites maison.",
+ "offre": [
+  {
+   "titre": "Le café",
+   "texte": "Latte, matcha glacé, citronnade, à boire sur place ou à emporter.",
+   "prix": ""
+  },
+  {
+   "titre": "Les gourmandises",
+   "texte": "Cookies, brownies, cakes et brioche perdue.",
+   "prix": ""
+  },
+  {
+   "titre": "La cantine du midi",
+   "texte": "Un plat salé qui change, burger, dahl ou banh mi.",
+   "prix": ""
+  },
+  {
+   "titre": "Le brunch du week-end",
+   "texte": "En formule ou à la carte, pour toutes les faims.",
+   "prix": ""
+  }
+ ],
+ "photos": [
+  {
+   "img": "latte",
+   "alt": "Un latte au cœur de mousse dans une tasse rose, et un cookie en arrière-plan",
+   "titre": "Un latte"
+  },
+  {
+   "img": "plateau",
+   "alt": "Un plateau avec un cake, un latte et un matcha glacé, devant le logo Chez Nous peint au mur",
+   "titre": "Un goûter"
+  },
+  {
+   "img": "burger",
+   "alt": "Un burger, une salade, un brownie, un cookie et des boissons sur un plateau",
+   "titre": "La cantine"
+  },
+  {
+   "img": "brioche",
+   "alt": "La brioche perdue au chocolat et au brownie",
+   "titre": "La brioche perdue"
+  },
+  {
+   "img": "comptoir",
+   "alt": "Le comptoir, ses bocaux, ses étagères et le logo à la tasse rose sur le mur vert",
+   "titre": "Le comptoir"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture verte de Chez Nous et sa terrasse aux chaises vertes, rue Saint-Pierre",
+   "titre": "La terrasse"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Saint-Pierre",
+  "texte": "Un coffee shop où l'on peut travailler, lire, ou simplement passer du temps avec ses proches. Une terrasse, le Wi-Fi gratuit, et les animaux sont les bienvenus.",
+  "img": "facade",
+  "alt": "La devanture verte de Chez Nous et sa terrasse"
+ },
+ "commande": {
+  "titre": "Le brunch du week-end",
+  "texte": "Le samedi et le dimanche, notre offre se concentre sur le brunch, en formule ou à la carte. Réservez votre table.",
+  "img": "logo"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "10:00-18:00"
+  ],
+  "jeudi": [
+   "10:00-18:00"
+  ],
+  "vendredi": [
+   "10:00-18:00"
+  ],
+  "samedi": [
+   "10:30-18:00"
+  ],
+  "dimanche": [
+   "10:30-16:30"
+  ]
+ }
+}
