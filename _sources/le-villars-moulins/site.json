@@ -1,0 +1,35 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "chango",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "work-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "10:00-21:30"
+  ],
+  "mercredi": [
+   "10:00-21:30"
+  ],
+  "jeudi": [
+   "10:00-21:30"
+  ],
+  "vendredi": [
+   "10:00-21:30"
+  ],
+  "samedi": [
+   "10:00-21:30"
+  ],
+  "dimanche": [
+   "10:00-21:30"
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "slug": "le-villars-moulins",
+ "famille": "emporter",
+ "nom": "Le Villars",
+ "activite": "Kebab, bar, brasserie",
+ "description": "Le Villars, kebab, bar et brasserie au 29 avenue Général Leclerc à Moulins, à deux pas de la gare : kebabs, sandwichs, tacos, burgers, assiettes, viandes et salades, sur place ou à emporter. Carte et prix.",
+ "ville": "Moulins",
+ "adresse": "29 avenue Général Leclerc",
+ "cp_ville": "03000 Moulins",
+ "maps_dest": "46.5617811,3.3379446",
+ "tel": "+33987511314",
+ "tel_affiche": "09 87 51 13 14",
+ "email": "brasserielevillars@gmail.com",
+ "note": "4,7",
+ "avis": 196,
+ "couleurs": {
+  "principale": "#1c2c57",
+  "accent": "#d9a441"
+ },
+ "hero": "assiettes",
+ "hero_alt": "Vue de dessus : une assiette kebab avec frites et crudités, un kebab en pain, une bavette et des frites",
+ "accroche": "Kebab, bar et brasserie, quartier Gare à Moulins",
+ "titre_lignes": [
+  "Le",
+  "Villars"
+ ],
+ "slogan": "Une pause gourmande à deux pas de la gare : un café, un repas, ou le match avec une bière bien fraîche.",
+ "offre_titre": "La carte",
+ "offre_intro": "Prix seul, puis en menu avec frites et une canette.",
+ "offre_groupes": [
+  {
+   "titre": "Kebabs et sandwichs",
+   "items": [
+    {
+     "titre": "Kebab",
+     "texte": "En galette ou en pain. Menu 9,50 €",
+     "prix": "6,50 €"
+    },
+    {
+     "titre": "Maxi kebab",
+     "texte": "Menu 10,50 €",
+     "prix": "7,50 €"
+    },
+    {
+     "titre": "Giga kebab",
+     "texte": "Menu 13,50 €",
+     "prix": "10,50 €"
+    },
+    {
+     "titre": "L'Américain",
+     "texte": "Deux steaks de 45 g, cheddar. Menu 10,00 €",
+     "prix": "7,00 €"
+    },
+    {
+     "titre": "Chicken",
+     "texte": "Poulet mariné, cheddar. Menu 10,00 €",
+     "prix": "7,00 €"
+    },
+    {
+     "titre": "Wrap tenders",
+     "texte": "Menu 10,00 €",
+     "prix": "7,00 €"
+    },
+    {
+     "titre": "Paninis",
+     "texte": "Fromage, kebab, steak ou poulet. Menu 10,00 €",
+     "prix": "7,00 €"
+    }
+   ]
+  },
+  {
+   "titre": "Tacos et burgers",
+   "items": [
+    {
+     "titre": "Tacos classic",
+     "texte": "Une viande au choix : kebab, poulet ou steak. Menu 10,00 €",
+     "prix": "7,00 €"
+    },
+    {
+     "titre": "Tacos maxi",
+     "texte": "Deux viandes. Menu 13,50 €",
+     "prix": "10,50 €"
+    },
+    {
+     "titre": "L'Original",
+     "texte": "Pain bun, steak de 150 g, fromage, sauce ketchup et mayonnaise, cornichon, salade, tomate, oignon. Menu 11,50 €",
+     "prix": "9,00 €"
+    },
+    {
+     "titre": "Le Chicken",
+     "texte": "Pain bun, filet de poulet, sauce, salade, tomate, oignon et oignons frits. Menu 11,50 €",
+     "prix": "9,00 €"
+    },
+    {
+     "titre": "Chèvre miel",
+     "texte": "Pain bun, steak de 150 g, chèvre et miel. Menu 11,50 €",
+     "prix": "9,00 €"
+    },
+    {
+     "titre": "Le Veggie",
+     "texte": "Pain bun, steak végétal, salade, tomate, oignon, mayonnaise vegan. Menu 11,50 €",
+     "prix": "9,00 €"
+    }
+   ]
+  },
+  {
+   "titre": "Assiettes et brasserie",
+   "items": [
+    {
+     "titre": "Assiette kebab",
+     "texte": "Crudités et frites. Menu 11,50 €",
+     "prix": "10,00 €"
+    },
+    {
+     "titre": "Assiette chicken",
+     "texte": "Crudités et frites. Menu 14,00 €",
+     "prix": "12,50 €"
+    },
+    {
+     "titre": "Assiette mixte",
+     "texte": "Trois viandes, crudités et frites. Menu 15,00 €",
+     "prix": "13,50 €"
+    },
+    {
+     "titre": "Entrecôte",
+     "texte": "Crudités et frites.",
+     "prix": "15,40 €"
+    },
+    {
+     "titre": "Bavette",
+     "texte": "Crudités et frites.",
+     "prix": "14,30 €"
+    },
+    {
+     "titre": "Steak façon bouchère",
+     "texte": "Crudités et frites.",
+     "prix": "10,50 €"
+    },
+    {
+     "titre": "Salade César",
+     "texte": "Poulet, laitue, croûtons, parmesan.",
+     "prix": "9,90 €"
+    },
+    {
+     "titre": "Salade végétarienne",
+     "texte": "Galette de pomme de terre, crudités, chèvre, sauce balsamique.",
+     "prix": "8,90 €"
+    }
+   ]
+  },
+  {
+   "titre": "Box, enfants et desserts",
+   "items": [
+    {
+     "titre": "Solo time",
+     "texte": "6 wings, 5 tenders ou 5 manchons, et une sauce.",
+     "prix": "6,90 €"
+    },
+    {
+     "titre": "Duo time",
+     "texte": "10 tenders, 10 manchons ou 11 wings, et une sauce.",
+     "prix": "13,50 €"
+    },
+    {
+     "titre": "Party time",
+     "texte": "22 wings ou 20 tenders ou 20 manchons, et une sauce.",
+     "prix": "23,90 €"
+    },
+    {
+     "titre": "Menu enfant",
+     "texte": "5 nuggets, des frites et une boisson.",
+     "prix": "9,00 €"
+    },
+    {
+     "titre": "Moelleux au chocolat ou tiramisu",
+     "prix": "3,00 €"
+    },
+    {
+     "titre": "Cheesecake",
+     "prix": "3,90 €"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "k": "Sur place",
+   "v": "ou à emporter, et en terrasse"
+  },
+  {
+   "k": "Événements",
+   "v": "le restaurant se privatise, demandez-nous"
+  }
+ ],
+ "moment": {
+  "titre": "Quartier Gare",
+  "intro": "Un train à prendre, une pause-café, une pause-repas, ou la Ligue des champions sur grand écran : vous êtes les bienvenus.",
+  "items": [
+   {
+    "img": "comptoir",
+    "titre": "Le comptoir",
+    "texte": "Notre nom gravé dans le bois.",
+    "alt": "Le comptoir en bois du Villars, avec le nom « Le Villars » gravé en relief"
+   },
+   {
+    "img": "salle",
+    "titre": "La salle",
+    "texte": "Des tables en bois, de grandes fenêtres sur la rue.",
+    "alt": "La salle du Villars, ses tables en bois, ses grandes fenêtres et l'enseigne « Place de l'apéro »"
+   },
+   {
+    "img": "assiettes",
+    "titre": "Les assiettes",
+    "texte": "Kebab, frites, crudités, et la viande grillée.",
+    "alt": "Une assiette kebab avec frites et crudités, vue de dessus"
+   }
+  ]
+ },
+ "photos": [
+  {
+   "img": "comptoir",
+   "alt": "Le comptoir en bois du Villars"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle du Villars"
+  },
+  {
+   "img": "assiettes",
+   "alt": "Une assiette kebab"
+  }
+ ],
+ "etapes": [
+  {
+   "titre": "Choisissez",
+   "texte": "Kebab, tacos, burger ou assiette : toute la carte est ci-dessus."
+  },
+  {
+   "titre": "Appelez",
+   "texte": "Au 09 87 51 13 14, aux heures d'ouverture."
+  },
+  {
+   "titre": "Passez la chercher",
+   "texte": "Au 29 avenue Général Leclerc, à deux pas de la gare."
+  }
+ ],
+ "commande_intro": "Par téléphone, puis vous passez la chercher, ou vous mangez sur place.",
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "10:00-21:30"
+  ],
+  "mercredi": [
+   "10:00-21:30"
+  ],
+  "jeudi": [
+   "10:00-21:30"
+  ],
+  "vendredi": [
+   "10:00-21:30"
+  ],
+  "samedi": [
+   "10:00-21:30"
+  ],
+  "dimanche": [
+   "10:00-21:30"
+  ]
+ }
+}
