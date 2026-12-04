@@ -1,0 +1,138 @@
+{
+ "slug": "la-table-du-palais-caen",
+ "famille": "restaurant",
+ "nom": "La Table du Palais",
+ "activite": "Cuisine française de saison",
+ "polices": 10,
+ "description": "La Table du Palais, restaurant de cuisine française de saison au 10 place Gardin à Caen : le chef Freddy Brard, menu du midi, carte, terrasse et plats à emporter. Horaires et réservation.",
+ "ville": "Caen",
+ "adresse": "10 place Gardin",
+ "cp_ville": "14000 Caen",
+ "maps_dest": "49.1789411,-0.3669309",
+ "tel": "+33231082000",
+ "tel_affiche": "02 31 08 20 00",
+ "email": "latabledupalaiscaen@gmail.com",
+ "note": "5,0",
+ "avis": 103,
+ "facebook": "https://www.facebook.com/LaTableduPalaisCaen/",
+ "instagram": "https://www.instagram.com/latabledupalais_caen/",
+ "couleurs": {
+  "principale": "#26352c",
+  "accent": "#b8603e"
+ },
+ "hero": "ballottine",
+ "hero_alt": "Une ballottine de volaille farcie aux morilles, sur une purée maison, champignons et jus",
+ "hero_pos": "50% 35%",
+ "accroche": "Cuisine française de saison, place Gardin à Caen",
+ "titre_lignes": [
+  "La Table",
+  "du Palais"
+ ],
+ "slogan": "Le goût au cœur de chaque assiette : une cuisine sincère, travaillée et accessible, où les sauces sont à l'honneur.",
+ "offre_titre": "La carte",
+ "offre_intro": "Le midi : plat du moment 12 €, entrée et plat ou plat et dessert 18,90 €, les trois 24,90 €. Le soir, le Menu du Palais à 36,90 €.",
+ "offre": [
+  {
+   "titre": "Saumon gravlax",
+   "texte": "Crème acidulée, yuzu.",
+   "prix": "12 €"
+  },
+  {
+   "titre": "Œuf parfait",
+   "texte": "Crème infusée au lard, petits croûtons.",
+   "prix": "8 €"
+  },
+  {
+   "titre": "Grand tartare de saumon",
+   "texte": "Salade, frites fraîches.",
+   "prix": "19 €"
+  },
+  {
+   "titre": "Saint-Jacques façon dieppoise",
+   "texte": "Espuma coquillage.",
+   "prix": "23 €"
+  },
+  {
+   "titre": "Magret de canard",
+   "texte": "Grenailles rôties, purée de carottes, jus corsé.",
+   "prix": "23 €"
+  },
+  {
+   "titre": "Ballottine de volaille farcie aux morilles",
+   "texte": "Purée maison, jus aux champignons.",
+   "prix": "21 €"
+  },
+  {
+   "titre": "Pavlova ananas",
+   "texte": "Sorbet coco, caramel passion.",
+   "prix": "10 €"
+  },
+  {
+   "titre": "Mille-feuille",
+   "texte": "Crème légère vanille, caramel beurre salé.",
+   "prix": "10 €"
+  }
+ ],
+ "encart": {
+  "titre": "En fin d'après-midi",
+  "texte": "Notre terrasse ensoleillée, autour d'un verre et de tapas. Et des plats à emporter pour les soirées tranquilles."
+ },
+ "photos": [
+  {
+   "img": "tartare",
+   "alt": "Un grand tartare de saumon aux croûtons, radis, pickles d'oignon rouge et herbes, dans une assiette rainurée"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture de La Table du Palais, son enseigne ronde vert sauge et sa terrasse",
+   "pos": "50% 30%"
+  },
+  {
+   "img": "volaille",
+   "alt": "Une volaille rôtie, une purée et un jus, vue de dessus"
+  },
+  {
+   "img": "veloute",
+   "alt": "Un velouté vert, burrata, concombre et croûtons, dans un bol en grès"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un dessert aux framboises et meringues, sous une tuile en nid d'abeille"
+  },
+  {
+   "img": "ballottine",
+   "alt": "La ballottine de volaille aux morilles"
+  }
+ ],
+ "bloc2": {
+  "titre": "Place Gardin",
+  "texte": "En cuisine, Freddy Brard, quatorze ans de métier, de la brasserie au trois étoiles. En salle, Cloé Brenner et Agathe Olivier vous accueillent. Déjeuner entre collègues, dîner en famille, événements privés ou professionnels.",
+  "img": "facade"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-14:00"
+  ],
+  "mardi": [
+   "12:00-14:00",
+   "19:00-21:00"
+  ],
+  "mercredi": [
+   "12:00-14:00",
+   "19:00-21:00"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-21:00"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-21:00"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-21:00"
+  ],
+  "dimanche": []
+ }
+}
