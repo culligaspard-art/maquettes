@@ -18,7 +18,8 @@
 .produits__head{display:grid;gap:1rem;margin-bottom:3rem}
 @media (min-width:900px){.produits__head{grid-template-columns:1fr 1fr;align-items:end}}
 .etal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2vw,1.5rem)}
-@media (min-width:900px){.etal{grid-template-columns:repeat(3,1fr)}}
+.etal li:last-child:nth-child(odd){grid-column:span 2}
+@media (min-width:900px){.etal{grid-template-columns:repeat(3,1fr)}.etal li:last-child:nth-child(odd){grid-column:auto}}
 .etal li{background:var(--fond);border-radius:1rem;overflow:hidden;box-shadow:0 1px 0 var(--trait)}
 .etal img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .etal div{padding:1rem 1.1rem 1.2rem}
