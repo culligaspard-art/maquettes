@@ -1,0 +1,105 @@
+{
+ "slug": "versus-limoges",
+ "famille": "restaurant",
+ "nom": "VerSus",
+ "activite": "Restaurant et cave à manger",
+ "polices": 14,
+ "description": "VerSus, restaurant et cave à manger au 3 place Denis Dussoubs à Limoges : déjeuner du lundi au samedi sauf mercredi, cave à manger les jeudis, vendredis et samedis soir, apéritifs dînatoires, afterworks et anniversaires. Horaires et réservation.",
+ "ville": "Limoges",
+ "adresse": "3 place Denis Dussoubs",
+ "cp_ville": "87000 Limoges",
+ "maps_dest": "45.8325775,1.255672",
+ "tel": "+33769915182",
+ "tel_affiche": "07 69 91 51 82",
+ "email": "versuslimoges@gmail.com",
+ "note": "4,9",
+ "avis": 485,
+ "facebook": "https://www.facebook.com/VerSus.Limoges",
+ "instagram": "https://www.instagram.com/versus_limoges",
+ "couleurs": {
+  "principale": "#1d1b1c",
+  "accent": "#d9a3a0"
+ },
+ "hero": "magret",
+ "hero_alt": "Un magret de canard rôti et quadrillé, avec des framboises, des radis et sa sauce",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant et cave à manger, place Denis Dussoubs à Limoges",
+ "titre_lignes": [
+  "VerSus"
+ ],
+ "slogan": "Le midi, un restaurant. Le jeudi, le vendredi et le samedi soir, une cave à manger.",
+ "offre_titre": "Chez nous",
+ "offre_intro": "Restaurant, bar à vin, apéritif dînatoire, afterwork, anniversaire.",
+ "offre": [
+  {
+   "titre": "Le déjeuner",
+   "texte": "Le midi, du lundi au samedi, sauf le mercredi.",
+   "prix": ""
+  },
+  {
+   "titre": "La cave à manger",
+   "texte": "Le jeudi, le vendredi et le samedi soir, dès 19 h : comme un bar à vin, où l'on mange autre chose que la classique planche de charcuterie.",
+   "prix": ""
+  },
+  {
+   "titre": "Un verre, en solo ou à plusieurs",
+   "texte": "Un bon moment autour d'un verre de vin ou d'un cocktail, en solo, en duo, ou plus si affinités.",
+   "prix": ""
+  },
+  {
+   "titre": "Anniversaires, groupes et mariages",
+   "texte": "Événements privés et réceptions : demandez-nous notre menu des fêtes pour les groupes.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "L'atelier biscuits de Noël",
+  "texte": "Tout le mois de décembre, chaque mercredi, Vanessa vous propose de partager un moment de gourmandise avec votre enfant. Uniquement sur réservation."
+ },
+ "photos": [
+  {
+   "img": "saumon",
+   "alt": "Un pavé de saumon à l'aneth, des bâtonnets de pomme verte, des perles et une tuile croustillante, sur une assiette ovale"
+  },
+  {
+   "img": "salle-rose",
+   "alt": "Une table dressée avec un bouquet de fleurs, entourée de fauteuils en velours rose, sous une fenêtre en arche",
+   "pos": "50% 55%"
+  },
+  {
+   "img": "canard",
+   "alt": "Des tranches de canard, des quenelles orangées, des choux de Bruxelles rôtis, des pignons et un jus réduit"
+  },
+  {
+   "img": "tartelette",
+   "alt": "Une tartelette longue garnie de crème, de fruits pochés, d'éclats de pistache et de feuille d'or"
+  }
+ ],
+ "bloc2": {
+  "titre": "Place Denis Dussoubs",
+  "texte": "Des murs noirs, du parquet, des fauteuils en velours rose et une terrasse. La salle est accessible aux personnes à mobilité réduite.",
+  "img": "salle-rose"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-13:30"
+  ],
+  "mardi": [
+   "12:00-13:30"
+  ],
+  "mercredi": [],
+  "jeudi": [
+   "12:00-13:30",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "12:00-13:45",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ }
+}
