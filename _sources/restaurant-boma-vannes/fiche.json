@@ -1,0 +1,114 @@
+{
+ "slug": "restaurant-boma-vannes",
+ "famille": "restaurant",
+ "nom": "Boma",
+ "activite": "Restaurant",
+ "polices": 5,
+ "description": "Boma, restaurant au 15 place Maurice Marchais à Vannes : une carte courte, des produits frais et de saison, du mardi au samedi. Horaires et réservation.",
+ "ville": "Vannes",
+ "adresse": "15 place Maurice Marchais",
+ "cp_ville": "56000 Vannes",
+ "maps_dest": "47.6579898,-2.7607846",
+ "tel": "+33297476982",
+ "tel_affiche": "02 97 47 69 82",
+ "email": "boma.vannes@gmail.com",
+ "note": "5,0",
+ "avis": 262,
+ "couleurs": {
+  "principale": "#305359",
+  "accent": "#e9dcc0"
+ },
+ "logo": "logo",
+ "hero": "tartare",
+ "hero_alt": "Une cuillerée de poisson cru, betterave, fromage frais, croûtons et pousses, au-dessus de l'assiette",
+ "hero_pos": "50% 40%",
+ "accroche": "Restaurant, place Maurice Marchais à Vannes",
+ "titre_lignes": [
+  "Boma"
+ ],
+ "slogan": "Un joli petit restaurant en sous-sol, au cœur de Vannes : une carte courte, des produits frais et de saison.",
+ "offre_titre": "La table",
+ "offre_intro": "Servie midi et soir du mardi au samedi, sauf le jeudi midi.",
+ "offre": [
+  {
+   "titre": "Le déjeuner",
+   "texte": "Un menu du midi qui change au fil des semaines.",
+   "prix": ""
+  },
+  {
+   "titre": "La carte",
+   "texte": "Quelques entrées, plats et desserts, au rythme des saisons.",
+   "prix": ""
+  },
+  {
+   "titre": "Le foie gras à emporter",
+   "texte": "Préparé en cuisine, à emporter chez vous.",
+   "prix": ""
+  },
+  {
+   "titre": "Vos événements privés",
+   "texte": "Le restaurant vous accueille pour vos événements.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Claire et Maxime",
+  "texte": "Claire (BO) vous accueille avec son plus beau sourire. Maxime (MA), passionné depuis toujours, cuisine des plats gourmands, faits avec amour."
+ },
+ "photos": [
+  {
+   "img": "poisson",
+   "alt": "Un filet de poisson à la peau grillée, petits pois, carottes et asperges rôties, sauce au beurre"
+  },
+  {
+   "img": "chef",
+   "alt": "En cuisine, une sauce versée à la cuillère sur un bol, en noir et blanc",
+   "pos": "50% 60%"
+  },
+  {
+   "img": "boeuf",
+   "alt": "Une pièce de bœuf tranchée sur une purée, jus et pousses, près de la fenêtre",
+   "pos": "50% 70%"
+  },
+  {
+   "img": "dessert",
+   "alt": "Un dessert dressé à la cuillère : quenelle, crèmes jaunes et kiwi",
+   "pos": "50% 75%"
+  },
+  {
+   "img": "ardoise",
+   "alt": "L'ardoise du restaurant au pied de l'escalier, devant le mur de pierre"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade bleu canard du restaurant Boma, place Maurice Marchais"
+  }
+ ],
+ "bloc2": {
+  "titre": "Place Maurice Marchais",
+  "texte": "Une façade bleu canard au cœur du centre-ville, un escalier, et une salle en sous-sol aux murs de pierre. Le Wi-Fi est gratuit ; les animaux ne sont pas admis."
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "mercredi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "jeudi": [
+   "19:00-21:00"
+  ],
+  "vendredi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "samedi": [
+   "12:00-13:30",
+   "19:00-21:00"
+  ],
+  "dimanche": []
+ }
+}
