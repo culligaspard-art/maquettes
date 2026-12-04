@@ -1,0 +1,103 @@
+{
+ "slug": "maison-morin-le-mans",
+ "famille": "commerce",
+ "nom": "Maison Morin",
+ "activite": "Boucherie, charcuterie, traiteur",
+ "description": "Maison Morin, boucherie, charcuterie et traiteur au 402 avenue du Docteur Jean Mac au Mans, dirigée par Virginie et Thierry Morin, Meilleur Ouvrier de France boucherie 2018. Horaires et accès.",
+ "ville": "Le Mans",
+ "adresse": "402 avenue du Docteur Jean Mac",
+ "cp_ville": "72100 Le Mans",
+ "maps_dest": "47.9757395,0.2365735",
+ "tel": "+33243843533",
+ "tel_affiche": "02 43 84 35 33",
+ "email": "sasmaisonmorin@gmail.com",
+ "note": "4,7",
+ "avis": 102,
+ "facebook": "https://www.facebook.com/MaisonMorinThierry",
+ "instagram": "https://www.instagram.com/morinmaison/",
+ "couleurs": {
+  "principale": "#2b2d33",
+  "accent": "#a33a2c"
+ },
+ "hero": "devanture",
+ "hero_alt": "La devanture de Maison Morin : l'enseigne « Boucherie Charcuterie Traiteur » et le blason « Thierry Morin, Meilleur Ouvrier de France »",
+ "hero_pos": "40% 60%",
+ "hero_legende": "402 avenue du Docteur Jean Mac",
+ "accroche": "Boucherie, charcuterie et traiteur au Mans",
+ "titre_lignes": [
+  "Maison",
+  "Morin"
+ ],
+ "slogan": "Bienvenue chez votre Meilleur Ouvrier de France : Virginie et Thierry Morin, MOF boucherie 2018.",
+ "offre_titre": "À l'étal",
+ "offre_intro": "Savoir-faire, qualité et passion au service de vos papilles.",
+ "offre": [
+  {
+   "titre": "Boucherie",
+   "texte": "Les viandes à la coupe"
+  },
+  {
+   "titre": "Charcuterie",
+   "texte": "Saucisses et préparations maison"
+  },
+  {
+   "titre": "Brochettes et marinades",
+   "texte": "Prêtes à griller"
+  },
+  {
+   "titre": "Traiteur",
+   "texte": "Pamplemousses garnis, entrées et plats pour vos réceptions"
+  }
+ ],
+ "photos": [
+  {
+   "img": "brochettes",
+   "titre": "Les brochettes",
+   "texte": "Poulet et bœuf marinés, aux poivrons.",
+   "alt": "Des brochettes de poulet et de bœuf marinées, aux poivrons colorés"
+  },
+  {
+   "img": "barbecue",
+   "titre": "Le barbecue",
+   "texte": "Côtes marinées, saucisses blanches, brochettes.",
+   "alt": "Un plateau de côtes marinées, deux saucisses blanches et des brochettes"
+  },
+  {
+   "img": "vitrine",
+   "titre": "La vitrine",
+   "texte": "Rôtis ficelés, paupiettes, cordons bleus et saucisses.",
+   "alt": "La vitrine réfrigérée : rôtis ficelés, paupiettes, cordons bleus, côtes et saucisses",
+   "pos": "50% 50%"
+  }
+ ],
+ "bloc2": {
+  "titre": "Meilleur Ouvrier de France",
+  "texte": "Thierry Morin a obtenu le titre de Meilleur Ouvrier de France en boucherie en 2018. Avec Virginie, il dirige la maison, Maître Artisan. Climatisation, parking, accès pour les personnes à mobilité réduite, et tout se prend à emporter.",
+  "img": "pamplemousses",
+  "alt": "Des demi-pamplemousses garnis de salade de crabe, citron, tomate cerise, olive et persil"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "08:30-13:00",
+   "15:30-19:00"
+  ],
+  "mercredi": [
+   "08:30-13:00",
+   "15:30-19:00"
+  ],
+  "jeudi": [
+   "08:30-13:00",
+   "15:30-19:00"
+  ],
+  "vendredi": [
+   "08:30-13:00",
+   "15:30-19:00"
+  ],
+  "samedi": [
+   "08:30-13:00",
+   "15:30-19:00"
+  ],
+  "dimanche": []
+ }
+}
