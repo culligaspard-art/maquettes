@@ -1,0 +1,132 @@
+{
+ "slug": "la-table-des-copains-tours",
+ "famille": "restaurant",
+ "nom": "La Table des Copains",
+ "activite": "Bistrot",
+ "description": "La Table des Copains, bistrot au 1 place des Halles à Tours : cuisine du moment, assiettes à partager le soir et le week-end, formules le midi en semaine. Horaires et réservation.",
+ "ville": "Tours",
+ "adresse": "1 place des Halles",
+ "cp_ville": "37000 Tours",
+ "maps_dest": "47.3924507,0.6789907",
+ "tel": "+33247362319",
+ "tel_affiche": "02 47 36 23 19",
+ "email": "ltdctourshalles@gmail.com",
+ "note": "4,9",
+ "avis": 30,
+ "couleurs": {
+  "principale": "#1c1c1c",
+  "accent": "#8d9b7a"
+ },
+ "logo": "monogramme",
+ "hero": "cote-de-boeuf",
+ "hero_alt": "Une côte de bœuf tranchée dans sa poêle, des pommes de terre grenaille rôties et des verres de vin rouge, entre copains",
+ "hero_pos": "50% 45%",
+ "accroche": "Bistrot place des Halles, à Tours",
+ "titre_lignes": [
+  "La Table",
+  "des Copains"
+ ],
+ "slogan": "Le goût du moment, entre copains : une cuisine de passionnés, un comptoir animé et des canons à partager.",
+ "offre_titre": "À table",
+ "offre_intro": "Notre carte du moment. Le midi en semaine, hors jours fériés : entrée et plat ou plat et dessert 24 €, entrée, plat et dessert 29 €.",
+ "offre": [
+  {
+   "titre": "Escargots, cancoillotte, thym",
+   "texte": "En entrée.",
+   "prix": "9 €"
+  },
+  {
+   "titre": "Œuf meurette",
+   "texte": "En entrée.",
+   "prix": "9 €"
+  },
+  {
+   "titre": "Joue de bœuf confite",
+   "texte": "Purée et chips de panais.",
+   "prix": "19 €"
+  },
+  {
+   "titre": "Effiloché de cochon",
+   "texte": "Frites de patate douce.",
+   "prix": "18 €"
+  },
+  {
+   "titre": "Omble chevalier",
+   "texte": "Mousseline de carotte, carotte glacée, fumet de poisson à l'estragon.",
+   "prix": "20 €"
+  },
+  {
+   "titre": "Célerisotto",
+   "texte": "Crumble au parmesan, gel pomme et xérès.",
+   "prix": "18 €"
+  },
+  {
+   "titre": "Côte de bœuf",
+   "texte": "En suggestion, au poids.",
+   "prix": "8 € les 100 g"
+  },
+  {
+   "titre": "Trois fromages du moment",
+   "texte": "",
+   "prix": "10 €"
+  },
+  {
+   "titre": "Millefeuille poire chocolat, crème brûlée à la fève tonka, tatin de pommes",
+   "texte": "Nos desserts.",
+   "prix": "9 €"
+  }
+ ],
+ "encart": {
+  "titre": "À partager, le soir et le week-end",
+  "texte": "Couteaux en persillade, terrine de cochon, cœurs de canard à la crème d'ail, croq'truffe, rillons, et le Mont d'Or aux grenailles."
+ },
+ "photos": [
+  {
+   "img": "poireaux",
+   "alt": "Des poireaux fondants aux noisettes torréfiées et aux jeunes pousses, avec un verre de vin blanc"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture noire de La Table des Copains, place des Halles, avec son enseigne et ses lampes",
+   "pos": "50% 40%"
+  },
+  {
+   "img": "cave",
+   "alt": "Les étagères de bouteilles de la cave, éclairées en fond de salle",
+   "pos": "50% 40%"
+  },
+  {
+   "img": "monogramme",
+   "alt": "Le monogramme TDC de La Table des Copains sur fond vert sauge"
+  }
+ ],
+ "bloc2": {
+  "titre": "Place des Halles",
+  "texte": "Quatre copains ont eu l'idée d'un bistrot ; Simon et Hugo l'ont ouvert place des Halles. On y vient après les Halles ou le marché, juste pour un verre, et le déjeuner s'invite dans l'apéro. Terrasse, climatisation, Wi-Fi, et les animaux sont les bienvenus.",
+  "img": "facade"
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "10:30-14:00"
+  ],
+  "mercredi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ },
+ "polices": 22
+}

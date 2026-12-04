@@ -1,0 +1,37 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "fjalla-one",
+   "weight": 400
+  },
+  {
+   "key": "texte",
+   "family": "nunito-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "10:30-14:00"
+  ],
+  "mercredi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "jeudi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "vendredi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "samedi": [
+   "10:30-14:00",
+   "19:00-22:00"
+  ],
+  "dimanche": []
+ }
+}
