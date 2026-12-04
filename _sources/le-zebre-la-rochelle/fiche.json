@@ -1,0 +1,110 @@
+{
+ "slug": "le-zebre-la-rochelle",
+ "famille": "restaurant",
+ "nom": "Le Zèbre",
+ "activite": "Cuisine française moderne",
+ "polices": 25,
+ "description": "Le Zèbre, restaurant de Floriane et Thibaut Robert au 90 avenue Jean Guiton à La Rochelle : une cuisine authentique, élégante et gourmande, de saison, et une carte des vins de toutes régions. Horaires et réservation.",
+ "ville": "La Rochelle",
+ "adresse": "90 avenue Jean Guiton",
+ "cp_ville": "17000 La Rochelle",
+ "maps_dest": "46.1603402,-1.1689528",
+ "tel": "+33546425142",
+ "tel_affiche": "05 46 42 51 42",
+ "email": "lezebrerestaurant@gmail.com",
+ "note": "4,9",
+ "avis": 258,
+ "facebook": "https://www.facebook.com/profile.php?id=100089956584747",
+ "instagram": "https://www.instagram.com/le_zebre_restaurant",
+ "couleurs": {
+  "principale": "#1e2124",
+  "accent": "#e07a3f"
+ },
+ "hero": "oursins",
+ "hero_alt": "Vue de dessus : des oursins garnis, une tartine aux légumes, aux herbes et aux fleurs, et une verrine, sur une table bleu-vert",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant de cuisine française moderne à La Rochelle",
+ "titre_lignes": [
+  "Le Zèbre"
+ ],
+ "slogan": "Sortons du cadre : une cuisine qui ne s'enferme pas dans une case, des produits frais et de saison.",
+ "offre_titre": "La cuisine",
+ "offre_intro": "Le midi du lundi au vendredi, et le vendredi soir. La carte suit les saisons ; un jour, on y trouvait :",
+ "offre": [
+  {
+   "titre": "Patidou farci",
+   "texte": "Au blé ancien, chou vert, morbier et noix.",
+   "prix": ""
+  },
+  {
+   "titre": "Pavlova",
+   "texte": "Meringue, crème, fruit de la passion et fleurs.",
+   "prix": ""
+  },
+  {
+   "titre": "Oursins",
+   "texte": "Garnis, avec une tartine aux légumes, aux herbes et aux fleurs.",
+   "prix": ""
+  },
+  {
+   "titre": "La carte des vins",
+   "texte": "Des vins de toutes régions, choisis par Floriane pour accompagner la cuisine du chef.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Zèbre, nom masculin",
+  "texte": "Personnalité atypique dans sa façon de réfléchir, de s'exprimer et de ressentir son environnement. On a sans doute tous un peu de zèbre en nous."
+ },
+ "photos": [
+  {
+   "img": "patidou",
+   "alt": "Un patidou farci au blé ancien, chou vert, morbier et noix, avec une salade de mâche et une pensée"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle claire du Zèbre, ses fauteuils gris, ses tables en bois et ses suspensions"
+  },
+  {
+   "img": "pavlova",
+   "alt": "Une pavlova à la crème, au fruit de la passion et aux fleurs comestibles, vue de dessus"
+  },
+  {
+   "img": "salle2",
+   "alt": "Une table dressée sous une affiche à l'orange, le long du lambris vert d'eau"
+  },
+  {
+   "img": "facade",
+   "alt": "La devanture du Zèbre, sa terrasse et son chevalet au logo rond, avenue Jean Guiton"
+  },
+  {
+   "img": "oursins",
+   "alt": "Des oursins garnis et une tartine aux fleurs, vus de dessus"
+  }
+ ],
+ "bloc2": {
+  "titre": "Floriane et Thibaut",
+  "texte": "En 2008, Thibaut quitte l'ingénierie pour la cuisine et se forme auprès de chefs étoilés. Floriane, férue d'œnologie, compose la carte des vins. Ensemble, ils ouvrent Le Zèbre en février 2023. Terrasse, climatisation, Wi-Fi, et le restaurant se privatise.",
+  "img": "salle"
+ },
+ "horaires": {
+  "lundi": [
+   "09:00-14:30"
+  ],
+  "mardi": [
+   "09:00-14:30"
+  ],
+  "mercredi": [
+   "09:00-14:30"
+  ],
+  "jeudi": [
+   "09:00-14:30"
+  ],
+  "vendredi": [
+   "09:00-14:30",
+   "19:30-22:00"
+  ],
+  "samedi": [],
+  "dimanche": []
+ }
+}
