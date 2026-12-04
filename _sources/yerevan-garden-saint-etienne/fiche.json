@@ -1,0 +1,132 @@
+{
+ "slug": "yerevan-garden-saint-etienne",
+ "famille": "restaurant",
+ "nom": "Yerevan Garden",
+ "activite": "Restaurant arménien",
+ "description": "Yerevan Garden, restaurant arménien au 30 rue des Armuriers à Saint-Étienne : entrées arméniennes, xingali, ker u sus, pizzas, desserts arméniens et formule du midi. Sur place, à emporter, en livraison et traiteur. Horaires et réservation.",
+ "ville": "Saint-Étienne",
+ "adresse": "30 rue des Armuriers",
+ "cp_ville": "42100 Saint-Étienne",
+ "maps_dest": "45.4284274,4.3969005",
+ "tel": "+33982405433",
+ "tel_affiche": "09 82 40 54 33",
+ "email": "yerevan.garden42@gmail.com",
+ "note": "4,9",
+ "avis": 139,
+ "couleurs": {
+  "principale": "#1f1733",
+  "accent": "#c9a14f"
+ },
+ "hero": "khinkali",
+ "hero_alt": "Trois xingali, les grands raviolis plissés, avec du beurre et du persil sur une assiette blanche",
+ "hero_pos": "45% 62%",
+ "accroche": "Cuisine arménienne, rue des Armuriers à Saint-Étienne",
+ "titre_lignes": [
+  "Yerevan",
+  "Garden"
+ ],
+ "slogan": "Bari akhorjak, bon appétit : la cuisine arménienne, faite maison avec des produits frais.",
+ "offre_titre": "La carte",
+ "offre_intro": "Quelques plats de notre carte. Tout est fait maison, avec des produits frais.",
+ "offre": [
+  {
+   "titre": "Xingali",
+   "texte": "Nos grands raviolis plissés, servis avec du beurre et du persil.",
+   "prix": ""
+  },
+  {
+   "titre": "Ker u sus",
+   "texte": "Viande, pommes de terre, petits pois et poivrons, avec sa rose de tomate.",
+   "prix": ""
+  },
+  {
+   "titre": "Salade Mayrik",
+   "texte": "Petits pois, maïs, cornichons, oignons et coriandre.",
+   "prix": "9 €"
+  },
+  {
+   "titre": "Taboulé arménien",
+   "texte": "Salade verte, boulgour et persil.",
+   "prix": "8 €"
+  },
+  {
+   "titre": "Blinchik",
+   "texte": "Trois crêpes salées à la viande hachée assaisonnée.",
+   "prix": "6 €"
+  },
+  {
+   "titre": "Pizza Garden",
+   "texte": "Sauce tomate, viande de qyabab au bœuf, poivrons, pommes de terre et fromage.",
+   "prix": "12 €"
+  },
+  {
+   "titre": "La formule arménienne du midi",
+   "texte": "Entrée et plat, ou plat et dessert : ajarov pilaf, boulgour pilaf, ajarakan ou plat du moment.",
+   "prix": "18 €"
+  }
+ ],
+ "encart": {
+  "titre": "Traiteur et événements",
+  "texte": "Nous proposons un service traiteur, et la privatisation du restaurant pour vos événements privés et vos mariages."
+ },
+ "photos": [
+  {
+   "img": "ker-u-sus",
+   "alt": "Une assiette de ker u sus : viande, pommes de terre, petits pois et poivrons, avec une rose de tomate et du persil"
+  },
+  {
+   "img": "table",
+   "alt": "Une table dressée vue du dessus : fromages, crudités, olives, tomates cerises, salades et charcuterie, serviettes noires pliées",
+   "pos": "50% 45%"
+  },
+  {
+   "img": "desserts",
+   "alt": "Un assortiment de desserts arméniens : gâteaux à étages au miel et au chocolat, fraises et myrtilles"
+  },
+  {
+   "img": "pizza",
+   "alt": "Une pizza au jambon, aux champignons et au fromage gratiné"
+  },
+  {
+   "img": "bar",
+   "alt": "Le bar de Yerevan Garden, son comptoir au mur végétal fleuri et une affiche de l'Arménie"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle dressée de nappes blanches et de serviettes noires, avec un grand bouquet de fleurs"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "mercredi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "jeudi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "vendredi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "samedi": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ],
+  "dimanche": [
+   "11:00-14:00",
+   "18:00-23:00"
+  ]
+ },
+ "bloc2": {
+  "titre": "Rue des Armuriers",
+  "texte": "Des tables dressées de blanc et de noir, un bar au mur végétal, le Wi-Fi gratuit et un accès pour les personnes à mobilité réduite. Nos plats se prennent aussi à emporter ou en livraison.",
+  "img": "salle"
+ },
+ "polices": 17
+}
