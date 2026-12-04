@@ -1,0 +1,120 @@
+{
+ "slug": "chao-vietnam-chateauroux",
+ "famille": "restaurant",
+ "nom": "Chào Vietnam",
+ "activite": "Restaurant vietnamien",
+ "description": "Chào Vietnam, restaurant vietnamien au 47-49 avenue Marcel Lemoine à Châteauroux : riz au bœuf luc lac, bo bun, pho, nouilles sautées, rouleaux de printemps et formule du midi. Sur place, à emporter ou en livraison. Horaires et accès.",
+ "ville": "Châteauroux",
+ "adresse": "47-49 avenue Marcel Lemoine",
+ "cp_ville": "36000 Châteauroux",
+ "maps_dest": "46.8190574,1.6970443",
+ "tel": "+33644763427",
+ "tel_affiche": "06 44 76 34 27",
+ "email": "chaovietnam2020@gmail.com",
+ "note": "4,6",
+ "avis": 579,
+ "couleurs": {
+  "principale": "#7d1418",
+  "accent": "#f2c230"
+ },
+ "hero": "luc-lac",
+ "hero_alt": "Un riz au bœuf luc lac vu de dessus : bœuf sauté aux oignons et poivrons, œuf au plat, riz, tomates, salade et sa petite sauce",
+ "hero_pos": "50% 50%",
+ "accroche": "Cuisine vietnamienne, avenue Marcel Lemoine à Châteauroux",
+ "titre_lignes": [
+  "Chào",
+  "Vietnam"
+ ],
+ "slogan": "La gastronomie traditionnelle vietnamienne et la cuisine asiatique, sur place, à emporter ou en livraison.",
+ "offre_titre": "La carte",
+ "offre_intro": "Quelques plats de notre carte. Le midi, une formule à 14,90 €.",
+ "offre": [
+  {
+   "titre": "Riz au bœuf luc lac",
+   "texte": "Bœuf sauté aux oignons et aux poivrons, œuf au plat, riz, crudités et sa petite sauce.",
+   "prix": ""
+  },
+  {
+   "titre": "Bo bun",
+   "texte": "Vermicelles, crudités, herbes, nems et crevettes.",
+   "prix": ""
+  },
+  {
+   "titre": "Pho",
+   "texte": "Soupe de nouilles de riz au poulet effiloché, coriandre et oignons.",
+   "prix": ""
+  },
+  {
+   "titre": "Nouilles sautées aux crevettes",
+   "texte": "Avec des légumes croquants et de la salade.",
+   "prix": ""
+  },
+  {
+   "titre": "Rouleaux de printemps et nems",
+   "texte": "Servis avec leur sauce et des feuilles de salade.",
+   "prix": ""
+  },
+  {
+   "titre": "La formule du midi",
+   "texte": "Le midi, sur place.",
+   "prix": "14,90 €"
+  }
+ ],
+ "encart": {
+  "titre": "Sur place, à emporter ou livré",
+  "texte": "Commandez par téléphone ou passez nous voir. Parking gratuit à 150 m."
+ },
+ "photos": [
+  {
+   "img": "nouilles",
+   "alt": "Des nouilles sautées aux crevettes, aux légumes et à la salade, sur une nappe blanche"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade de Chào Vietnam, son enseigne rouge et jaune, la carte affichée en vitrine et la mention « Salle climatisée »",
+   "pos": "50% 30%"
+  },
+  {
+   "img": "bobun",
+   "alt": "Vue de dessus : des rouleaux de printemps aux crevettes, des nems avec leur sauce et un bo bun"
+  },
+  {
+   "img": "pho",
+   "alt": "Un bol de pho au poulet effiloché, nouilles de riz, coriandre et oignons"
+  }
+ ],
+ "bloc2": {
+  "titre": "Avenue Marcel Lemoine",
+  "texte": "Une salle climatisée, une terrasse, un coin fumeurs et un accès pour les personnes à mobilité réduite. Nous accueillons aussi vos événements privés.",
+  "img": "facade"
+ },
+ "horaires": {
+  "lundi": [
+   "11:40-14:30",
+   "18:30-22:30"
+  ],
+  "mardi": [
+   "18:20-22:30"
+  ],
+  "mercredi": [
+   "11:40-14:30",
+   "18:30-22:30"
+  ],
+  "jeudi": [
+   "11:30-14:30",
+   "18:30-22:30"
+  ],
+  "vendredi": [
+   "11:30-14:30",
+   "18:30-22:30"
+  ],
+  "samedi": [
+   "11:40-14:30",
+   "18:20-22:40"
+  ],
+  "dimanche": [
+   "11:40-14:30",
+   "18:30-22:30"
+  ]
+ }
+}
