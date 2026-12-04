@@ -1,0 +1,33 @@
+{
+ "fonts": [
+  {
+   "key": "titre",
+   "family": "zilla-slab",
+   "weight": 600
+  },
+  {
+   "key": "texte",
+   "family": "ibm-plex-sans",
+   "variable": true
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "08:30-21:00"
+  ],
+  "jeudi": [
+   "08:30-21:00"
+  ],
+  "vendredi": [
+   "08:30-21:00"
+  ],
+  "samedi": [
+   "08:30-21:00"
+  ],
+  "dimanche": [
+   "08:30-21:00"
+  ]
+ }
+}

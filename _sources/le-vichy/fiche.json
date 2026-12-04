@@ -1,0 +1,99 @@
+{
+ "slug": "le-vichy",
+ "famille": "restaurant",
+ "nom": "Le Vichy",
+ "activite": "Brasserie",
+ "description": "Le Vichy, brasserie au 15 rue Burnol à Vichy : assiettes, tartines, plat du jour et terrasse couverte, du mercredi au dimanche dès 8 h 30. Horaires et accès.",
+ "ville": "Vichy",
+ "adresse": "15 rue Burnol",
+ "cp_ville": "03200 Vichy",
+ "maps_dest": "46.1250881,3.4222263",
+ "tel": "+33470963814",
+ "tel_affiche": "04 70 96 38 14",
+ "email": "levichy@gmail.com",
+ "note": "4,4",
+ "avis": 1256,
+ "couleurs": {
+  "principale": "#25282b",
+  "accent": "#d0703a"
+ },
+ "hero": "tartine",
+ "hero_alt": "Une tartine gratinée aux tomates rôties, à la mozzarella et au jambon cru, avec une salade aux radis",
+ "hero_pos": "50% 55%",
+ "accroche": "Brasserie rue Burnol, à Vichy",
+ "titre_lignes": [
+  "Le Vichy"
+ ],
+ "slogan": "Une brasserie rue Burnol, avec sa terrasse couverte, du mercredi au dimanche dès 8 h 30.",
+ "offre_titre": "À la carte",
+ "offre_intro": "Ce que l'on voit passer en salle et en terrasse.",
+ "offre": [
+  {
+   "titre": "Les tartines",
+   "texte": "Tomates rôties, mozzarella gratinée et jambon cru, avec une salade.",
+   "prix": ""
+  },
+  {
+   "titre": "Les grandes assiettes",
+   "texte": "Salade, samoussas, croquettes, légumes et sauce aux herbes, dans la même assiette.",
+   "prix": ""
+  },
+  {
+   "titre": "La langouste",
+   "texte": "Une demi-langouste, des asperges vertes, sa sauce et une tuile de parmesan.",
+   "prix": ""
+  },
+  {
+   "titre": "Le plat du jour",
+   "texte": "Écrit à l'ardoise, il change chaque jour.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "La terrasse couverte",
+  "texte": "Sous les parasols, rue Burnol, avec un coin fumeurs. Vos animaux sont les bienvenus."
+ },
+ "photos": [
+  {
+   "img": "assiette",
+   "alt": "Une grande assiette : salade aux radis et aux carottes, samoussas, croquettes, légumes confits et sauce aux herbes"
+  },
+  {
+   "img": "terrasse",
+   "alt": "La terrasse couverte du Vichy, ses tables rondes et ses fauteuils tressés sous les parasols, rue Burnol",
+   "pos": "50% 60%"
+  },
+  {
+   "img": "langouste",
+   "alt": "Une demi-langouste avec des asperges vertes, une sauce et une tuile de parmesan, sur une assiette noire"
+  },
+  {
+   "img": "terrasse2",
+   "alt": "Les tables de la terrasse et une grande jardinière lumineuse, sous les parasols"
+  }
+ ],
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "08:30-21:00"
+  ],
+  "jeudi": [
+   "08:30-21:00"
+  ],
+  "vendredi": [
+   "08:30-21:00"
+  ],
+  "samedi": [
+   "08:30-21:00"
+  ],
+  "dimanche": [
+   "08:30-21:00"
+  ]
+ },
+ "bloc2": {
+  "titre": "Rue Burnol",
+  "texte": "Une terrasse couverte, la climatisation en salle, le Wi-Fi gratuit et un accès pour les personnes à mobilité réduite.",
+  "img": "terrasse"
+ }
+}
