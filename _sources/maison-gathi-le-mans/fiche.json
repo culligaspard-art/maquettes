@@ -1,0 +1,141 @@
+{
+ "slug": "maison-gathi-le-mans",
+ "famille": "restaurant",
+ "nom": "Maison Gathi",
+ "activite": "Restaurant et bar",
+ "polices": 23,
+ "description": "Maison Gathi, restaurant et bar dans la Cité Plantagenêt au Mans : carte d'automne du chef, viandes maturées, fromages de Fabien Degoulet, desserts maison. Horaires et réservation.",
+ "ville": "Le Mans",
+ "adresse": "12 place du Hallai",
+ "cp_ville": "72000 Le Mans",
+ "maps_dest": "48.0078875,0.1976057",
+ "tel": "+33243298483",
+ "tel_affiche": "02 43 29 84 83",
+ "email": "contactmaisongathi@gmail.com",
+ "note": "4,7",
+ "avis": 470,
+ "facebook": "https://www.facebook.com/maisongathi/",
+ "instagram": "https://www.instagram.com/maisongathi/",
+ "couleurs": {
+  "principale": "#0f1d33",
+  "accent": "#e2b74f"
+ },
+ "logo": "logo",
+ "hero": "saint-jacques",
+ "hero_alt": "Des noix de Saint-Jacques snackées sur un risotto aux fruits de mer, œufs de saumon et pousses, vues de dessus",
+ "hero_pos": "50% 50%",
+ "accroche": "Restaurant et bar, Cité Plantagenêt au Mans",
+ "titre_lignes": [
+  "Maison",
+  "Gathi"
+ ],
+ "slogan": "La carte d'automne du chef Willyam Gaspar Breda, dans les vieilles pierres de la Cité Plantagenêt.",
+ "offre_titre": "La carte d'automne",
+ "offre_intro": "Quelques assiettes de la carte du moment.",
+ "offre": [
+  {
+   "titre": "Œuf parfait",
+   "texte": "Saucisson à l'ail, carotte, champignons shiitakés, purée de potiron et céleri-rave.",
+   "prix": "9 €"
+  },
+  {
+   "titre": "Gravlax de cabillaud",
+   "texte": "Chou rouge, billes de betterave, oignon rouge, cerneaux de noix, baies roses, huile de romarin.",
+   "prix": "12 €"
+  },
+  {
+   "titre": "Paleron de bœuf braisé au vin rouge",
+   "texte": "Purée de panais, mini-fenouil grillé, échalote et ail confits, épinards sautés.",
+   "prix": "25 €"
+  },
+  {
+   "titre": "Suprême de pintade",
+   "texte": "Riz basmati aux brocolis, sauce aux cèpes séchés au thym, champignons de Paris.",
+   "prix": "23 €"
+  },
+  {
+   "titre": "Ravioles de gambas à la bisque maison",
+   "texte": "Échalote, ail, tomate, miso, crème, piment d'Espelette.",
+   "prix": "20 €"
+  },
+  {
+   "titre": "Légumes d'automne",
+   "texte": "Végétarien, option végane : piquillos, potimarron, potiron, carottes, patate douce, pickles de radis.",
+   "prix": "20 €"
+  },
+  {
+   "titre": "Côte de bœuf maturée 45 jours",
+   "texte": "1 kg minimum, pour deux, deux garnitures et deux sauces.",
+   "prix": "8,20 € les 100 g"
+  },
+  {
+   "titre": "Chou craquelin",
+   "texte": "Poire pochée, crème de poire au miel, crème diplomate au chocolat.",
+   "prix": "10 €"
+  },
+  {
+   "titre": "Brioche perdue caramel au beurre salé",
+   "texte": "Et sa glace à la vanille bourbon.",
+   "prix": "9 €"
+  }
+ ],
+ "encart": {
+  "titre": "Les fromages de Fabien Degoulet",
+  "texte": "La sélection de « Fromage et ses amis », meilleur fromager du monde 2015 : cinq pièces, 12 €."
+ },
+ "photos": [
+  {
+   "img": "magret",
+   "alt": "Un magret de canard tranché sur une sauce aux myrtilles, purée, bok choy et poireaux frits"
+  },
+  {
+   "img": "salle",
+   "alt": "La salle aux murs de vieilles pierres, ses suspensions en rotin et son ardoise des suggestions",
+   "pos": "50% 50%"
+  },
+  {
+   "img": "poulpe",
+   "alt": "Du poulpe grillé façon galicienne, pommes de terre, tomates et points de sauce, vu de dessus"
+  },
+  {
+   "img": "veloute",
+   "alt": "Un velouté mousseux parsemé d'oignons nouveaux, dans un bol vert"
+  },
+  {
+   "img": "bar",
+   "alt": "Le bar aux panneaux dorés en éventail et ses tabourets"
+  },
+  {
+   "img": "facade",
+   "alt": "La façade d'angle de Maison Gathi, ses boiseries vertes et son enseigne ronde"
+  }
+ ],
+ "bloc2": {
+  "titre": "Cité Plantagenêt",
+  "texte": "Des murs de vieilles pierres, des suspensions en rotin, un bar aux panneaux dorés et une terrasse. Wi-Fi gratuit, et le restaurant se privatise pour vos événements.",
+  "img": "salle"
+ },
+ "horaires": {
+  "lundi": [
+   "12:00-15:00",
+   "17:00-01:00"
+  ],
+  "mardi": [],
+  "mercredi": [],
+  "jeudi": [
+   "17:00-01:00"
+  ],
+  "vendredi": [
+   "12:00-15:00",
+   "17:00-01:00"
+  ],
+  "samedi": [
+   "12:00-15:00",
+   "17:00-01:00"
+  ],
+  "dimanche": [
+   "12:00-15:00",
+   "17:00-01:00"
+  ]
+ }
+}
