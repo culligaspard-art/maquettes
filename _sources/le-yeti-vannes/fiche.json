@@ -1,0 +1,133 @@
+{
+ "slug": "le-yeti-vannes",
+ "famille": "restaurant",
+ "nom": "Le Yéti",
+ "activite": "Restaurant savoyard",
+ "polices": 16,
+ "description": "Le Yéti, restaurant de spécialités savoyardes au 78 boulevard de la Paix à Vannes : raclette, fondue, tartiflette, planches et desserts. Horaires et réservation.",
+ "ville": "Vannes",
+ "adresse": "78 boulevard de la Paix",
+ "cp_ville": "56000 Vannes",
+ "maps_dest": "47.6598371,-2.752785",
+ "tel": "+33297437499",
+ "tel_affiche": "02 97 43 74 99",
+ "email": "leyeticontact@gmail.com",
+ "note": "4,2",
+ "avis": 389,
+ "instagram": "https://www.instagram.com/le_yeti_56/",
+ "couleurs": {
+  "principale": "#2a2420",
+  "accent": "#f0a52a"
+ },
+ "logo": "logo",
+ "hero": "raclette",
+ "hero_alt": "Des demi-meules de fromage à raclette sur leurs appareils, prêtes à fondre",
+ "hero_pos": "60% 50%",
+ "accroche": "Spécialités savoyardes, boulevard de la Paix à Vannes",
+ "titre_lignes": [
+  "Le Yéti"
+ ],
+ "slogan": "Le repaire des amoureux de fromage, et de bons moments. L'hiver, la Savoie est à l'honneur : raclette, fondue, tartiflette.",
+ "offre_titre": "La carte d'hiver",
+ "offre_intro": "Une cuisine savoyarde généreuse, réconfortante, et surtout à partager.",
+ "offre": [
+  {
+   "titre": "Raclette",
+   "texte": "Le fromage fondu à la meule, à partager.",
+   "prix": ""
+  },
+  {
+   "titre": "Fondue",
+   "texte": "Le caquelon, les croûtons de pain et la charcuterie.",
+   "prix": ""
+  },
+  {
+   "titre": "Tartiflette",
+   "texte": "Pour se réchauffer autour d'une bonne assiette.",
+   "prix": ""
+  },
+  {
+   "titre": "Les planches",
+   "texte": "Charcuterie, fromages et salade, pour commencer.",
+   "prix": ""
+  },
+  {
+   "titre": "Pour finir",
+   "texte": "Tarte aux myrtilles, desserts gourmands et irish coffee.",
+   "prix": ""
+  }
+ ],
+ "encart": {
+  "titre": "Camille et Thibaut",
+  "texte": "Deux amis qui ont repris le Yéti en octobre dernier, avec une envie simple : un lieu chaleureux, convivial et généreux, où l'on vient autant pour bien manger que pour partager un bon moment."
+ },
+ "photos": [
+  {
+   "img": "fondue",
+   "alt": "Une table de fondue : caquelon rouge, croûtons de pain, planche de charcuterie, camembert rôti et vin rouge"
+  },
+  {
+   "img": "salle",
+   "alt": "Un dessert au premier plan, et la salle aux coussins rouges et aux fauteuils habillés de fourrure",
+   "pos": "50% 40%"
+  },
+  {
+   "img": "planche",
+   "alt": "Une planche de charcuterie, fromages, salade, cornichons et noix"
+  },
+  {
+   "img": "myrtilles",
+   "alt": "Une part de tarte aux myrtilles et sa chantilly",
+   "pos": "50% 70%"
+  },
+  {
+   "img": "irish",
+   "alt": "Un irish coffee surmonté de chantilly et d'un grain de café"
+  },
+  {
+   "img": "facade",
+   "alt": "La maison de pierre du Yéti, boulevard de la Paix, et son enseigne"
+  }
+ ],
+ "bloc2": {
+  "titre": "Boulevard de la Paix",
+  "texte": "Une maison de pierre, une salle chaleureuse aux coussins rouges et aux fauteuils habillés de fourrure, pour trinquer entre amis, se retrouver en famille ou profiter d'un moment gourmand à deux.",
+  "faits": [
+   {
+    "k": "Groupes",
+    "v": "Au-delà de 6 personnes, réservez par téléphone"
+   },
+   {
+    "k": "En décembre",
+    "v": "Aussi ouvert les lundis et mardis soir ; le 24 le midi, le 25 et le 1er janvier le soir"
+   },
+   {
+    "k": "Aussi",
+    "v": "À emporter, événements privés"
+   }
+  ]
+ },
+ "horaires": {
+  "lundi": [],
+  "mardi": [],
+  "mercredi": [
+   "19:00-21:30"
+  ],
+  "jeudi": [
+   "12:00-14:00",
+   "19:00-21:30"
+  ],
+  "vendredi": [
+   "12:00-14:00",
+   "19:00-21:30"
+  ],
+  "samedi": [
+   "12:00-14:00",
+   "19:00-21:30"
+  ],
+  "dimanche": [
+   "12:00-13:30",
+   "19:00-21:30"
+  ]
+ }
+}
