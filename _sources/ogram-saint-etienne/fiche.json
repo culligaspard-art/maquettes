@@ -1,0 +1,103 @@
+{
+ "slug": "ogram-saint-etienne",
+ "famille": "patisserie",
+ "nom": "O'gram",
+ "nom_plaque": "O'gram",
+ "ruban": "pizzeria, boulangerie, pâtisserie",
+ "activite": "Pizzeria, boulangerie, pâtisserie",
+ "description": "O'gram, pizzeria, boulangerie et pâtisserie au 14 rue Marengo à Saint-Étienne : pâtisseries, gâteaux de fête, pain, viennoiseries et pizzas, sur place ou à emporter. Horaires et accès.",
+ "ville": "Saint-Étienne",
+ "adresse": "14 rue Marengo",
+ "cp_ville": "42000 Saint-Étienne",
+ "maps_dest": "45.4437628,4.3847466",
+ "tel": "+33750002329",
+ "tel_affiche": "07 50 00 23 29",
+ "email": "ogramste@gmail.com",
+ "note": "4,9",
+ "avis": 156,
+ "couleurs": {
+  "principale": "#1d1d20",
+  "accent": "#c8344f"
+ },
+ "hero": "vitrine",
+ "hero_alt": "Notre vitrine : verrines aux fraises, tartelettes meringuées, gâteaux aux amandes effilées, tartes aux fruits rouges et cookies",
+ "hero_pos": "50% 55%",
+ "accroche": "Pizzeria, boulangerie et pâtisserie, rue Marengo à Saint-Étienne",
+ "titre_lignes": [
+  "O'gram"
+ ],
+ "slogan": "Une vitrine de pâtisseries, des gâteaux de fête et des pizzas, tous les jours sauf le vendredi.",
+ "offre_titre": "La vitrine",
+ "offre_intro": "Du sucré, du salé, et des gâteaux pour les grandes occasions.",
+ "offre": [
+  {
+   "titre": "Les pâtisseries",
+   "texte": "Verrines aux fraises, tartelettes meringuées, gâteaux aux amandes effilées, tartes aux fruits rouges.",
+   "prix": ""
+  },
+  {
+   "titre": "Les cookies",
+   "texte": "Sur l'étagère du haut, dont un cookie au spéculoos.",
+   "prix": ""
+  },
+  {
+   "titre": "Les gâteaux de fête",
+   "texte": "Number cakes aux fruits rouges et macarons, gâteaux d'anniversaire à la crème et au chocolat.",
+   "prix": ""
+  },
+  {
+   "titre": "Les pizzas",
+   "texte": "Annoncées à 6 € sur notre ardoise, sur place ou à emporter.",
+   "prix": "6 €"
+  }
+ ],
+ "photos": [
+  {
+   "img": "number-cake",
+   "alt": "Un number cake à la crème, garni de fraises, de myrtilles, de macarons et de morceaux de chocolat",
+   "titre": "Number cake"
+  },
+  {
+   "img": "drip-cake",
+   "alt": "Un gâteau d'anniversaire à la crème, coulures de chocolat, biscuits, carrés de chocolat et boules dorées",
+   "titre": "Gâteau d'anniversaire"
+  },
+  {
+   "img": "pizza",
+   "alt": "Une pizza aux poivrons verts, aux olives noires et au chorizo, dans sa boîte",
+   "titre": "Pizza"
+  }
+ ],
+ "bloc2": {
+  "titre": "Rue Marengo",
+  "texte": "Pizzeria, boulangerie et pâtisserie sous la même enseigne. Climatisation, accès pour les personnes à mobilité réduite, et tout se prend aussi à emporter.",
+  "img": "facade",
+  "alt": "La devanture noire d'O'gram, rue Marengo, avec son enseigne « Pizzeria Boulangerie Pâtisserie » et l'ardoise de la pizza à 6 €"
+ },
+ "commande": {
+  "titre": "Un gâteau pour un anniversaire ?",
+  "texte": "Number cakes, gâteaux d'anniversaire, et un service traiteur pour vos événements privés et vos mariages. Appelez-nous pour en parler.",
+  "img": "drip-cake"
+ },
+ "horaires": {
+  "lundi": [
+   "08:00-22:00"
+  ],
+  "mardi": [
+   "08:00-22:00"
+  ],
+  "mercredi": [
+   "08:00-22:00"
+  ],
+  "jeudi": [
+   "08:00-22:00"
+  ],
+  "vendredi": [],
+  "samedi": [
+   "08:00-22:30"
+  ],
+  "dimanche": [
+   "08:30-21:30"
+  ]
+ }
+}
